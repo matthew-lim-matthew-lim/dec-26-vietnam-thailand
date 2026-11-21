@@ -681,6 +681,24 @@
        "Mae Klong Railway Market"
       ]
      ]
+    },
+    {
+     "title": "Aquarium",
+     "date": "Pick a day and a city",
+     "urgency": "later",
+     "status": "todo",
+     "price": 0,
+     "notes": "Added 21 Nov. Not in the daily plan yet: pick which city and day. Bangkok has Sea Life Bangkok Ocean World in Siam Paragon and Saigon has an oceanarium. Check opening hours and ticket prices before choosing.",
+     "links": [
+      {
+       "label": "🔎 Sea Life Bangkok",
+       "url": "https://www.google.com/search?q=Sea%20Life%20Bangkok%20Ocean%20World%20Siam%20Paragon%20tickets"
+      },
+      {
+       "label": "🔎 Saigon aquarium",
+       "url": "https://www.google.com/search?q=Saigon%20Oceanarium%20Ho%20Chi%20Minh%20City%20aquarium%20tickets"
+      }
+     ]
     }
    ]
   },
