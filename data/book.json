@@ -87,8 +87,21 @@
      "urgency": "now",
      "status": "todo",
      "price": 360,
-     "notes": "Needs a desk and good wifi for Matthew's meetings. Matthew arrives at 5:05 am, so ask about early check-in or bag drop.",
+     "notes": "Recommended: The Hammock Hotel Fine Arts Museum (not booked yet), close to the museum and Dang Thi Nhu on the 21st. Needs a desk and good wifi for Matthew's meetings. Matthew arrives at 5:05 am, so ask about early check-in or bag drop, and about storing bags on the 22nd until about 9 pm.",
      "options": [
+      {
+       "name": "The Hammock Hotel Fine Arts Museum",
+       "note": "Recommended pick. District 1, next to the Fine Arts Museum.",
+       "lat": 10.7697,
+       "lon": 106.6984,
+       "night": null,
+       "links": [
+        {
+         "label": "🏨 Trip.com",
+         "url": "https://www.trip.com/hotels/ho-chi-minh-city-hotel-detail-2469821/the-hammock-hotel-fine-arts-museum/"
+        }
+       ]
+      },
       {
        "name": "La Doma en Adagio",
        "note": "District 1. Google 4.7 (307). lastminute had it at about A$140 for all 3 nights. No pool.",
@@ -185,55 +198,6 @@
      ],
      "city": "saigon",
      "nights": 3
-    },
-    {
-     "title": "Ha Tien · 1 night",
-     "date": "22 – 23 Dec",
-     "day": 4,
-     "urgency": "soon",
-     "status": "todo",
-     "price": 35,
-     "notes": "Close to the ferry pier for the 8 am boat.",
-     "options": [
-      {
-       "name": "Visuha Hotel",
-       "note": "By the river, with a pool, near the ferry. Google 4.1 (306). About A$46 for the night on lastminute.",
-       "trip": "https://au.trip.com/hotels/ha-tien-hotel-detail-109546093/visuha-hotel/?checkIn=2026-12-22&checkOut=2026-12-23&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJ2dr92hzaCTERTPK4oLuk95A",
-       "lat": 10.38006,
-       "lon": 104.48484,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ha-tien-hotel-detail-109546093/visuha-hotel/?checkIn=2026-12-22&checkOut=2026-12-23&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Visuha%20Hotel%2C%20Ha%20Tien&query_place_id=ChIJ2dr92hzaCTERTPK4oLuk95A"
-        }
-       ]
-      },
-      {
-       "name": "Ha Tien Xua",
-       "note": "Hotel and resort with a pool, about 700 m from the centre. About A$50 on lastminute.",
-       "trip": "https://au.trip.com/hotels/ha-tien-hotel-detail-123453012/ha-tien-xua/?checkIn=2026-12-22&checkOut=2026-12-23&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJKQjzxnPbCTERfEQ9ZlvIhVE",
-       "lat": 10.38173,
-       "lon": 104.48037,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ha-tien-hotel-detail-123453012/ha-tien-xua/?checkIn=2026-12-22&checkOut=2026-12-23&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Ha%20Tien%20Xua%2C%20Ha%20Tien&query_place_id=ChIJKQjzxnPbCTERfEQ9ZlvIhVE"
-        }
-       ]
-      }
-     ],
-     "city": "hatien",
-     "nights": 1
     },
     {
      "title": "Phu Quoc resort · 4 nights",
@@ -455,13 +419,13 @@
    "title": "Getting around",
    "items": [
     {
-     "title": "Bus, Saigon to Ha Tien",
-     "date": "Tue 22 Dec, 11 am",
+     "title": "Sleeper bus, Saigon to Ha Tien",
+     "date": "Tue 22 Dec, 11 pm",
      "day": 4,
      "urgency": "soon",
      "status": "todo",
      "price": 36,
-     "notes": "Phuong Trang from Mien Tay station, about 8 hours. About 300,000 VND each.",
+     "notes": "VeXeRe, the 11 pm sleeper from the office at 20 Hoa Bang, Phuong Tan Son Nhi, Tan Phu: one shared double berth for Matthew and Amy, arriving on 2/9 Street in Ha Tien about 7 am. Reviews say it can run late (one reported 4 hours). Price not checked yet.",
      "links": [
       {
        "label": "🚌 VeXeRe",
@@ -471,7 +435,7 @@
      "stops": [
       [
        4,
-       "Board the bus at Mien Tay station"
+       "Board the sleeper bus"
       ]
      ]
     },
@@ -482,7 +446,7 @@
      "urgency": "soon",
      "status": "todo",
      "price": 34,
-     "notes": "High-speed ferry to Bai Vong, 1h 30m. About 280,000 VND each.",
+     "notes": "High-speed ferry to Bai Vong, 1h 30m. About 280,000 VND each. The night bus arrives at about 7 am, so check the later departures too in case it runs late.",
      "links": [
       {
        "label": "⛴️ VeXeRe",
@@ -517,17 +481,17 @@
    "title": "Tours and dinners",
    "items": [
     {
-     "title": "Mekong Delta day tour",
+     "title": "Mekong Delta and Cu Chi Tunnels day tour",
      "date": "Sun 20 Dec",
      "day": 2,
      "urgency": "soon",
      "status": "todo",
-     "price": 160,
-     "notes": "Small-group tour with hotel pickup and lunch.",
+     "price": 100,
+     "notes": "Amy's pick on GetYourGuide: one full-day tour covering both, about HK$249 each (about A$50), with pickup and lunch. Drop-off at 123 Ly Tu Trong at about 7 pm.",
      "links": [
       {
        "label": "🎟️ GetYourGuide",
-       "url": "https://www.getyourguide.com/s/?q=Mekong%20Delta%20Ben%20Tre%20small%20group"
+       "url": "https://www.getyourguide.com/s/?q=Mekong%20Delta%20Cu%20Chi%20Tunnels%20full%20day%20tour"
       }
      ],
      "stops": [
@@ -538,23 +502,44 @@
      ]
     },
     {
-     "title": "Cu Chi Tunnels afternoon tour",
-     "date": "Mon 21 Dec",
+     "title": "Lang Spa",
+     "date": "Mon 21 Dec, 8 pm",
      "day": 3,
      "urgency": "soon",
      "status": "todo",
-     "price": 100,
-     "notes": "Half-day group tour, entry included.",
+     "price": 0,
+     "notes": "Amy's pick, after dinner at BAIETA. Price not checked yet.",
      "links": [
       {
-       "label": "🎟️ GetYourGuide",
-       "url": "https://www.getyourguide.com/s/?q=Cu%20Chi%20Tunnels%20half%20day%20afternoon"
+       "label": "🔎 Search",
+       "url": "https://www.google.com/search?q=Lang%20Spa%20Ho%20Chi%20Minh%20City"
       }
      ],
      "stops": [
       [
        3,
-       "Cu Chi Tunnels"
+       "Lang Spa"
+      ]
+     ]
+    },
+    {
+     "title": "City tour (4-hour pass) and Pho Museum",
+     "date": "Tue 22 Dec, 1 pm (tentative)",
+     "day": 4,
+     "urgency": "later",
+     "status": "todo",
+     "price": 0,
+     "notes": "Amy is still deciding on this one; the 22nd may change. She noted hours of 9 am – 5:15 pm. Price not checked yet.",
+     "links": [
+      {
+       "label": "🎟️ GetYourGuide",
+       "url": "https://www.getyourguide.com/s/?q=Ho%20Chi%20Minh%20City%204%20hour%20city%20tour"
+      }
+     ],
+     "stops": [
+      [
+       4,
+       "City tour (4-hour pass) and Pho Museum"
       ]
      ]
     },

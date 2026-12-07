@@ -42,13 +42,7 @@
    "category": "Accommodation",
    "planned": 360,
    "item": "Saigon, District 1: 3 nights (19 to 22 Dec)",
-   "notes": "About A$120 a night"
-  },
-  {
-   "category": "Accommodation",
-   "planned": 35,
-   "item": "Ha Tien riverside hotel: 1 night (22 Dec)",
-   "notes": "Near the ferry pier"
+   "notes": "About A$120 a night. Recommended: The Hammock Hotel Fine Arts Museum (not booked)"
   },
   {
    "category": "Accommodation",
@@ -82,21 +76,27 @@
   },
   {
    "category": "Activities and tours",
-   "planned": 160,
-   "item": "Mekong Delta tour, Sun 20 Dec",
-   "notes": ""
+   "planned": 100,
+   "item": "Mekong Delta and Cu Chi Tunnels tour, Sun 20 Dec",
+   "notes": "GetYourGuide, about HK$249 each"
+  },
+  {
+   "category": "Activities and tours",
+   "planned": 0,
+   "item": "Lang Spa, Mon 21 Dec",
+   "notes": "Price not checked yet"
+  },
+  {
+   "category": "Activities and tours",
+   "planned": 0,
+   "item": "City tour and Pho Museum, Tue 22 Dec (tentative)",
+   "notes": "Price not checked yet"
   },
   {
    "category": "Activities and tours",
    "planned": 15,
    "item": "Independence Palace and War Remnants Museum, Sat 19 Dec",
    "notes": ""
-  },
-  {
-   "category": "Activities and tours",
-   "planned": 100,
-   "item": "Cu Chi Tunnels half-day tour, Mon 21 Dec",
-   "notes": "Afternoon group tour, entry included"
   },
   {
    "category": "Activities and tours",
@@ -161,8 +161,8 @@
   {
    "category": "Local transport",
    "planned": 70,
-   "item": "Bus and ferry, Saigon to Phu Quoc via Ha Tien, for two, 22 to 23 Dec",
-   "notes": "Phuong Trang bus about 300,000 VND and ferry about 280,000 VND each"
+   "item": "Night bus and ferry, Saigon to Phu Quoc via Ha Tien, for two, 22 to 23 Dec",
+   "notes": "Sleeper bus price not checked yet; ferry about 280,000 VND each"
   },
   {
    "category": "Phone and internet",
