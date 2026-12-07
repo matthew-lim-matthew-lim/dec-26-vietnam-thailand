@@ -330,12 +330,12 @@
    },
    {
     "n": 13,
-    "time": "7–9:30 pm",
+    "time": "7–8:15 pm",
     "hotel": false,
     "flight": false,
     "what": "Nguyen Hue walking street and dinner",
-    "dur": "2h 30m",
-    "details": "Stroll as the lights come on and eat somewhere busy along the street. Coffee or a drink in the apartment-block cafés at No. 42 while waiting for Amy.",
+    "dur": "1h 15m",
+    "details": "Stroll as the lights come on and eat somewhere busy along the street, then head to the airport to meet Amy.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Nguyen_Hue_Pedestrian_Boulevard_(37163950285).jpg/500px-Nguyen_Hue_Pedestrian_Boulevard_(37163950285).jpg",
     "place": "Nguyen Hue",
     "lat": 10.7745,
@@ -359,22 +359,51 @@
    },
    {
     "n": 14,
-    "time": "9:45–10 pm",
+    "time": "8:50–9:30 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Meet Amy at the airport",
+    "dur": "40 min",
+    "details": "Matthew picks Amy up at arrivals (Terminal 2). Her flight lands at 8:55 pm; allow time for immigration and bags.",
+    "img": null,
+    "place": "Tan Son Nhat airport",
+    "lat": 10.8185,
+    "lon": 106.6588,
+    "map": "https://www.google.com/maps/search/?api=1&query=Tan%20Son%20Nhat%20International%20Airport",
+    "commute": {
+     "time": "8:15–8:50 pm",
+     "mode": "d",
+     "icon": "🚕",
+     "label": "Grab to Tan Son Nhat airport",
+     "dur": "35 min",
+     "from": "Nguyen Hue",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nguyen%20Hue%20Walking%20Street%2C%20Ho%20Chi%20Minh%20City&destination=Tan%20Son%20Nhat%20International%20Airport&travelmode=driving"
+    },
+    "hours": "",
+    "cost": "",
+    "book": null,
+    "bookLabel": "",
+    "tiktok": null,
+    "tag": null
+   },
+   {
+    "n": 15,
+    "time": "10–10:15 pm",
     "hotel": true,
     "flight": false,
-    "what": "Amy arrives at the hotel",
+    "what": "Back at the hotel together",
     "dur": "15 min",
-    "details": "Matthew walks back from Nguyen Hue to meet her.",
+    "details": "Drop Amy's bag.",
     "img": null,
     "place": "Hotel (District 1)",
     "lat": 10.7697,
     "lon": 106.6984,
     "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
     "commute": {
-     "time": "9:15–9:45 pm",
+     "time": "9:30–10 pm",
      "mode": "d",
      "icon": "🚕",
-     "label": "Amy: Grab from the airport (about 150,000–200,000 VND)",
+     "label": "Grab to the hotel together (about 150,000–200,000 VND)",
      "dur": "30 min",
      "from": "Tan Son Nhat airport",
      "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
@@ -387,7 +416,7 @@
     "tag": null
    },
    {
-    "n": 15,
+    "n": 16,
     "time": "10:30–11:30 pm",
     "hotel": false,
     "flight": false,
@@ -418,6 +447,7 @@
   ],
   "changes": [
    "Same day as before, stop for stop, from Amy's plan.",
+   "Matthew meets Amy at the airport instead of waiting at the hotel.",
    "After Amy arrives: an evening walk on Pham Ngu Lao instead of rooftop drinks at Saigon Saigon.",
    "Hotel pin moved to The Hammock Hotel Fine Arts Museum, the recommended pick (not booked yet)."
   ]
@@ -653,7 +683,7 @@
  {
   "tab": "D3 Mon 21 Dec",
   "title": "Monday 21 December: museum, shops, cafés and a spa",
-  "sub": "Sleep in: Saigon. Matthew has meetings until 9 am; Amy may meet a friend today. Dry, 24 to 32°C.",
+  "sub": "Sleep in: Saigon. Matthew has meetings until 9 am. From 1 to 5:30 pm Amy shops with her friend while Matthew shops for menswear nearby; they meet up after. Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -739,9 +769,9 @@
     "time": "1–3 pm",
     "hotel": false,
     "flight": false,
-    "what": "Shopping on Dang Thi Nhu",
+    "what": "Amy and her friend: shopping on Dang Thi Nhu",
     "dur": "2h",
-    "details": "A short street of small local fashion and accessory shops next to the museum.",
+    "details": "Amy meets her friend here and they shop together until about 5:30 pm (Dang Thi Nhu, egg coffee, Le Soul, Cocosin). A short street of small local fashion and accessory shops next to the museum.",
     "img": null,
     "place": "Dang Thi Nhu",
     "lat": 10.7693,
@@ -765,10 +795,39 @@
    },
    {
     "n": 5,
+    "time": "1–5:30 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Matthew: menswear shopping at Saigon Square",
+    "dur": "4h 30m",
+    "details": "While Amy shops with her friend. Saigon Square is about a 5-minute walk from Dang Thi Nhu, with clothes, bags and shoes; good for the carry-on bag. Join Amy again if done early.",
+    "img": null,
+    "place": "Saigon Square",
+    "lat": 10.7727,
+    "lon": 106.6997,
+    "map": "https://www.google.com/maps/search/?api=1&query=Saigon%20Square%2C%20Ho%20Chi%20Minh%20City",
+    "commute": {
+     "time": "12:45–1 pm",
+     "mode": "w",
+     "icon": "🚶",
+     "label": "Walk",
+     "dur": "5 min",
+     "from": "Fine Arts Museum",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Ho%20Chi%20Minh%20City%20Fine%20Arts%20Museum&destination=Saigon%20Square%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+    },
+    "hours": "About 9 am – 9 pm daily",
+    "cost": "Free to browse",
+    "book": null,
+    "bookLabel": "No booking",
+    "tiktok": null,
+    "tag": null
+   },
+   {
+    "n": 6,
     "time": "3–4 pm",
     "hotel": false,
     "flight": false,
-    "what": "Little Hanoi Egg Coffee on Ky Con",
+    "what": "Amy and her friend: Little Hanoi Egg Coffee on Ky Con",
     "dur": "1h",
     "details": "Whipped egg-yolk coffee, a Hanoi classic.",
     "img": null,
@@ -793,11 +852,11 @@
     "tag": null
    },
    {
-    "n": 6,
+    "n": 7,
     "time": "4:05–4:30 pm",
     "hotel": false,
     "flight": false,
-    "what": "Le Soul",
+    "what": "Amy and her friend: Le Soul",
     "dur": "25 min",
     "details": "Amy's pick.",
     "img": null,
@@ -822,11 +881,11 @@
     "tag": null
    },
    {
-    "n": 7,
+    "n": 8,
     "time": "4:35–5:30 pm",
     "hotel": false,
     "flight": false,
-    "what": "Cocosin",
+    "what": "Amy and her friend: Cocosin",
     "dur": "55 min",
     "details": "Amy's pick.",
     "img": null,
@@ -851,13 +910,13 @@
     "tag": null
    },
    {
-    "n": 8,
+    "n": 9,
     "time": "5:30–6:30 pm",
     "hotel": true,
     "flight": false,
-    "what": "Back at the hotel",
+    "what": "Meet up and back at the hotel",
     "dur": "1h",
-    "details": "Drop the shopping and change for dinner.",
+    "details": "Matthew and Amy meet up again, drop the shopping and change for dinner.",
     "img": null,
     "place": "Hotel (District 1)",
     "lat": 10.7697,
@@ -880,7 +939,7 @@
     "tag": null
    },
    {
-    "n": 9,
+    "n": 10,
     "time": "6:30–7:45 pm",
     "hotel": false,
     "flight": false,
@@ -909,7 +968,7 @@
     "tag": null
    },
    {
-    "n": 10,
+    "n": 11,
     "time": "8–9:45 pm",
     "hotel": false,
     "flight": false,
@@ -938,7 +997,7 @@
     "tag": null
    },
    {
-    "n": 11,
+    "n": 12,
     "time": "10 pm",
     "hotel": true,
     "flight": false,
@@ -971,13 +1030,13 @@
    "A relaxed day around the Fine Arts Museum: brunch at Bo Ne Ba Nui, the museum, shopping on Dang Thi Nhu, egg coffee, Le Soul and Cocosin.",
    "Dinner at BAIETA, then Lang Spa (new, needs booking).",
    "Cholon (Thien Hau Temple) is dropped, and Cu Chi moves to the 20th. The Cafe Apartment moves to the 22nd.",
-   "Amy may meet a friend today."
+   "From 1 to 5:30 pm Amy shops with her friend while Matthew shops for menswear at Saigon Square nearby."
   ]
  },
  {
   "tab": "D4 Tue 22 Dec",
   "title": "Tuesday 22 December: last Saigon day, then the night bus (tentative)",
-  "sub": "Tentative: Amy planned this day before knowing some details, so it may change. Sleep on: the sleeper bus to Ha Tien. Amy may meet a friend at dinner. Dry, 24 to 32°C.",
+  "sub": "Tentative: Amy planned this day before knowing some details, so it may change. Sleep on: the sleeper bus to Ha Tien. Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -1186,7 +1245,7 @@
     "flight": false,
     "what": "Dinner at Man Moi",
     "dur": "1h 30m",
-    "details": "Amy may meet a friend here.",
+    "details": "",
     "img": null,
     "place": "Man Moi",
     "lat": 10.779,
@@ -1244,7 +1303,7 @@
     "flight": false,
     "what": "Board the sleeper bus",
     "dur": "15 min",
-    "details": "Meeting point: the bus company office at 20 Hoa Bang, Phuong Tan Son Nhi, Tan Phu. Overnight to Ha Tien.",
+    "details": "Meeting point: the bus company office at 20 Hoa Bang, Phuong Tan Son Nhi, Tan Phu. The 11 pm sleeper on VeXeRe, one shared double berth for Matthew and Amy, arriving in Ha Tien about 7 am. Luggage goes in the hold. Reviews say the bus can run late (one reported 4 hours), so keep snacks and a power bank.",
     "img": null,
     "place": "Sleeper bus office (Tan Phu)",
     "lat": 10.7975,
@@ -1259,10 +1318,10 @@
      "from": "Hotel (District 1)",
      "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=20%20Hoa%20Bang%2C%20Tan%20Son%20Nhi%2C%20Tan%20Phu%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
-    "hours": "",
+    "hours": "Leaves 11 pm",
     "cost": "Price not checked yet",
-    "book": "https://12go.asia/en/travel/ho-chi-minh-city/ha-tien",
-    "bookLabel": "To book",
+    "book": "https://vexere.com/en-US",
+    "bookLabel": "VeXeRe",
     "tiktok": null,
     "tag": null
    }
@@ -1286,7 +1345,7 @@
     "flight": false,
     "what": "Arrive in Ha Tien",
     "dur": "30 min",
-    "details": "The sleeper bus stops on 2/9 Street, To Chau, Ha Tien. Grab breakfast near the pier. If the bus runs late, take a later ferry; check the departures when booking.",
+    "details": "The sleeper bus stops on 2/9 Street, To Chau, Ha Tien. Grab breakfast near the pier. Reviews say the bus can run late, so check the later ferry departures when booking.",
     "img": null,
     "place": "Ha Tien bus stop",
     "lat": 10.3842,

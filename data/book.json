@@ -420,17 +420,13 @@
    "items": [
     {
      "title": "Sleeper bus, Saigon to Ha Tien",
-     "date": "Tue 22 Dec, about 11 pm",
+     "date": "Tue 22 Dec, 11 pm",
      "day": 4,
      "urgency": "soon",
      "status": "todo",
      "price": 36,
-     "notes": "Overnight sleeper bus from the office at 20 Hoa Bang, Phuong Tan Son Nhi, Tan Phu, arriving on 2/9 Street in Ha Tien at about 7 am. Amy's pick; the 22nd is still tentative. Price not checked yet.",
+     "notes": "VeXeRe, the 11 pm sleeper from the office at 20 Hoa Bang, Phuong Tan Son Nhi, Tan Phu: one shared double berth for Matthew and Amy, arriving on 2/9 Street in Ha Tien about 7 am. Reviews say it can run late (one reported 4 hours). Price not checked yet.",
      "links": [
-      {
-       "label": "🚌 12Go",
-       "url": "https://12go.asia/en/travel/ho-chi-minh-city/ha-tien"
-      },
       {
        "label": "🚌 VeXeRe",
        "url": "https://vexere.com/en-US"
