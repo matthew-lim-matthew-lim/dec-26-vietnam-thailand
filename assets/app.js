@@ -21,12 +21,12 @@
   const BASES = PLAN === 'amy' ? [
     { city: 'saigon', lat: 10.7697, lon: 106.6984, dates: '19–22 Dec', nights: 3, hotel: 'The Hammock Hotel Fine Arts Museum (recommended, not booked)', day: 0 },
     { city: 'bus', lat: 10.3842, lon: 104.486, dates: '22–23 Dec', nights: 1, hotel: 'Overnight sleeper bus to Ha Tien (tentative)', day: 3, by: 'u', stay: 'night' },
-    { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'Resort on Long Beach', day: 4, by: 'b' },
+    { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'InterContinental Phu Quoc (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
     { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },
   ] : [
     { city: 'saigon', lat: 10.7769, lon: 106.7009, dates: '19–22 Dec', nights: 3, hotel: 'Hotel in District 1', day: 0 },
     { city: 'hatien', lat: 10.3815, lon: 104.4875, dates: '22–23 Dec', nights: 1, hotel: 'Riverside hotel in Ha Tien, near the ferry', day: 3, by: 'u' },
-    { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'Resort on Long Beach', day: 4, by: 'b' },
+    { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'InterContinental Phu Quoc (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
     { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },
   ];
   const MODES = {
@@ -340,7 +340,7 @@
     $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2>${d.tentative ? '<p class="tentnote">Tentative: this day may still change.</p>' : ''}<p>${esc(d.sub)}</p>${diffBox()}`;
     $('#dayhead').querySelectorAll('[data-plan]').forEach((b) => b.addEventListener('click', () => setPlan(b.dataset.plan)));
     renderBar(d);
-    const hotelRow = hi ? `<li><button class="hotelrow" id="hotelRow">🏨 <span><b>${esc(hi.title)}</b><small>${getPick(hi.city) ? '★ ' + esc(getPick(hi.city)) : `${hi.options.length} options to compare`} · ${isBooked(hi) ? 'booked' : 'to book'}</small></span><span class="go">Choose →</span></button></li>` : '';
+    const hotelRow = hi ? `<li><button class="hotelrow" id="hotelRow">🏨 <span><b>${esc(hi.title)}</b><small>${isBooked(hi) ? esc(hi.options.map((o) => o.name).join(', ')) : getPick(hi.city) ? '★ ' + esc(getPick(hi.city)) : `${hi.options.length} options to compare`} · ${isBooked(hi) ? 'booked' : 'to book'}</small></span><span class="go">${isBooked(hi) ? 'See →' : 'Choose →'}</span></button></li>` : '';
     $('#timeline').innerHTML = hotelRow + d.stops.map((s, i) => {
       const lm = legMode(s);
       const move = s.commute ? `<li><button class="move" data-leg="${i}">${s.commute.icon} ${esc(s.commute.label)} · ${esc(s.commute.dur)}</button></li>`
@@ -529,7 +529,7 @@
     if (!it) {
       const pick = getPick(hi.city);
       return `<div class="bookbox"><b>🏨 ${esc(hi.title)}</b><div class="bpills">${pillsOf(hi)}</div>
-        ${pick ? `<p>★ Your pick: ${esc(pick)}</p>` : ''}<button class="bchoose" data-hotels>Compare ${hi.options.length} hotels →</button></div>`;
+        ${pick ? `<p>★ Your pick: ${esc(pick)}</p>` : ''}<button class="bchoose" data-hotels>${isBooked(hi) ? 'See the booked hotel' + (hi.options.length > 1 ? 's' : '') : `Compare ${hi.options.length} hotels`} →</button></div>`;
     }
     return `<div class="bookbox"><b>🎟️ ${esc(it.title)}</b><div class="bpills">${pillsOf(it)}</div>
       ${it.notes ? `<p>${esc(it.notes)}</p>` : ''}
@@ -755,10 +755,10 @@
       const [ul, uc] = URG[it.urgency] || URG.later;
       const pills = ss.map((x) => `<span class="bpill ${x.st === 'booked' ? 'ok' : ''}">${x.st === 'booked' ? '✓' : '○'} ${esc(x.who)} · ${x.st === 'booked' ? 'booked' : 'to book'}${x.price ? ' · ' + (x.st === 'booked' ? '' : '~') + fmt(x.price) : ''}</span>`).join('');
       const pick = it.city && getPick(it.city);
-      const opts = (it.options || []).length ? `<div class="bopts"><small class="muted">Shortlist on Trip.com. ${esc(book.hotelNote || '')}</small>${it.options.map((o) => `
+      const opts = (it.options || []).length ? `<div class="bopts"><small class="muted">${allDone ? 'Booked on Trip.com.' : `Shortlist on Trip.com. ${esc(book.hotelNote || '')}`}</small>${it.options.map((o) => `
         <div class="bopt${o.name === pick ? ' picked' : ''}"><div><b>${o.name === pick ? '★ ' : ''}${esc(o.name)}</b><small class="muted">${esc(o.note)}</small>
           <div class="links">${o.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div></div>
-          ${o.night ? `<span class="num">from ${fmt(o.night)}<small class="muted">/night</small></span>` : ''}</div>`).join('')}</div>` : '';
+          ${o.night ? `<span class="num">${allDone ? '' : 'from '}${fmt(o.night)}<small class="muted">/night</small></span>` : ''}</div>`).join('')}</div>` : '';
       const links = (it.links || []).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
       const plan = it.city ? `<button class="inplan" data-d="${it.day - 1}" data-hotels="1">See them on the map →</button>`
         : (it.day ? `<button class="inplan" data-d="${it.day - 1}">Day ${it.day} in the plan →</button>` : '');
