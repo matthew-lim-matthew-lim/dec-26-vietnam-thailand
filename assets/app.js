@@ -1,31 +1,14 @@
 // Trip site: click a dot on the map to see that stop, then step to the next one.
 (() => {
-  // Two versions of 19–23 Dec: Amy's plan (the default) and the old plan. The choice is kept in ?plan= and on this device.
-  const PLANS = {
-    amy: { name: "Amy's plan", suffix: '', other: 'old' },
-    old: { name: 'Old plan', suffix: '-old', other: 'amy' },
-  };
-  const PLAN = (() => {
-    const v = new URLSearchParams(location.search).get('plan');
-    if (PLANS[v]) return v;
-    try { const w = localStorage.getItem('plan'); if (PLANS[w]) return w; } catch (e) { /* storage blocked */ }
-    return 'amy';
-  })();
-  const DIFF_DAYS = 5; // days 1–5 (19–23 Dec) differ between the plans
   const CITY = { saigon: { name: 'Saigon', color: '#c2410c' }, hatien: { name: 'Ha Tien', color: '#15803d' },
     bus: { name: 'Night bus', color: '#15803d' },
     phuquoc: { name: 'Phu Quoc', color: '#0e7490' }, bangkok: { name: 'Bangkok', color: '#7c3aed' } };
   // Where each night is spent (index = day number - 1).
-  const SLEEP = ['saigon', 'saigon', 'saigon', PLAN === 'amy' ? 'bus' : 'hatien', 'phuquoc', 'phuquoc', 'phuquoc', 'phuquoc',
+  const SLEEP = ['saigon', 'saigon', 'saigon', 'bus', 'phuquoc', 'phuquoc', 'phuquoc', 'phuquoc',
     'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok'];
-  const BASES = PLAN === 'amy' ? [
+  const BASES = [
     { city: 'saigon', lat: 10.76876, lon: 106.69409, dates: '19–22 Dec', nights: 3, hotel: 'Nicecy Hotel Pham Ngu Lao, District 1 (booked)', day: 0 },
-    { city: 'bus', lat: 10.3842, lon: 104.486, dates: '22–23 Dec', nights: 1, hotel: 'Overnight sleeper bus to Ha Tien (tentative)', day: 3, by: 'u', stay: 'night' },
-    { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'InterContinental Phu Quoc (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
-    { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },
-  ] : [
-    { city: 'saigon', lat: 10.76876, lon: 106.69409, dates: '19–22 Dec', nights: 3, hotel: 'Nicecy Hotel Pham Ngu Lao, District 1 (booked)', day: 0 },
-    { city: 'hatien', lat: 10.3815, lon: 104.4875, dates: '22–23 Dec', nights: 1, hotel: 'Riverside hotel in Ha Tien, near the ferry', day: 3, by: 'u' },
+    { city: 'bus', lat: 10.3842, lon: 104.486, dates: '22–23 Dec', nights: 1, hotel: 'Overnight sleeper bus to Ha Tien', day: 3, by: 'u', stay: 'night' },
     { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'InterContinental Phu Quoc (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
     { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },
   ];
@@ -41,7 +24,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mobile = () => window.matchMedia('(max-width: 860px)').matches;
 
-  let trip = [], other = [], book = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
+  let trip = [], book = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
   // Google Maps Platform key. It only works on matthew-lim-matthew-lim.github.io (referrer restricted).
   const GKEY = 'AIzaSyC22mrrewNOFmwmXCY0waUHCl3sQ32IcR4';
   let map, layer, ghosts, arrows, legs = [], markers = new Map(), legMarkers = new Map(), selLeg = null;
@@ -119,7 +102,7 @@
     el.innerHTML = all + trip.map((d, i) => {
       const { num, date } = dayLabel(d);
       const c = CITY[SLEEP[i]];
-      return `<button role="tab" data-day="${i}" aria-selected="${i === day}"><small>Day ${num} · ${esc(date)}</small><b><span class="dot" style="background:${c.color}"></span>${esc(c.name)}${d.tentative ? ' <i class="tent">?</i>' : ''}</b></button>`;
+      return `<button role="tab" data-day="${i}" aria-selected="${i === day}"><small>Day ${num} · ${esc(date)}</small><b><span class="dot" style="background:${c.color}"></span>${esc(c.name)}</b></button>`;
     }).join('');
     el.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => go(+b.dataset.day, 0)));
     const on = el.querySelector('[aria-selected=true]');
@@ -246,31 +229,6 @@
     });
   }
 
-  // Compare a day with the same day in the other plan, by what each stop is.
-  const key = (s) => s.what.toLowerCase();
-  function isNew(s) {
-    if (day >= DIFF_DAYS || !other[day]) return false;
-    return !other[day].stops.some((o) => key(o) === key(s));
-  }
-  function diffBox() {
-    if (day >= DIFF_DAYS || !other[day]) return '';
-    const amyDay = (PLAN === 'amy' ? trip : other)[day];
-    const gone = other[day].stops.filter((o) => !trip[day].stops.some((s) => key(s) === key(o)));
-    const goneLabel = PLAN === 'amy' ? 'In the old plan, not here' : "Replaced in Amy's plan";
-    return `<details class="diff" open><summary>${PLAN === 'amy' ? 'What changed from the old plan' : "What Amy's plan changes"}</summary>
-      <ul>${(amyDay.changes || []).map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-      ${gone.length ? `<p><b>${goneLabel}:</b> ${gone.map((o) => `${esc(o.time)} ${esc(o.what)}`).join(' · ')}</p>` : ''}
-      <p class="muted">Stops tagged <em class="newbadge">${PLAN === 'amy' ? 'new' : 'old only'}</em> are not in the ${PLAN === 'amy' ? 'old plan' : "Amy's plan"}. <button class="linkbtn" data-plan="${PLANS[PLAN].other}">Switch to ${PLANS[PLANS[PLAN].other].name} →</button></p>
-    </details>`;
-  }
-
-  function setPlan(p) {
-    if (p === PLAN || !PLANS[p]) return;
-    try { localStorage.setItem('plan', p); } catch (e) { /* storage blocked */ }
-    const u = new URL(location.href); u.searchParams.set('plan', p);
-    location.href = u.toString();
-  }
-
   function renderDay() {
     const d = trip[day];
     const color = CITY[SLEEP[day]].color;
@@ -337,8 +295,7 @@
     if (pts.length > 1) map.fitBounds(pts, { ...fitPad(), maxZoom: 15 });
     else if (pts.length === 1) map.setView(pts[0], 14);
 
-    $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2>${d.tentative ? '<p class="tentnote">Tentative: this day may still change.</p>' : ''}<p>${esc(d.sub)}</p>${diffBox()}`;
-    $('#dayhead').querySelectorAll('[data-plan]').forEach((b) => b.addEventListener('click', () => setPlan(b.dataset.plan)));
+    $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2><p>${esc(d.sub)}</p>`;
     renderBar(d);
     const hotelRow = hi ? `<li><button class="hotelrow" id="hotelRow">🏨 <span><b>${esc(hi.title)}</b><small>${isBooked(hi) ? esc(hi.options.map((o) => o.name).join(', ')) : getPick(hi.city) ? '★ ' + esc(getPick(hi.city)) : `${hi.options.length} options to compare`} · ${isBooked(hi) ? 'booked' : 'to book'}</small></span><span class="go">${isBooked(hi) ? 'See →' : 'Choose →'}</span></button></li>` : '';
     $('#timeline').innerHTML = hotelRow + d.stops.map((s, i) => {
@@ -346,8 +303,7 @@
       const move = s.commute ? `<li><button class="move" data-leg="${i}">${s.commute.icon} ${esc(s.commute.label)} · ${esc(s.commute.dur)}</button></li>`
         : (lm === 'f' ? `<li><button class="move" data-fl="${i}">✈️ Flight</button></li>` : '');
       const bi = bookMode && itemFor(day, s.what);
-      const nw = isNew(s) ? `<em class="newbadge">${PLAN === 'amy' ? 'new' : 'old only'}</em>` : '';
-      const badge = nw + (bi ? `<em class="bbadge ${isBooked(bi) ? 'ok' : ''}">${isBooked(bi) ? '✓ booked' : '○ to book'}</em>` : '');
+      const badge = (bi ? `<em class="bbadge ${isBooked(bi) ? 'ok' : ''}">${isBooked(bi) ? '✓ booked' : '○ to book'}</em>` : '');
       return `${move}<li><button class="stop${s.tour ? ' tour' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}</span><span>${label(s)}${badge}</span></button></li>`;
     }).join('');
     $('#timeline').querySelectorAll('.stop').forEach((b) => b.addEventListener('click', () => go(day, +b.dataset.i)));
@@ -866,17 +822,9 @@
   });
 
 
-  document.querySelectorAll('.plan button').forEach((b) => {
-    b.classList.toggle('on', b.dataset.plan === PLAN);
-    b.setAttribute('aria-pressed', b.dataset.plan === PLAN);
-    b.addEventListener('click', () => setPlan(b.dataset.plan));
-  });
-  if (PLAN === 'old') $('#stayLine').textContent = '19 Dec 2026 – 3 Jan 2027 · Saigon, Ha Tien, Phu Quoc, Bangkok · old plan';
-
-  const sfx = PLANS[PLAN].suffix, ofx = PLANS[PLANS[PLAN].other].suffix;
-  Promise.all([`trip${sfx}`, `budget${sfx}`, 'media', 'places', 'steps', 'tiktok', `book${sfx}`, `trip${ofx}`].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
-    .then(([t, b, m, p, st, tk, bk, ot]) => {
-      trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk; other = ot;
+  Promise.all(['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
+    .then(([t, b, m, p, st, tk, bk]) => {
+      trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk;
       trip.forEach((d) => d.stops.forEach((x) => { x.tour = /tour|boat/i.test((steps[x.what] || {}).label || ''); }));
       initMap(); initSheet(); initDayWheel(); renderBudget(); renderSpots(); renderBook();
       document.body.classList.toggle('bookmode', bookMode);
