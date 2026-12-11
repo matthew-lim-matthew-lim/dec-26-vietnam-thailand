@@ -2,7 +2,7 @@
  {
   "tab": "D1 Sat 19 Dec",
   "title": "Saturday 19 December: arrive in Ho Chi Minh City",
-  "sub": "Sleep in: Saigon (District 1). Matthew lands at 5:05 am and has the day to himself; Amy lands at 8:55 pm. Dry, 24 to 32°C. Times are Vietnam time (Sydney is 4 hours ahead, Hong Kong 1 hour ahead).",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao, District 1 (booked). Matthew lands at 5:05 am and has the day to himself; Amy lands at 8:55 pm. Dry, 24 to 32°C. Times are Vietnam time (Sydney is 4 hours ahead, Hong Kong 1 hour ahead).",
   "stops": [
    {
     "n": 1,
@@ -53,12 +53,12 @@
     "flight": false,
     "what": "Drop bags at the hotel",
     "dur": "30 min",
-    "details": "Standard check-in is 2 pm. Leave bags at reception and freshen up, or pay for early check-in (often about half a night) if he needs to sleep first.",
+    "details": "Nicecy Hotel Pham Ngu Lao, 175/4 Pham Ngu Lao, District 1: booked on Trip.com for 19 to 22 Dec (non-refundable). Check-in is from 2 pm, so leave bags at reception and freshen up, or ask about early check-in if he needs to sleep first.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "6–6:30 am",
      "mode": "d",
@@ -66,7 +66,7 @@
      "label": "Grab to District 1 (about 150,000–200,000 VND)",
      "dur": "30 min",
      "from": "Tan Son Nhat airport",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -94,8 +94,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "15 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Pho%20Hoa%20Pasteur%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Pho%20Hoa%20Pasteur%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -227,12 +227,12 @@
     "flight": false,
     "what": "Check in and sleep off the flight",
     "dur": "3h 15m",
-    "details": "Room should be ready from about 2 pm. Nap and shower.",
+    "details": "Check-in is from 2 pm. Nap and shower.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "1:15–1:30 pm",
      "mode": "w",
@@ -240,7 +240,7 @@
      "label": "Walk",
      "dur": "15 min",
      "from": "com tam spot",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=com%20tam%2C%20District%201%2C%20Ho%20Chi%20Minh%20City&destination=District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=com%20tam%2C%20District%201%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "",
     "cost": "",
@@ -268,8 +268,8 @@
      "icon": "🚶",
      "label": "Walk",
      "dur": "15 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Ben%20Thanh%20Market%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Ben%20Thanh%20Market%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "Market about 7 am – 6 pm; night market outside after 6 pm",
     "cost": "Free",
@@ -366,10 +366,10 @@
     "dur": "15 min",
     "details": "Matthew walks back from Nguyen Hue to meet her.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "9:15–9:45 pm",
      "mode": "d",
@@ -377,7 +377,7 @@
      "label": "Amy: Grab from the airport (about 150,000–200,000 VND)",
      "dur": "30 min",
      "from": "Tan Son Nhat airport",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -405,8 +405,8 @@
      "icon": "🚶",
      "label": "Walk",
      "dur": "10 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Saigon%20Saigon%20Rooftop%20Bar%2C%20Caravelle%20Hotel%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Saigon%20Saigon%20Rooftop%20Bar%2C%20Caravelle%20Hotel%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "About 4 pm–late",
     "cost": "Free entry; cocktails about 200,000–300,000 VND (A$12–18)",
@@ -420,7 +420,7 @@
  {
   "tab": "D2 Sun 20 Dec",
   "title": "Sunday 20 December: Mekong Delta day trip",
-  "sub": "Sleep in: Saigon. Dry, 24 to 32°C.",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao (booked). Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -431,10 +431,10 @@
     "dur": "15 min",
     "details": "Small-group or private Mekong tour picks you up at the hotel.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Mekong_delta.jpg/500px-Mekong_delta.jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "Tour runs about 7 am – 5 pm",
     "cost": "Small-group tour about US$35–70 (A$55–110), lunch included",
@@ -462,8 +462,8 @@
      "icon": "🚕",
      "label": "Tour bus to Ben Tre (85 km)",
      "dur": "2h",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Ben%20Tre%2C%20Vietnam&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Ben%20Tre%2C%20Vietnam&travelmode=driving"
     },
     "hours": "Part of the tour",
     "cost": "Included in the tour",
@@ -523,10 +523,10 @@
     "dur": "1h 30m",
     "details": "Shower and rest.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ho_Chi_Minh_City_Skyline_(night).jpg/500px-Ho_Chi_Minh_City_Skyline_(night).jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "2:45–4:45 pm",
      "mode": "d",
@@ -534,7 +534,7 @@
      "label": "Tour bus back to District 1",
      "dur": "2h",
      "from": "Ben Tre",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Ben%20Tre%2C%20Vietnam&destination=District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Ben%20Tre%2C%20Vietnam&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -562,8 +562,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "10 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Banh%20Mi%20Huynh%20Hoa%2C%2026%20Le%20Thi%20Rieng%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Banh%20Mi%20Huynh%20Hoa%2C%2026%20Le%20Thi%20Rieng%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "About 6 am – 10 pm daily",
     "cost": "About 70,000 VND (A$4) per banh mi",
@@ -577,7 +577,7 @@
  {
   "tab": "D3 Mon 21 Dec",
   "title": "Monday 21 December: Cholon and the Cu Chi Tunnels",
-  "sub": "Sleep in: Saigon. Dry, 24 to 32°C.",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao (booked). Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -588,10 +588,10 @@
     "dur": "4h",
     "details": "Sydney morning calls from the hotel. Amy sleeps in.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ho_Chi_Minh_City_Skyline_(night).jpg/500px-Ho_Chi_Minh_City_Skyline_(night).jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -609,10 +609,10 @@
     "dur": "45 min",
     "details": "Hotel breakfast or egg coffee nearby.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/B%C3%A1nh_m%C3%AC.jpg/500px-B%C3%A1nh_m%C3%AC.jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -640,8 +640,8 @@
      "icon": "🚕",
      "label": "Grab to Cholon",
      "dur": "20 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Thien%20Hau%20Temple%2C%20Cholon%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Thien%20Hau%20Temple%2C%20Cholon%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "Temple about 6 am – 5 pm daily",
     "cost": "Free",
@@ -659,10 +659,10 @@
     "dur": "15 min",
     "details": "The Cu Chi tour bus collects you at about 12:30 pm.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ho_Chi_Minh_City_Skyline_(night).jpg/500px-Ho_Chi_Minh_City_Skyline_(night).jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "11:55 am – 12:15 pm",
      "mode": "d",
@@ -670,7 +670,7 @@
      "label": "Grab back",
      "dur": "20 min",
      "from": "Thien Hau Temple",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Thien%20Hau%20Temple%2C%20Cholon%2C%20Ho%20Chi%20Minh%20City&destination=District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Thien%20Hau%20Temple%2C%20Cholon%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -698,8 +698,8 @@
      "icon": "🚕",
      "label": "Tour bus to Cu Chi (pickup at the hotel about 12:30 pm)",
      "dur": "1h 30m",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Cu%20Chi%20Tunnels%20Ben%20Dinh&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Cu%20Chi%20Tunnels%20Ben%20Dinh&travelmode=driving"
     },
     "hours": "Tour runs about 12:30–6:30 pm",
     "cost": "Half-day group tour about US$25–35 (A$40–55), entry included",
@@ -717,10 +717,10 @@
     "dur": "1h",
     "details": "Shower and change.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ho_Chi_Minh_City_Skyline_(night).jpg/500px-Ho_Chi_Minh_City_Skyline_(night).jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "4:30–6 pm",
      "mode": "d",
@@ -728,7 +728,7 @@
      "label": "Tour bus back to District 1",
      "dur": "1h 30m",
      "from": "Cu Chi Tunnels",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Cu%20Chi%20Tunnels%20Ben%20Dinh&destination=District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Cu%20Chi%20Tunnels%20Ben%20Dinh&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -756,8 +756,8 @@
      "icon": "🚶",
      "label": "Walk",
      "dur": "10 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Nguyen%20Hue%20Walking%20Street%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Nguyen%20Hue%20Walking%20Street%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "",
     "cost": "",
@@ -811,10 +811,10 @@
     "dur": "4h",
     "details": "Sydney morning calls from the hotel. Amy sleeps in.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ho_Chi_Minh_City_Skyline_(night).jpg/500px-Ho_Chi_Minh_City_Skyline_(night).jpg",
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -830,12 +830,12 @@
     "flight": false,
     "what": "Breakfast and check out",
     "dur": "45 min",
-    "details": "Pack light for the bus; keep snacks, water and a jacket for the air-con in a day bag.",
+    "details": "Check-out is by 12 pm. Pack light for the bus; keep snacks, water and a jacket for the air-con in a day bag.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7769,
-    "lon": 106.7009,
-    "map": "https://www.google.com/maps/search/?api=1&query=District%201%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -863,8 +863,8 @@
      "icon": "🚕",
      "label": "Grab to Mien Tay bus station (about 150,000–200,000 VND)",
      "dur": "45 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=District%201%2C%20Ho%20Chi%20Minh%20City&destination=Mien%20Tay%20Bus%20Station%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Mien%20Tay%20Bus%20Station%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "Buses about every 1–2 hours, day and night",
     "cost": "About 250,000–350,000 VND (A$15–21)",
@@ -1584,7 +1584,7 @@
      "label": "Scooter two-up north (30 km, main road)",
      "dur": "45 min",
      "from": "scooter shop",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=scooter%20rental%2C%20WorldHotels%20Long%20Beach%20Resort%20Phu%20Quoc&destination=Vinpearl%20Safari%20Phu%20Quoc&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=scooter%20rental%2C%20Long%20Beach%2C%20Phu%20Quoc&destination=Vinpearl%20Safari%20Phu%20Quoc&travelmode=driving"
     },
     "hours": "9 am – 4 pm daily",
     "cost": "About 650,000 VND (A$40); combo with VinWonders costs more",

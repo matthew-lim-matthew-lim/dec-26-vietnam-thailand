@@ -19,12 +19,12 @@
   const SLEEP = ['saigon', 'saigon', 'saigon', PLAN === 'amy' ? 'bus' : 'hatien', 'phuquoc', 'phuquoc', 'phuquoc', 'phuquoc',
     'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok', 'bangkok'];
   const BASES = PLAN === 'amy' ? [
-    { city: 'saigon', lat: 10.7697, lon: 106.6984, dates: '19–22 Dec', nights: 3, hotel: 'The Hammock Hotel Fine Arts Museum (recommended, not booked)', day: 0 },
+    { city: 'saigon', lat: 10.76876, lon: 106.69409, dates: '19–22 Dec', nights: 3, hotel: 'Nicecy Hotel Pham Ngu Lao, District 1 (booked)', day: 0 },
     { city: 'bus', lat: 10.3842, lon: 104.486, dates: '22–23 Dec', nights: 1, hotel: 'Overnight sleeper bus to Ha Tien (tentative)', day: 3, by: 'u', stay: 'night' },
     { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'InterContinental Phu Quoc (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
     { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },
   ] : [
-    { city: 'saigon', lat: 10.7769, lon: 106.7009, dates: '19–22 Dec', nights: 3, hotel: 'Hotel in District 1', day: 0 },
+    { city: 'saigon', lat: 10.76876, lon: 106.69409, dates: '19–22 Dec', nights: 3, hotel: 'Nicecy Hotel Pham Ngu Lao, District 1 (booked)', day: 0 },
     { city: 'hatien', lat: 10.3815, lon: 104.4875, dates: '22–23 Dec', nights: 1, hotel: 'Riverside hotel in Ha Tien, near the ferry', day: 3, by: 'u' },
     { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'InterContinental Phu Quoc (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
     { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },

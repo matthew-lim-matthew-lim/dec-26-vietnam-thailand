@@ -2,7 +2,7 @@
  {
   "tab": "D1 Sat 19 Dec",
   "title": "Saturday 19 December: arrive in Ho Chi Minh City",
-  "sub": "Sleep in: Saigon (District 1). Matthew lands at 5:05 am and has the day to himself; Amy lands at 8:55 pm. Dry, 24 to 32°C. Times are Vietnam time (Sydney is 4 hours ahead, Hong Kong 1 hour ahead).",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao, District 1 (booked). Matthew lands at 5:05 am and has the day to himself; Amy lands at 8:55 pm. Dry, 24 to 32°C. Times are Vietnam time (Sydney is 4 hours ahead, Hong Kong 1 hour ahead).",
   "stops": [
    {
     "n": 1,
@@ -53,12 +53,12 @@
     "flight": false,
     "what": "Drop bags at the hotel",
     "dur": "30 min",
-    "details": "Standard check-in is 2 pm. Leave bags at reception and freshen up, or pay for early check-in (often about half a night) if he needs to sleep first.",
+    "details": "Nicecy Hotel Pham Ngu Lao, 175/4 Pham Ngu Lao, District 1: booked on Trip.com for 19 to 22 Dec (non-refundable). Check-in is from 2 pm, so leave bags at reception and freshen up, or ask about early check-in if he needs to sleep first.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "6–6:30 am",
      "mode": "d",
@@ -66,7 +66,7 @@
      "label": "Grab to District 1 (about 150,000–200,000 VND)",
      "dur": "30 min",
      "from": "Tan Son Nhat airport",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -94,8 +94,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "15 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=Pho%20Hoa%20Pasteur%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Pho%20Hoa%20Pasteur%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -227,12 +227,12 @@
     "flight": false,
     "what": "Check in and sleep off the flight",
     "dur": "3h 15m",
-    "details": "Room should be ready from about 2 pm. Nap and shower.",
+    "details": "Check-in is from 2 pm. Nap and shower.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "1:15–1:30 pm",
      "mode": "w",
@@ -240,7 +240,7 @@
      "label": "Walk",
      "dur": "15 min",
      "from": "com tam spot",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=com%20tam%2C%20District%201%2C%20Ho%20Chi%20Minh%20City&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=com%20tam%2C%20District%201%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "",
     "cost": "",
@@ -268,8 +268,8 @@
      "icon": "🚶",
      "label": "Walk",
      "dur": "15 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=Ben%20Thanh%20Market%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Ben%20Thanh%20Market%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "Market about 7 am – 6 pm; night market outside after 6 pm",
     "cost": "Free",
@@ -395,10 +395,10 @@
     "dur": "15 min",
     "details": "Drop Amy's bag.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "9:30–10 pm",
      "mode": "d",
@@ -406,7 +406,7 @@
      "label": "Grab to the hotel together (about 150,000–200,000 VND)",
      "dur": "30 min",
      "from": "Tan Son Nhat airport",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tan%20Son%20Nhat%20International%20Airport&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -434,8 +434,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "15 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=Pham%20Ngu%20Lao%20Street%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Pham%20Ngu%20Lao%20Street%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "Busy until late",
     "cost": "Free",
@@ -448,14 +448,13 @@
   "changes": [
    "Same day as before, stop for stop, from Amy's plan.",
    "Matthew meets Amy at the airport instead of waiting at the hotel.",
-   "After Amy arrives: an evening walk on Pham Ngu Lao instead of rooftop drinks at Saigon Saigon.",
-   "Hotel pin moved to The Hammock Hotel Fine Arts Museum, the recommended pick (not booked yet)."
+   "After Amy arrives: an evening walk on Pham Ngu Lao instead of rooftop drinks at Saigon Saigon."
   ]
  },
  {
   "tab": "D2 Sun 20 Dec",
   "title": "Sunday 20 December: Mekong Delta and Cu Chi Tunnels tour",
-  "sub": "Sleep in: Saigon. One long tour day covering both the Mekong Delta and the Cu Chi Tunnels. Dry, 24 to 32°C.",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao (booked). One long tour day covering both the Mekong Delta and the Cu Chi Tunnels. Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -466,10 +465,10 @@
     "dur": "1h 30m",
     "details": "Coffee before the pickup. Wear clothes that can get dusty for the tunnels.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -487,10 +486,10 @@
     "dur": "30 min",
     "details": "The Mekong Delta and Cu Chi Tunnels tour collects Matthew and Amy at the hotel or a nearby meeting point; the booking confirmation says which.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "Tour runs about 8 am – 7 pm",
     "cost": "About HK$249 each on GetYourGuide (about A$50), lunch included",
@@ -518,8 +517,8 @@
      "icon": "🚕",
      "label": "Tour bus to the Mekong Delta",
      "dur": "2h",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=My%20Tho%2C%20Mekong%20Delta%2C%20Vietnam&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=My%20Tho%2C%20Mekong%20Delta%2C%20Vietnam&travelmode=driving"
     },
     "hours": "Part of the tour",
     "cost": "Included in the tour",
@@ -653,10 +652,10 @@
     "dur": "",
     "details": "Meetings start at 5 am tomorrow for Matthew.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "10–10:10 pm",
      "mode": "d",
@@ -664,7 +663,7 @@
      "label": "Grab",
      "dur": "10 min",
      "from": "Tamarind",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tamarind%20bar%2C%20Ho%20Chi%20Minh%20City&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Tamarind%20bar%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -683,7 +682,7 @@
  {
   "tab": "D3 Mon 21 Dec",
   "title": "Monday 21 December: museum, shops, cafés and a spa",
-  "sub": "Sleep in: Saigon. Matthew has meetings until 9 am. From 1 to 5:30 pm Amy shops with her friend while Matthew shops for menswear nearby; they meet up after. Dry, 24 to 32°C.",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao (booked). Matthew has meetings until 9 am. From 1 to 5:30 pm Amy shops with her friend while Matthew shops for menswear nearby; they meet up after. Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -694,10 +693,10 @@
     "dur": "4h",
     "details": "Sydney morning calls from the hotel. Amy sleeps in until about 9.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -725,8 +724,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "20 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=Bo%20Ne%20Ba%20Nui%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Bo%20Ne%20Ba%20Nui%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -918,10 +917,10 @@
     "dur": "1h",
     "details": "Matthew and Amy meet up again, drop the shopping and change for dinner.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "5:30–5:40 pm",
      "mode": "d",
@@ -929,7 +928,7 @@
      "label": "Grab",
      "dur": "10 min",
      "from": "Cocosin",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Cocosin%2C%20Ho%20Chi%20Minh%20City&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Cocosin%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -957,8 +956,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "10 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=BAIETA%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=BAIETA%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -1005,10 +1004,10 @@
     "dur": "",
     "details": "Meetings again at 5 am for Matthew.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "9:45–10 pm",
      "mode": "d",
@@ -1016,7 +1015,7 @@
      "label": "Grab",
      "dur": "10 min",
      "from": "Lang Spa",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Lang%20Spa%2C%20Ho%20Chi%20Minh%20City&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Lang%20Spa%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -1047,10 +1046,10 @@
     "dur": "4h",
     "details": "Sydney morning calls from the hotel. Amy sleeps in.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -1066,12 +1065,12 @@
     "flight": false,
     "what": "Check out and store the luggage",
     "dur": "20 min",
-    "details": "Leave the bags at reception until the evening. Pack a small bag for the night bus: water, snacks, a jacket for the air-con.",
+    "details": "Check-out is by 12 pm. Leave the bags at reception until the evening. Pack a small bag for the night bus: water, snacks, a jacket for the air-con.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": null,
     "hours": "",
     "cost": "",
@@ -1099,8 +1098,8 @@
      "icon": "🚕",
      "label": "Grab",
      "dur": "10 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=Ngam%20Cafe%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=Ngam%20Cafe%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -1276,10 +1275,10 @@
     "dur": "1h",
     "details": "Collect the bags from the hotel and wait somewhere comfortable nearby.",
     "img": null,
-    "place": "Hotel (District 1)",
-    "lat": 10.7697,
-    "lon": 106.6984,
-    "map": "https://www.google.com/maps/search/?api=1&query=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Nicecy Hotel Pham Ngu Lao",
+    "lat": 10.76876,
+    "lon": 106.69409,
+    "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
      "time": "9–9:10 pm",
      "mode": "d",
@@ -1287,7 +1286,7 @@
      "label": "Grab",
      "dur": "10 min",
      "from": "Man Moi",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Man%20Moi%2C%20Ben%20Nghe%2C%20Ho%20Chi%20Minh%20City&destination=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Man%20Moi%2C%20Ben%20Nghe%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -1315,8 +1314,8 @@
      "icon": "🚕",
      "label": "Grab to Tan Phu",
      "dur": "about 40 min",
-     "from": "Hotel (District 1)",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=The%20Hammock%20Hotel%20Fine%20Arts%20Museum%2C%20Ho%20Chi%20Minh%20City&destination=20%20Hoa%20Bang%2C%20Tan%20Son%20Nhi%2C%20Tan%20Phu%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "from": "Nicecy Hotel Pham Ngu Lao",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&destination=20%20Hoa%20Bang%2C%20Tan%20Son%20Nhi%2C%20Tan%20Phu%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "Leaves 11 pm",
     "cost": "Price not checked yet",
@@ -1967,7 +1966,7 @@
      "label": "Scooter two-up north (30 km, main road)",
      "dur": "45 min",
      "from": "scooter shop",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=scooter%20rental%2C%20WorldHotels%20Long%20Beach%20Resort%20Phu%20Quoc&destination=Vinpearl%20Safari%20Phu%20Quoc&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=scooter%20rental%2C%20Long%20Beach%2C%20Phu%20Quoc&destination=Vinpearl%20Safari%20Phu%20Quoc&travelmode=driving"
     },
     "hours": "9 am – 4 pm daily",
     "cost": "About 650,000 VND (A$40); combo with VinWonders costs more",

@@ -81,106 +81,27 @@
    "title": "Hotels",
    "items": [
     {
-     "title": "Saigon, District 1 · 3 nights",
+     "title": "Saigon · 3 nights",
      "date": "19 – 22 Dec",
      "day": 1,
      "urgency": "now",
-     "status": "todo",
-     "price": 360,
-     "notes": "Needs a desk and good wifi for Matthew's meetings. Matthew arrives at 5:05 am, so ask about early check-in or bag drop.",
+     "status": "booked",
+     "price": 112.48,
+     "notes": "Booked on Trip.com (11 Dec), non-refundable, confirmed: Nicecy Hotel Pham Ngu Lao, 175/4 Pham Ngu Lao, District 1, 19 to 22 Dec. Check-in from 2 pm, check-out by 12 pm. Matthew arrives at 5:05 am on the 19th, so leave bags at reception until check-in. On the 22nd, check out by 12 pm and leave the bags at reception until the 11 pm bus.",
      "options": [
       {
-       "name": "La Doma en Adagio",
-       "note": "District 1. Google 4.7 (307). lastminute had it at about A$140 for all 3 nights. No pool.",
-       "trip": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-126489991/la-doma-en-adagio-sleep-and-heal/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJo1BMrukpdTEReIsqgkAZ3fQ",
-       "lat": 10.76003,
-       "lon": 106.69253,
+       "name": "Nicecy Hotel Pham Ngu Lao",
+       "note": "BOOKED, Sat 19 to Tue 22 Dec (3 nights), non-refundable, confirmed. 175/4 Pham Ngu Lao, District 1. Check-in from 2 pm, check-out by 12 pm.",
+       "pid": "ChIJIXIul98vdTERhTgtJ6lmsHg",
+       "lat": 10.76876,
+       "lon": 106.69409,
        "links": [
         {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-126489991/la-doma-en-adagio-sleep-and-heal/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
          "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=La%20Doma%20en%20Adagio%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJo1BMrukpdTEReIsqgkAZ3fQ"
-        }
-       ]
-      },
-      {
-       "name": "Amaya Saigon Boutique Hotel",
-       "note": "Le Thanh Ton, District 1, with pool. Google 4.9 (430). About A$550 for 3 nights on lastminute.",
-       "trip": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-131642329/amaya-saigon-boutique-hotel/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJBU7xyfsvdTERG8PRZcZF4sw",
-       "lat": 10.78095,
-       "lon": 106.70513,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-131642329/amaya-saigon-boutique-hotel/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Amaya%20Saigon%20Boutique%20Hotel%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJBU7xyfsvdTERG8PRZcZF4sw"
-        }
-       ]
-      },
-      {
-       "name": "Au Lac Legend Hotel",
-       "note": "District 1, with a pool and gym. Trip.com 8.8 (141 reviews).",
-       "trip": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-714427/au-lac-legend-hotel/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJSTqwHTcvdTERQjo-BiE7nQY",
-       "lat": 10.78087,
-       "lon": 106.69595,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-714427/au-lac-legend-hotel/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Au%20Lac%20Legend%20Hotel%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJSTqwHTcvdTERQjo-BiE7nQY"
+         "url": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg"
         }
        ],
-       "night": 99
-      },
-      {
-       "name": "Orchids Saigon Hotel",
-       "note": "District 1. Trip.com 8.9 (210 reviews).",
-       "trip": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-23963505/orchids-saigon-hotel/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJeYOoCOUvdTERDmQEQunuUz8",
-       "lat": 10.78107,
-       "lon": 106.69548,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-23963505/orchids-saigon-hotel/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Orchids%20Saigon%20Hotel%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJeYOoCOUvdTERDmQEQunuUz8"
-        }
-       ],
-       "night": 144
-      },
-      {
-       "name": "PARK VIEW Avalon Apartment District 1",
-       "note": "Serviced apartment: more room and a washing machine. Trip.com 9.0 (464 reviews).",
-       "trip": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-131766890/park-view-avalon-apartment-district-1-hcm-city/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJVVVlajcvdTERZKpfD3lWaC0",
-       "lat": 10.77966,
-       "lon": 106.6955,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/ho-chi-minh-city-hotel-detail-131766890/park-view-avalon-apartment-district-1-hcm-city/?checkIn=2026-12-19&checkOut=2026-12-22&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=PARK%20VIEW%20Avalon%20Apartment%20District%201%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJVVVlajcvdTERZKpfD3lWaC0"
-        }
-       ],
-       "night": 92
+       "night": 37.49
       }
      ],
      "city": "saigon",
