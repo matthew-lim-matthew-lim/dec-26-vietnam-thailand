@@ -200,107 +200,51 @@
      "nights": 3
     },
     {
-     "title": "Phu Quoc resort · 4 nights",
+     "title": "Phu Quoc · 4 nights (2 hotels)",
      "date": "23 – 27 Dec",
      "day": 5,
      "urgency": "now",
-     "status": "todo",
-     "price": 600,
-     "notes": "Christmas is peak season; good places start around A$1,400 for the 4 nights, so book early.",
+     "status": "booked",
+     "price": 1286.89,
+     "notes": "Booked on Trip.com (11 Dec), both non-refundable with breakfast. 23 Dec: InterContinental Phu Quoc Long Beach Resort (A$488.72, still confirming, expected by 12 Dec). 24 to 27 Dec: WorldHotels Long Beach Resort (A$798.17, confirmed). Hotel move on the 24th: check out of the InterContinental by 12 pm, check in to WorldHotels from 2 pm.",
      "options": [
       {
-       "name": "Soul Boutique Hotel Phu Quoc",
-       "note": "Bai Truong (Long Beach) complex, with pool. Google 4.8 (810). About A$1,410 for 4 nights on lastminute.",
-       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-121955047/soul-boutique-hotel-phu-quoc/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJEUkRcwCTpzEREkP4pNOORIE",
-       "lat": 10.11667,
-       "lon": 103.98146,
+       "name": "InterContinental Phu Quoc Long Beach Resort",
+       "note": "BOOKED, Wed 23 to Thu 24 Dec (1 night). Classic Room 49 m², breakfast included, non-refundable. Check-in from 3 pm, check-out by 12 pm. Trip.com still shows it as confirming (expected by 12 Dec).",
+       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-15858542/intercontinental-phu-quoc-long-beach-resort/?checkIn=2026-12-23&checkOut=2026-12-24&adult=2&crn=1&curr=AUD&locale=en-AU",
+       "pid": "ChIJQ4JcfECSpzER9dUT9AlYDJk",
+       "lat": 10.11244,
+       "lon": 103.98351,
        "links": [
         {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-121955047/soul-boutique-hotel-phu-quoc/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU"
+         "label": "🏨 Trip.com",
+         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-15858542/intercontinental-phu-quoc-long-beach-resort/?checkIn=2026-12-23&checkOut=2026-12-24&adult=2&crn=1&curr=AUD&locale=en-AU"
         },
         {
          "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Soul%20Boutique%20Hotel%20Phu%20Quoc%2C%20Phu%20Quoc&query_place_id=ChIJEUkRcwCTpzEREkP4pNOORIE"
-        }
-       ]
-      },
-      {
-       "name": "Sunset Beach Resort & Spa",
-       "note": "Beachfront on Long Beach, with a fire show at night. Trip.com 9.1.",
-       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-47773336/sunset-beach-resort-spa-beachfront-pirate-fire-show/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJ87sKk4eMpzERAGTfS_BgDB0",
-       "lat": 10.20014,
-       "lon": 103.96275,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-47773336/sunset-beach-resort-spa-beachfront-pirate-fire-show/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Sunset%20Beach%20Resort%20%26%20Spa%2C%20Phu%20Quoc&query_place_id=ChIJ87sKk4eMpzERAGTfS_BgDB0"
+         "url": "https://www.google.com/maps/search/?api=1&query=InterContinental%20Phu%20Quoc%20Long%20Beach%20Resort&query_place_id=ChIJQ4JcfECSpzER9dUT9AlYDJk"
         }
        ],
-       "night": 141
+       "night": 488.72
       },
       {
-       "name": "La Vita Bliss Phu Quoc",
-       "note": "Short walk to the beach, with pools. Trip.com 8.6.",
-       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-134114109/la-vita-bliss-phu-quoc/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJK441EP6TpzER86K9-dsmWc4",
-       "lat": 10.11563,
-       "lon": 103.98288,
+       "name": "WorldHotels Long Beach Resort Phu Quoc",
+       "note": "BOOKED, Thu 24 to Sun 27 Dec (3 nights). Deluxe King Garden View, breakfast included, non-refundable, confirmed. 152 Tran Hung Dao, Cua Lap. Check-in from 2 pm, check-out by 12 pm.",
+       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-132974183/worldhotels-long-beach-resort-phu-quoc/?checkIn=2026-12-24&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU",
+       "pid": "ChIJFWslYgCNpzERgLUvblBUfB0",
+       "lat": 10.18881,
+       "lon": 103.9664,
        "links": [
         {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-134114109/la-vita-bliss-phu-quoc/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU"
+         "label": "🏨 Trip.com",
+         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-132974183/worldhotels-long-beach-resort-phu-quoc/?checkIn=2026-12-24&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU"
         },
         {
          "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=La%20Vita%20Bliss%20Phu%20Quoc%2C%20Phu%20Quoc&query_place_id=ChIJK441EP6TpzER86K9-dsmWc4"
+         "url": "https://www.google.com/maps/search/?api=1&query=WorldHotels%20Long%20Beach%20Resort%20Phu%20Quoc&query_place_id=ChIJFWslYgCNpzERgLUvblBUfB0"
         }
        ],
-       "night": 138
-      },
-      {
-       "name": "Best Western Premier Sonasea Phu Quoc",
-       "note": "Beach across the street, long pool. Trip.com 8.8.",
-       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-31583072/best-western-premier-sonasea-phu-quoc/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJH58ibXKSpzERN59OMqttOUY",
-       "lat": 10.13044,
-       "lon": 103.98062,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-31583072/best-western-premier-sonasea-phu-quoc/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Best%20Western%20Premier%20Sonasea%20Phu%20Quoc%2C%20Phu%20Quoc&query_place_id=ChIJH58ibXKSpzERN59OMqttOUY"
-        }
-       ],
-       "night": 230
-      },
-      {
-       "name": "Seashells Phu Quoc Hotel & Spa",
-       "note": "On the sea near Duong Dong, with pool. Trip.com 9.0.",
-       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-10200862/seashells-phu-quoc-hotel-and-spa/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJxfXY0YeMpzERVIRnrvcuBKE",
-       "lat": 10.21523,
-       "lon": 103.95816,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-10200862/seashells-phu-quoc-hotel-and-spa/?checkIn=2026-12-23&checkOut=2026-12-27&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Seashells%20Phu%20Quoc%20Hotel%20%26%20Spa%2C%20Phu%20Quoc&query_place_id=ChIJxfXY0YeMpzERVIRnrvcuBKE"
-        }
-       ],
-       "night": 285
+       "night": 266.06
       }
      ],
      "city": "phuquoc",
@@ -467,7 +411,7 @@
      "urgency": "later",
      "status": "todo",
      "price": 40,
-     "notes": "Rent through the resort when you arrive. Check the licence rules for riding in Vietnam first, and that the travel insurance covers it.",
+     "notes": "Rent through WorldHotels or a Long Beach shop that delivers to the hotel, from the 24th. Check the licence rules for riding in Vietnam first, and that the travel insurance covers it.",
      "stops": [
       [
        6,
@@ -550,7 +494,7 @@
      "urgency": "soon",
      "status": "todo",
      "price": 200,
-     "notes": "Book a table with the resort or a restaurant once the hotel is chosen.",
+     "notes": "Book a table with WorldHotels or a restaurant near Long Beach.",
      "stops": [
       [
        6,
