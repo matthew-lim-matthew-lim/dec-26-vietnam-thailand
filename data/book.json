@@ -289,7 +289,8 @@
        4,
        "Board the sleeper bus"
       ]
-     ]
+     ],
+     "who": "Amy"
     },
     {
      "title": "Ferry, Ha Tien to Phu Quoc",
@@ -351,6 +352,29 @@
        2,
        "Tour pickup"
       ]
+     ],
+     "who": "Amy"
+    },
+    {
+     "title": "Dinner at BAIETA",
+     "who": "Amy",
+     "date": "Mon 21 Dec, 6:30 pm",
+     "day": 3,
+     "urgency": "soon",
+     "status": "todo",
+     "price": 0,
+     "notes": "Amy's pick, before Lang Spa. Book a table for Matthew and Amy.",
+     "links": [
+      {
+       "label": "🔎 Search",
+       "url": "https://www.google.com/search?q=BAIETA%20Ho%20Chi%20Minh%20City%20reservation"
+      }
+     ],
+     "stops": [
+      [
+       3,
+       "Dinner at BAIETA"
+      ]
      ]
     },
     {
@@ -372,7 +396,8 @@
        3,
        "Lang Spa"
       ]
-     ]
+     ],
+     "who": "Amy"
     },
     {
      "title": "City tour (4-hour pass) and Pho Museum",
@@ -381,7 +406,7 @@
      "urgency": "later",
      "status": "todo",
      "price": 0,
-     "notes": "Amy is still deciding on this one; the 22nd may change. She noted hours of 9 am – 5:15 pm. Price not checked yet.",
+     "notes": "Amy's pick: a 4-hour city tour pass plus entry to the Pho Museum. She noted hours of 9 am – 5:15 pm. Price not checked yet.",
      "links": [
       {
        "label": "🎟️ GetYourGuide",
@@ -393,7 +418,8 @@
        4,
        "City tour (4-hour pass) and Pho Museum"
       ]
-     ]
+     ],
+     "who": "Amy"
     },
     {
      "title": "Christmas Eve and Christmas dinners",
