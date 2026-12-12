@@ -113,27 +113,26 @@
      "day": 5,
      "urgency": "now",
      "status": "booked",
-     "price": 1286.89,
-     "notes": "Booked on Trip.com (11 Dec), both non-refundable with breakfast. 23 Dec: InterContinental Phu Quoc Long Beach Resort (A$488.72, still confirming, expected by 12 Dec). 24 to 27 Dec: WorldHotels Long Beach Resort (A$798.17, confirmed). Hotel move on the 24th: check out of the InterContinental by 12 pm, check in to WorldHotels from 2 pm.",
+     "price": 1321.07,
+     "notes": "Booked on Trip.com (11 and 12 Dec), both non-refundable with breakfast. 23 Dec: Crowne Plaza Phu Quoc Starbay (A$522.90, confirmed 12 Dec; replaces the InterContinental booking, which the hotel could not confirm and Trip.com cancelled for free on 12 Dec). 24 to 27 Dec: WorldHotels Long Beach Resort (A$798.17, confirmed). Hotel move on the 24th: check out of the Crowne Plaza by 12 pm, check in to WorldHotels from 2 pm.",
      "options": [
       {
-       "name": "InterContinental Phu Quoc Long Beach Resort",
-       "note": "BOOKED, Wed 23 to Thu 24 Dec (1 night). Classic Room 49 m², breakfast included, non-refundable. Check-in from 3 pm, check-out by 12 pm. Trip.com still shows it as confirming (expected by 12 Dec).",
-       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-15858542/intercontinental-phu-quoc-long-beach-resort/?checkIn=2026-12-23&checkOut=2026-12-24&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJQ4JcfECSpzER9dUT9AlYDJk",
-       "lat": 10.11244,
-       "lon": 103.98351,
+       "name": "Crowne Plaza Phu Quoc Starbay by IHG",
+       "note": "BOOKED, Wed 23 to Thu 24 Dec (1 night). 1 King Standard Ocean View, breakfast for 2 included, free Wi-Fi, A$522.90, non-refundable and no changes, confirmed 12 Dec. Bai Dai, north-west coast. Check-in from 3 pm, check-out by 12 pm.",
+       "trip": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-68490848/crowne-plaza-phu-quoc-starbay/?checkIn=2026-12-23&checkOut=2026-12-24&adult=2&crn=1&curr=AUD&locale=en-AU",
+       "lat": 10.3375,
+       "lon": 103.8555,
        "links": [
         {
          "label": "🏨 Trip.com",
-         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-15858542/intercontinental-phu-quoc-long-beach-resort/?checkIn=2026-12-23&checkOut=2026-12-24&adult=2&crn=1&curr=AUD&locale=en-AU"
+         "url": "https://au.trip.com/hotels/phu-quoc-island-hotel-detail-68490848/crowne-plaza-phu-quoc-starbay/?checkIn=2026-12-23&checkOut=2026-12-24&adult=2&crn=1&curr=AUD&locale=en-AU"
         },
         {
          "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=InterContinental%20Phu%20Quoc%20Long%20Beach%20Resort&query_place_id=ChIJQ4JcfECSpzER9dUT9AlYDJk"
+         "url": "https://www.google.com/maps/search/?api=1&query=Crowne%20Plaza%20Phu%20Quoc%20Starbay"
         }
        ],
-       "night": 488.72
+       "night": 522.9
       },
       {
        "name": "WorldHotels Long Beach Resort Phu Quoc",
