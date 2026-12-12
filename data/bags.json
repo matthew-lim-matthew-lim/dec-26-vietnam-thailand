@@ -1,0 +1,84 @@
+{
+  "note": "Matthew's baggage allowance on each flight, from his Trip.com confirmations. Amy's flights are not covered here.",
+  "flights": [
+    {
+      "date": "Fri 18 Dec · 8:00 pm",
+      "flight": "VA989 · Virgin Australia",
+      "route": "Sydney → Brisbane",
+      "personal": "1 piece under the seat, max 45 × 33 × 20 cm",
+      "carryon": "1 piece, max 48 × 34 × 23 cm",
+      "weight": "8 kg for the carry-on piece",
+      "incl": "no",
+      "inclText": "No. The 8 kg is for the carry-on piece alone. The personal item has no stated weight limit and is not counted in the 8 kg (Virgin's rule is that no single item can be over 8 kg).",
+      "checked": false,
+      "checkedText": "No checked bag included"
+    },
+    {
+      "date": "Fri 18 Dec · 11:40 pm",
+      "flight": "VJ084 · Vietjet",
+      "route": "Brisbane → Saigon",
+      "personal": "1 small item",
+      "carryon": "1 piece, max 56 × 36 × 23 cm",
+      "weight": "7 kg total",
+      "incl": "yes",
+      "inclText": "Yes. 7 kg covers the personal item and the carry-on together.",
+      "checked": false,
+      "checkedText": "No checked bag included",
+      "transfer": "Separate tickets: collect bags at Brisbane and re-check them, domestic (D) to international (I) terminal, 3h 10m to do it."
+    },
+    {
+      "date": "Sun 27 Dec · 12:00 pm",
+      "flight": "VZ981 · Thai Vietjet",
+      "route": "Phu Quoc → Bangkok",
+      "personal": "1 small item",
+      "carryon": "1 piece, max 56 × 36 × 23 cm",
+      "weight": "7 kg total",
+      "incl": "yes",
+      "inclText": "Yes. 7 kg covers the personal item and the carry-on together.",
+      "checked": false,
+      "checkedText": "No checked bag included"
+    },
+    {
+      "date": "Sun 3 Jan · 8:35 am",
+      "flight": "AK891 · AirAsia",
+      "route": "Bangkok (Don Mueang) → Kuala Lumpur",
+      "personal": "1 piece, max 40 × 30 × 10 cm",
+      "carryon": "1 piece, max 56 × 36 × 23 cm",
+      "weight": "7 kg total",
+      "incl": "yes",
+      "inclText": "Yes. 7 kg covers the personal item and the carry-on together.",
+      "checked": true,
+      "checkedText": "20 kg checked bag included",
+      "transfer": "Collect bags at Kuala Lumpur and re-check them, terminal 2 to terminal 1, 7h 55m layover."
+    },
+    {
+      "date": "Sun 3 Jan · 7:50 pm, lands Mon 4 Jan 7:10 am",
+      "flight": "OD121 · Batik Air",
+      "route": "Kuala Lumpur → Sydney",
+      "personal": "1 small item",
+      "carryon": "1 piece, max 56 × 36 × 23 cm",
+      "weight": "7 kg total",
+      "incl": "yes",
+      "inclText": "Yes. 7 kg covers the personal item and the carry-on together.",
+      "checked": true,
+      "checkedText": "20 kg checked bag included"
+    }
+  ],
+  "suitcase": {
+    "title": "The suitcase",
+    "lines": [
+      "Silver ribbed aluminium hard case with a RIMOWA-stamped latch (may be a lookalike).",
+      "About 4 kg empty, going by the bathroom scale. That leaves about 3 kg for contents on a 7 kg flight, and less once the personal item is counted.",
+      "Probably larger than cabin size. Measure the height with the wheels and handle included and compare with 56 × 36 × 23 cm (Vietjet, AirAsia, Batik) and 48 × 34 × 23 cm (Virgin)."
+    ]
+  },
+  "options": {
+    "title": "Getting there with it",
+    "lines": [
+      "The three outbound flights (VA989, VJ084, VZ981) include no checked bag. The two flights home both include 20 kg.",
+      "Option 1: add paid checked bags to the outbound flights in Trip.com, under Manage Booking. Adding them before the flight is usually much cheaper than paying at the airport.",
+      "Option 2: leave the suitcase and take a soft duffle of about 35 L or less that fits 48 × 34 × 23 cm, so it works on the Virgin leg too. Keep it and the personal item to 7 kg together for the Vietjet flights."
+    ],
+    "link": { "label": "Trip.com Manage Booking", "url": "https://au.trip.com/order/all/" }
+  }
+}

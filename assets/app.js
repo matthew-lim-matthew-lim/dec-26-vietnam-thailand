@@ -24,7 +24,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mobile = () => window.matchMedia('(max-width: 860px)').matches;
 
-  let trip = [], book = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
+  let trip = [], book = null, bags = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
   // Google Maps Platform key. It only works on matthew-lim-matthew-lim.github.io (referrer restricted).
   const GKEY = 'AIzaSyC22mrrewNOFmwmXCY0waUHCl3sQ32IcR4';
   let map, layer, ghosts, arrows, legs = [], markers = new Map(), legMarkers = new Map(), selLeg = null;
@@ -751,6 +751,39 @@
     }));
   }
 
+  // "Baggage" page: Matthew's allowance on each flight, and what to do about the suitcase.
+  function renderBags() {
+    if (!bags) return;
+    const INCL = { yes: ['Includes personal item', 'yes'], no: ['Personal item extra', 'no'] };
+    const lines = (b) => `<section class="bsec"><h3>${esc(b.title)}</h3><div class="bcard"><ul class="baglist">${b.lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>
+      ${b.link ? `<div class="links"><a class="chip" href="${esc(b.link.url)}" target="_blank" rel="noopener">${esc(b.link.label)}</a></div>` : ''}</div></section>`;
+    $('#bagsView').innerHTML = `
+      <h2>Baggage</h2>
+      <p class="note">${esc(bags.note)}</p>
+      <section class="bsec"><h3>Does the weight limit include the personal item?</h3>
+        <div class="tablewrap"><table class="bagtable"><thead><tr><th>Flight</th><th>Cabin weight</th><th>Includes personal item?</th><th>Checked bag</th></tr></thead><tbody>
+        ${bags.flights.map((f) => `<tr><td><b>${esc(f.flight.split(' · ')[0])}</b><small class="muted">${esc(f.route)}</small></td><td>${esc(f.weight)}</td>
+          <td><span class="burg ${f.incl === 'yes' ? 'soon' : 'ok'}">${f.incl === 'yes' ? 'Yes, 7 kg total' : 'No, 8 kg carry-on only'}</span></td>
+          <td>${f.checked ? '<span class="burg ok">20 kg included</span>' : '<span class="burg now">None</span>'}</td></tr>`).join('')}
+        </tbody></table></div></section>
+      <section class="bsec"><h3>Each flight</h3><div class="bgrid2">
+      ${bags.flights.map((f) => {
+        const [il, ic] = INCL[f.incl];
+        return `<article class="bcard">
+        <div class="bhead"><div><h4>${esc(f.route)}</h4><small class="muted">${esc(f.date)} · ${esc(f.flight)}</small></div>
+          ${f.checked ? '<span class="burg ok">Checked bag included</span>' : '<span class="burg now">No checked bag</span>'}</div>
+        <dl class="bagdl">
+          <dt>Personal item</dt><dd>${esc(f.personal)}</dd>
+          <dt>Carry-on</dt><dd>${esc(f.carryon)}</dd>
+          <dt>Weight</dt><dd>${esc(f.weight)} <span class="bpill bincl ${ic}">${il}</span></dd>
+          <dt>Checked</dt><dd>${esc(f.checkedText)}</dd>
+        </dl>
+        <p>${esc(f.inclText)}</p>
+        ${f.transfer ? `<p class="bagnote">🔁 ${esc(f.transfer)}</p>` : ''}</article>`;
+      }).join('')}</div></section>
+      ${lines(bags.suitcase)}${lines(bags.options)}`;
+  }
+
   // "Popular on TikTok" page: the most-posted spots in each city, and where each sits in the plan.
   function renderSpots() {
     const where = (what) => {
@@ -808,8 +841,9 @@
     $('#budgetView').hidden = v !== 'budget';
     $('#spotsView').hidden = v !== 'spots';
     $('#bookView').hidden = v !== 'book';
-    document.body.classList.toggle('budget-on', v === 'budget' || v === 'spots' || v === 'book');
-    if (v === 'book') window.scrollTo(0, 0);
+    $('#bagsView').hidden = v !== 'bags';
+    document.body.classList.toggle('budget-on', v === 'budget' || v === 'spots' || v === 'book' || v === 'bags');
+    if (v === 'book' || v === 'bags') window.scrollTo(0, 0);
     if (v === 'spots') { fillSpotPhotos(); window.scrollTo(0, 0); }
     if (v === 'map') map.invalidateSize();
   }
@@ -822,16 +856,17 @@
   });
 
 
-  Promise.all(['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
-    .then(([t, b, m, p, st, tk, bk]) => {
-      trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk;
+  Promise.all(['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book', 'bags'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
+    .then(([t, b, m, p, st, tk, bk, bg]) => {
+      trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk; bags = bg;
       trip.forEach((d) => d.stops.forEach((x) => { x.tour = /tour|boat/i.test((steps[x.what] || {}).label || ''); }));
-      initMap(); initSheet(); initDayWheel(); renderBudget(); renderSpots(); renderBook();
+      initMap(); initSheet(); initDayWheel(); renderBudget(); renderSpots(); renderBook(); renderBags();
       document.body.classList.toggle('bookmode', bookMode);
       $('#bookToggle').setAttribute('aria-pressed', bookMode);
       $('#bookToggle').addEventListener('click', () => setBookMode(!bookMode));
       const h = location.hash.match(/^#day(\d+)\/(\d+)(\/leg)?/);
       if (location.hash === '#book') setView('book');
+      if (location.hash === '#bags') setView('bags');
       if (h && trip[+h[1] - 1]) {
         const di = +h[1] - 1, si = Math.min(+h[2] - 1, trip[di].stops.length - 1);
         go(di, si);

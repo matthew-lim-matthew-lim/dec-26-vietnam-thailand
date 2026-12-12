@@ -304,3 +304,19 @@ td.num,th.num,.num{text-align:right;font-variant-numeric:tabular-nums}
 
 /* No double-tap zoom on phones (pinch zoom still works) */
 html,body,button,a,.panel,.days,.top{touch-action:manipulation}
+
+/* Baggage page */
+.bagtable td small{display:block;font-size:.76rem;margin-top:2px}
+.bagtable .burg{display:inline-block}
+.bagdl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:.86rem}
+.bagdl dt{color:var(--muted)}
+.bagdl dd{margin:0}
+.bincl{margin-left:4px;font-size:.72rem;padding:2px 7px}
+.bincl.yes{background:#fef0c7;color:#93370d;border-color:transparent}
+.bincl.no{background:#dcfae6;color:#067647;border-color:transparent}
+.bagnote{background:var(--bg);border-radius:10px;padding:8px 10px}
+.baglist{margin:0;padding-left:18px;font-size:.88rem;line-height:1.5}
+.baglist li+li{margin-top:4px}
+.bags .bsec>.bcard .links a.chip{font-size:.82rem;border:1px solid var(--line);border-radius:999px;padding:5px 10px;text-decoration:none}
+@media (prefers-color-scheme:dark){.bincl.yes{background:#45310b;color:#fcd34d}.bincl.no{background:#0f3d24;color:#86efac}}
+@media (max-width:600px){.bagtable th:nth-child(2),.bagtable td:nth-child(2){display:none}.bagtable th,.bagtable td{padding:7px 8px}}
