@@ -172,9 +172,15 @@
   },
   {
    "category": "Travel insurance",
-   "planned": 200,
-   "item": "Two policies",
-   "notes": "Check it covers riding a scooter, as rider and passenger"
+   "planned": 118.96,
+   "item": "Matthew: Travel Insuranz Premier, 19 Dec to 4 Jan",
+   "notes": "Booked (12 Dec): Asia cover, A$200 excess"
+  },
+  {
+   "category": "Travel insurance",
+   "planned": 100,
+   "item": "Amy: travel insurance",
+   "notes": "Estimate, not bought yet. Check it covers riding pillion on a scooter"
   },
   {
    "category": "Visas",
