@@ -39,6 +39,24 @@
    "notes": "Booked on Trip.com: VZ981 12 pm (estimate until the receipt amount is known)"
   },
   {
+   "category": "Flights",
+   "planned": 118.9,
+   "item": "Matthew: checked bag, Sydney to Brisbane VA989, Fri 18 Dec",
+   "notes": "Booked on Trip.com (14 Dec): 23 kg"
+  },
+  {
+   "category": "Flights",
+   "planned": 74.5,
+   "item": "Matthew: checked bag, Brisbane to Saigon VJ084, Fri 18 Dec",
+   "notes": "Booked on Trip.com (14 Dec): 20 kg"
+  },
+  {
+   "category": "Flights",
+   "planned": 49.3,
+   "item": "Matthew: checked bag, Phu Quoc to Bangkok VZ981, Sun 27 Dec",
+   "notes": "Booked on Trip.com (14 Dec): 20 kg"
+  },
+  {
    "category": "Accommodation",
    "planned": 112.48,
    "item": "Saigon: Nicecy Hotel Pham Ngu Lao, 3 nights (19 to 22 Dec)",

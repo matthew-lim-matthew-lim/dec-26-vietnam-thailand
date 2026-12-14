@@ -764,14 +764,14 @@
         <div class="tablewrap"><table class="bagtable"><thead><tr><th>Flight</th><th>Cabin weight</th><th>Includes personal item?</th><th>Checked bag</th></tr></thead><tbody>
         ${bags.flights.map((f) => `<tr><td><b>${esc(f.flight.split(' · ')[0])}</b><small class="muted">${esc(f.route)}</small></td><td>${esc(f.weight)}</td>
           <td><span class="burg ${f.incl === 'yes' ? 'soon' : 'ok'}">${f.incl === 'yes' ? 'Yes, 7 kg total' : 'No, 8 kg carry-on only'}</span></td>
-          <td>${f.checked ? '<span class="burg ok">20 kg included</span>' : '<span class="burg now">None</span>'}</td></tr>`).join('')}
+          <td><span class="burg ${f.checked ? 'ok' : 'now'}">${esc(f.checkedShort || (f.checked ? '20 kg included' : 'None'))}</span></td></tr>`).join('')}
         </tbody></table></div></section>
       <section class="bsec"><h3>Each flight</h3><div class="bgrid2">
       ${bags.flights.map((f) => {
         const [il, ic] = INCL[f.incl];
         return `<article class="bcard">
         <div class="bhead"><div><h4>${esc(f.route)}</h4><small class="muted">${esc(f.date)} · ${esc(f.flight)}</small></div>
-          ${f.checked ? '<span class="burg ok">Checked bag included</span>' : '<span class="burg now">No checked bag</span>'}</div>
+          ${f.checked ? `<span class="burg ok">${f.checkedShort && f.checkedShort.includes('paid') ? 'Checked bag paid' : 'Checked bag included'}</span>` : '<span class="burg now">No checked bag</span>'}</div>
         <dl class="bagdl">
           <dt>Personal item</dt><dd>${esc(f.personal)}</dd>
           <dt>Carry-on</dt><dd>${esc(f.carryon)}</dd>
