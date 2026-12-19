@@ -1,0 +1,13 @@
+{
+  "about": "Actual spending on the trip, entered as it happens. amount is in currency (VND, AUD or THB); null means the amount wasn't given yet and it is left out of totals. rates are how many of each currency make A$1 (editable on the site).",
+  "rates": { "VND": 16700, "THB": 22 },
+  "notes": [
+    "Pending: NordVPN refund from Apple (amount not known yet, not counted)."
+  ],
+  "entries": [
+    { "date": "2026-12-19", "time": "9:50 am", "item": "Grab to the War Remnants Museum (paid cash; the app said 11,400 VND)", "amount": 9000, "currency": "VND", "category": "Transport", "who": "Matthew" },
+    { "date": "2026-12-19", "time": "10 am", "item": "War Remnants Museum entry", "amount": null, "currency": "VND", "category": "Activities", "who": "Matthew" },
+    { "date": "2026-12-19", "time": "", "item": "Sticker", "amount": 20000, "currency": "VND", "category": "Shopping", "who": "Matthew" },
+    { "date": "2026-12-19", "time": "1:58 pm", "item": "Lunch at Oki Quan, Cholon", "amount": 115000, "currency": "VND", "category": "Food and drink", "who": "Matthew" }
+  ]
+}

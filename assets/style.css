@@ -351,3 +351,21 @@ html,body,button,a,.panel,.days,.top{touch-action:manipulation}
 .timeline li[data-w="Amy"]{border-left:3px solid #f472b6;padding-left:6px}
 .timeline[data-who="Matthew"] li[data-w="Amy"],.timeline[data-who="Amy"] li[data-w="Matthew"]{display:none}
 .opttag{display:inline-block;font-size:.7rem;font-weight:700;border:1px dashed var(--muted);color:var(--muted);border-radius:6px;padding:0 5px;margin-right:2px;vertical-align:1px}
+
+/* Spent page */
+.stotal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 10px}
+.stotal b{font-size:1.6rem;display:block}
+.stotal small{color:var(--muted)}
+.stotal label{font-size:.82rem;color:var(--muted)}
+.stotal input{width:80px;padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.snote{font-size:.84rem;color:var(--muted);margin:0 0 8px}
+.sadd{display:grid;grid-template-columns:2fr 1fr auto 1.3fr auto auto;gap:6px;margin:8px 0 12px}
+.sadd input,.sadd select,.sadd button{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font-size:16px;min-width:0}
+.sadd button,.slocal button{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;cursor:pointer}
+.slocal{font-size:.86rem;margin:0 0 12px;padding:8px 10px;border:1px dashed var(--accent);border-radius:10px}
+.slocal button{padding:4px 10px;border-radius:999px;border:1px solid var(--accent)}
+.slocal button.ghost{background:none;color:var(--accent)}
+.sday{display:flex;justify-content:space-between;margin:16px 0 6px}
+.item.local{border-style:dashed}
+.item .num small{display:block;color:var(--muted);font-size:.74rem;text-align:right}
+@media (max-width:860px){.sadd{grid-template-columns:1fr 1fr 1fr}.sadd input[name=item]{grid-column:1/-1}}

@@ -24,7 +24,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mobile = () => window.matchMedia('(max-width: 860px)').matches;
 
-  let whoView = null;
+  let whoView = null, spend = { rates: {}, entries: [], notes: [] };
   let trip = [], plan = [], wear = {}, actual = { days: {} }, book = null, bags = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
   // Google Maps Platform key. It only works on matthew-lim-matthew-lim.github.io (referrer restricted).
   const GKEY = 'AIzaSyC22mrrewNOFmwmXCY0waUHCl3sQ32IcR4';
@@ -796,6 +796,73 @@
       <div class="items">${budget.items.map((it) => `<div class="item"><div><b>${esc(it.item)}</b><small class="muted">${esc(it.category)}${it.notes ? ' · ' + esc(it.notes) : ''}</small></div><span class="num">${fmt(it.planned)}</span></div>`).join('')}</div>`;
   }
 
+  // Spent page: what was actually spent, by day, against the planned on-the-trip budget.
+  // Entries come from data/spend.json; ones added on this phone are kept in localStorage until they are in the file.
+  const SPEND_CATS = ['Food and drink', 'Transport', 'Activities', 'Shopping', 'Hotels', 'Other'];
+  const PLAN_CAT = { 'Food and drink': 'Meals and dining', Transport: 'Local transport', Activities: 'Activities and tours', Shopping: 'Shopping and misc', Other: 'Shopping and misc', Hotels: 'Accommodation' };
+  const lsGet = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* ignore */ } };
+  const sameEntry = (a, b) => a.date === b.date && a.item.trim().toLowerCase() === b.item.trim().toLowerCase() && a.amount === b.amount;
+  function renderSpent() {
+    const rates = { AUD: 1, ...spend.rates, ...lsGet('spendRates', {}) };
+    let local = lsGet('spendLocal', []).filter((l) => !spend.entries.some((e) => sameEntry(e, l)));
+    lsSet('spendLocal', local);
+    const all = [...spend.entries.map((e) => ({ ...e })), ...local.map((e) => ({ ...e, local: true }))];
+    const aud = (e) => (e.amount == null ? null : e.amount / (rates[e.currency] || 1));
+    const fmtA = (n) => 'A$' + n.toLocaleString('en-AU', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtO = (e) => (e.amount == null ? '?' : e.currency === 'AUD' ? fmtA(e.amount) : `${e.amount.toLocaleString('en-AU')} ${e.currency}`);
+    const total = all.reduce((t, e) => t + (aud(e) || 0), 0);
+    const vndTotal = all.filter((e) => e.currency === 'VND').reduce((t, e) => t + (e.amount || 0), 0);
+    const byCat = {};
+    all.forEach((e) => { const c = PLAN_CAT[e.category] || 'Shopping and misc'; byCat[c] = (byCat[c] || 0) + (aud(e) || 0); });
+    const planned = {};
+    (budget ? budget.items : []).forEach((it) => { if (Object.values(PLAN_CAT).includes(it.category)) planned[it.category] = (planned[it.category] || 0) + it.planned; });
+    const days = [...new Set(all.map((e) => e.date))].sort().reverse();
+    const dayName = (iso) => { const di = Math.round((new Date(iso) - new Date('2026-12-19')) / 864e5); const t = trip[di] || plan[di];
+      return t ? `Day ${di + 1} · ${dayLabel(t).date}` : iso; };
+    // Vietnam and Thailand are both UTC+7, whatever time zone the phone is set to.
+    const now = new Date(Date.now() + 7 * 36e5);
+    const today = now.toISOString().slice(0, 10);
+    $('#spentView').innerHTML = `
+      <h2>Spent</h2>
+      <p class="note">What Matthew actually spends on the trip, separate from the planned budget. Send new spending in the chat (for example “Spend: banh mi 35k VND, food”), or add it below on this phone and tap “Copy to send”.</p>
+      <div class="stotal"><div><b>${fmtA(total)}</b><small>spent so far${vndTotal ? ` · ${vndTotal.toLocaleString('en-AU')} VND` : ''}</small></div>
+        <label>A$1 = <input id="rVND" type="number" inputmode="decimal" value="${rates.VND}"> VND</label>
+        <label>A$1 = <input id="rTHB" type="number" inputmode="decimal" value="${rates.THB}"> THB</label></div>
+      ${(spend.notes || []).map((n) => `<p class="snote">${esc(n)}</p>`).join('')}
+      <form class="sadd" id="sadd">
+        <input name="item" placeholder="What (e.g. banh mi)" required>
+        <input name="amount" type="number" inputmode="decimal" placeholder="Amount" required>
+        <select name="currency"><option>VND</option><option>THB</option><option>AUD</option></select>
+        <select name="category">${SPEND_CATS.map((c) => `<option>${c}</option>`).join('')}</select>
+        <select name="who"><option>Matthew</option><option>Amy</option><option>Both</option></select>
+        <button>Add</button>
+      </form>
+      ${local.length ? `<div class="slocal">${local.length} added on this phone, not sent yet. <button id="scopy">Copy to send</button> <button id="sclear" class="ghost">Clear</button></div>` : ''}
+      ${days.map((d) => { const es = all.filter((e) => e.date === d); const dt = es.reduce((t, e) => t + (aud(e) || 0), 0);
+        return `<h3 class="sday">${esc(dayName(d))}<span>${fmtA(dt)}</span></h3><div class="items">${es.map((e) => `<div class="item${e.local ? ' local' : ''}"><div><b>${esc(e.item)}</b><small class="muted">${[e.time, e.category, e.who !== 'Matthew' ? e.who : '', e.local ? 'on this phone only' : '', e.amount == null ? 'amount to add' : ''].filter(Boolean).map(esc).join(' · ')}</small></div><span class="num">${fmtO(e)}${e.amount != null && e.currency !== 'AUD' ? `<small>${fmtA(aud(e))}</small>` : ''}</span></div>`).join('')}</div>`; }).join('')}
+      <h3>Against the plan</h3>
+      <p class="note">Planned amounts are for Matthew and Amy together, for the whole trip.</p>
+      <div class="tablewrap"><table><thead><tr><th>Category</th><th class="num">Spent</th><th class="num">Planned</th></tr></thead><tbody>
+        ${Object.keys(planned).map((c) => `<tr><td>${esc(c)}</td><td class="num">${fmtA(byCat[c] || 0)}</td><td class="num">${fmtA(planned[c])}</td></tr>`).join('')}
+      </tbody></table></div>`;
+    ['VND', 'THB'].forEach((c) => $(`#r${c}`).addEventListener('change', (ev) => {
+      const v = +ev.target.value; if (v > 0) { lsSet('spendRates', { ...lsGet('spendRates', {}), [c]: v }); renderSpent(); }
+    }));
+    $('#sadd').addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const f = new FormData(ev.target);
+      local.push({ date: today, time: hm(now.getUTCHours() + now.getUTCMinutes() / 60), item: f.get('item'), amount: +f.get('amount'), currency: f.get('currency'), category: f.get('category'), who: f.get('who') });
+      lsSet('spendLocal', local); renderSpent();
+    });
+    if ($('#scopy')) $('#scopy').addEventListener('click', async () => {
+      const text = local.map((e) => `Spend: ${e.date} ${e.time}, ${e.item}, ${e.amount} ${e.currency}, ${e.category}, ${e.who}`).join('\n');
+      try { if (navigator.share) await navigator.share({ text }); else { await navigator.clipboard.writeText(text); $('#scopy').textContent = 'Copied'; } }
+      catch (e) { try { await navigator.clipboard.writeText(text); $('#scopy').textContent = 'Copied'; } catch (x) { /* ignore */ } }
+    });
+    if ($('#sclear')) $('#sclear').addEventListener('click', () => { lsSet('spendLocal', []); renderSpent(); });
+  }
+
   // "To book" page: everything that needs booking, with status for each person, estimates and links.
   let bookFilter = 'todo';
   function renderBook() {
@@ -947,11 +1014,12 @@
     $('#mapView').hidden = v !== 'map';
     $('#days').hidden = v !== 'map';
     $('#budgetView').hidden = v !== 'budget';
+    $('#spentView').hidden = v !== 'spent';
     $('#spotsView').hidden = v !== 'spots';
     $('#bookView').hidden = v !== 'book';
     $('#bagsView').hidden = v !== 'bags';
-    document.body.classList.toggle('budget-on', v === 'budget' || v === 'spots' || v === 'book' || v === 'bags');
-    if (v === 'book' || v === 'bags') window.scrollTo(0, 0);
+    document.body.classList.toggle('budget-on', v === 'budget' || v === 'spent' || v === 'spots' || v === 'book' || v === 'bags');
+    if (v === 'book' || v === 'bags' || v === 'spent') window.scrollTo(0, 0);
     if (v === 'spots') { fillSpotPhotos(); window.scrollTo(0, 0); }
     if (v === 'map') map.invalidateSize();
   }
@@ -967,6 +1035,7 @@
   Promise.all(['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book', 'bags'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
     .then(async ([t, b, m, p, st, tk, bk, bg]) => {
       // Real times are optional: the site still works without the file.
+      spend = await fetch('data/spend.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : spend)).catch(() => spend);
       wear = await fetch('data/wear.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
       actual = await fetch('data/actual.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : { days: {} })).catch(() => ({ days: {} }));
       plan = t; trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk; bags = bg;
@@ -982,6 +1051,8 @@
       const h = location.hash.match(/^#day(\d+)\/(\d+)(\/leg)?/);
       if (location.hash === '#book') setView('book');
       if (location.hash === '#bags') setView('bags');
+      renderSpent();
+      if (location.hash === '#spent') setView('spent');
       if (h && trip[+h[1] - 1]) {
         const di = +h[1] - 1, si = Math.min(+h[2] - 1, trip[di].stops.length - 1);
         go(di, si);
