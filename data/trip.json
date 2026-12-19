@@ -310,6 +310,35 @@
    },
    {
     "n": 12,
+    "time": "4:40–5:25 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Haircut at Jojo Korean Hair Salon",
+    "dur": "45 min",
+    "details": "Added on the day: a trim with a Vietnamese stylist at Jojo Korean Hair Salon on Ngo Thoi Nhiem, District 3. 350,000 VND.",
+    "img": null,
+    "place": "Jojo Korean Hair Salon",
+    "lat": 10.7812,
+    "lon": 106.6893,
+    "map": "https://www.google.com/maps/search/?api=1&query=Jojo%20Korean%20Hair%20Salon%2C%20Ngo%20Thoi%20Nhiem%2C%20District%203%2C%20Ho%20Chi%20Minh%20City",
+    "commute": {
+     "time": "4:15–4:40 pm",
+     "mode": "d",
+     "icon": "🚕",
+     "label": "Grab",
+     "dur": "25 min",
+     "from": "Quan Am Pagoda",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Quan%20Am%20Pagoda%2C%2012%20Lao%20Tu%2C%20District%205%2C%20Ho%20Chi%20Minh%20City&destination=Jojo%20Korean%20Hair%20Salon%2C%20Ngo%20Thoi%20Nhiem%2C%20District%203%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+    },
+    "hours": "",
+    "cost": "350,000 VND",
+    "book": null,
+    "bookLabel": "",
+    "tiktok": null,
+    "tag": null
+   },
+   {
+    "n": 13,
     "time": "3:55–6:40 pm",
     "hotel": true,
     "flight": false,
@@ -322,13 +351,13 @@
     "lon": 106.69409,
     "map": "https://www.google.com/maps/search/?api=1&query=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&query_place_id=ChIJIXIul98vdTERhTgtJ6lmsHg",
     "commute": {
-     "time": "3:25–3:55 pm",
+     "time": "5:25–5:40 pm",
      "mode": "d",
      "icon": "🚕",
      "label": "Grab",
-     "dur": "30 min",
-     "from": "Quan Am Pagoda",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Quan%20Am%20Pagoda%2C%2012%20Lao%20Tu%2C%20District%205%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dur": "15 min",
+     "from": "Jojo Korean Hair Salon",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Jojo%20Korean%20Hair%20Salon%2C%20Ngo%20Thoi%20Nhiem%2C%20District%203%2C%20Ho%20Chi%20Minh%20City&destination=Nicecy%20Hotel%20Pham%20Ngu%20Lao%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
     "cost": "",
@@ -338,7 +367,7 @@
     "tag": null
    },
    {
-    "n": 13,
+    "n": 14,
     "time": "7–9:40 pm",
     "hotel": false,
     "flight": false,
@@ -367,7 +396,7 @@
     "tag": "hothiky"
    },
    {
-    "n": 14,
+    "n": 15,
     "time": "7:35–10:15 pm",
     "hotel": false,
     "flight": true,
@@ -388,7 +417,7 @@
     "tag": null
    },
    {
-    "n": 15,
+    "n": 16,
     "time": "10:15–10:55 pm",
     "hotel": false,
     "flight": false,
@@ -417,7 +446,7 @@
     "tag": null
    },
    {
-    "n": 16,
+    "n": 17,
     "time": "11:25–11:40 pm",
     "hotel": true,
     "flight": false,
@@ -446,7 +475,7 @@
     "tag": null
    },
    {
-    "n": 17,
+    "n": 18,
     "time": "11:55 pm – 12:30 am",
     "hotel": false,
     "flight": false,

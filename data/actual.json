@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "3:18 pm",
+      "asOf": "4:42 pm",
       "log": [
         {
           "t": "7:32 am",
@@ -39,6 +39,10 @@
         {
           "t": "3:18 pm",
           "text": "Matthew moved on to Quan Am Pagoda, round the corner in Cholon."
+        },
+        {
+          "t": "4:42 pm",
+          "text": "Matthew is getting a haircut at Jojo Korean Hair Salon, Ngo Thoi Nhiem, District 3."
         }
       ],
       "stops": {
@@ -67,14 +71,19 @@
         },
         "11": {
           "start": "3:18 pm",
-          "now": true,
+          "done": true,
           "note": "Added on the day. Arrived at 3:18 pm."
         },
         "12": {
-          "flex": 90,
-          "note": "The afternoon rest can get shorter (down to 1h 30m) if the day runs late, so the evening stays on time."
+          "start": "4:42 pm",
+          "now": true,
+          "note": "Added on the day: a trim with a Vietnamese stylist, 350,000 VND."
         },
-        "15": {
+        "13": {
+          "flex": 45,
+          "note": "The rest gets shorter (down to 45 min) after the haircut, so Ho Thi Ky and the airport stay on time."
+        },
+        "16": {
           "extra": 30,
           "note": "30 minutes added in case Amy's bags are slow too. An estimate until she lands."
         }
