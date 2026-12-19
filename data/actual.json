@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "7:56 pm",
+      "asOf": "8:55 pm",
       "log": [
         {
           "t": "7:32 am",
@@ -51,6 +51,10 @@
         {
           "t": "7:50 pm",
           "text": "Amy has boarded VJ877 in Hong Kong. Estimated landing about 10:30 pm (an estimate until she lands)."
+        },
+        {
+          "t": "8:55 pm",
+          "text": "Amy's plane took off from Hong Kong. Estimated landing about 11:05 pm; Matthew to take a Grab to the airport at about 10:40 pm."
         }
       ],
       "stops": {
@@ -96,15 +100,16 @@
           "note": "Now just a quick stop to buy flowers for Amy on the way to the airport."
         },
         "15": {
-          "start": "7:50 pm",
-          "now": true,
-          "note": "Amy boarded at about 7:50 pm Saigon time (8:50 pm Hong Kong), about 15 minutes after the delayed departure time, so landing is estimated around 10:30 pm, not confirmed. Check the VietJet app."
+          "start": "8:55 pm",
+          "end": "11:05 pm",
+          "est": true,
+          "note": "Took off from Hong Kong at about 8:55 pm Saigon time (9:55 pm Hong Kong). About 2h 10m in the air, so landing is estimated around 11:05 pm (could be up to about 11:35 pm). Estimate until she lands; check the VietJet app."
         },
         "16": {
-          "start": "10:30 pm",
+          "start": "11:15 pm",
           "extra": 30,
           "est": true,
-          "note": "Estimated from Amy boarding at about 7:50 pm. 30 minutes added in case her bags are slow."
+          "note": "Be at Terminal 2 arrivals by about 11:15 pm. Amy should be out about 30–45 minutes after landing (immigration and bags), so roughly 11:40 pm to 12:15 am."
         }
       }
     }
