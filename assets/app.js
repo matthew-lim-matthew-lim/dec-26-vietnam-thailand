@@ -32,8 +32,11 @@
   let bookMode = false, optMarkers = [], selOpt = null;
   try { bookMode = localStorage.getItem('bookMode') === '1'; } catch (e) { /* ignore */ }
   // Actual mode: real times Matthew sends as the day happens (data/actual.json); the rest of the day shifts to match.
-  let actualMode = /[?&]actual=1/.test(location.search);
-  try { actualMode = actualMode || localStorage.getItem('actualMode') === '1'; } catch (e) { /* ignore */ }
+  // On by default; switching it off is remembered on that device (?actual=0 / ?actual=1 override).
+  let actualMode = true;
+  try { actualMode = localStorage.getItem('actualOff') !== '1'; } catch (e) { /* ignore */ }
+  if (/[?&]actual=0/.test(location.search)) actualMode = false;
+  if (/[?&]actual=1/.test(location.search)) actualMode = true;
   const getPick = (city) => { try { return localStorage.getItem('pick:' + city); } catch (e) { return null; } };
   const setPick = (city, name) => { try { name ? localStorage.setItem('pick:' + city, name) : localStorage.removeItem('pick:' + city); } catch (e) { /* ignore */ } };
   const aud = (n) => 'A$' + n.toLocaleString('en-AU');
@@ -622,7 +625,7 @@
 
   function setActualMode(on) {
     actualMode = on;
-    try { localStorage.setItem('actualMode', on ? '1' : '0'); } catch (e) { /* ignore */ }
+    try { localStorage.setItem('actualOff', on ? '0' : '1'); } catch (e) { /* ignore */ }
     trip = on ? actualize(plan) : plan;
     document.body.classList.toggle('actualmode', on);
     $('#actualToggle').setAttribute('aria-pressed', on);
