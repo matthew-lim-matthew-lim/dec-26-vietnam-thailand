@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "10:52 pm",
+      "asOf": "11:49 pm",
       "log": [
         {
           "t": "7:32 am",
@@ -63,6 +63,10 @@
         {
           "t": "10:52 pm",
           "text": "Matthew left the hotel for Ho Thi Ky flower market (about 11:10 pm), then on to the airport (about 11:45 pm)."
+        },
+        {
+          "t": "11:45 pm",
+          "text": "Matthew is at Terminal 2 arrivals with the flowers; Amy has landed and is at immigration."
         }
       ],
       "stops": {
@@ -107,20 +111,18 @@
         "14": {
           "start": "11:10 pm",
           "end": "11:25 pm",
-          "est": true,
-          "note": "A quick stop to buy flowers for Amy on the way to the airport (about 11:10 pm)."
+          "note": "Bought flowers for Amy at Ho Thi Ky on the way to the airport."
         },
         "15": {
           "start": "9:10 pm",
           "end": "11:20 pm",
-          "est": true,
-          "note": "Took off from Hong Kong at 9:10 pm Saigon time (10:10 pm Hong Kong). About 2h 10m in the air, so landing is estimated around 11:20 pm (could be up to about 11:45 pm). Estimate until she lands; check the VietJet app."
+          "note": "Took off 9:10 pm Saigon time; landed before 11:45 pm (exact time not logged, about 11:20 pm). Amy was at immigration at 11:45 pm."
         },
         "16": {
           "start": "11:45 pm",
+          "now": true,
           "extra": 30,
-          "est": true,
-          "note": "Arriving at Terminal 2 at about 11:45 pm. Amy should be out about 30–45 minutes after landing (estimated about 11:20 pm)."
+          "note": "At Terminal 2 arrivals from about 11:45 pm, with the flowers. Amy is at immigration."
         }
       }
     }
