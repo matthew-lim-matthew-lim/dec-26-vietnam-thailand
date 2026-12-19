@@ -197,14 +197,14 @@
     "time": "1:35–2:25 pm",
     "hotel": false,
     "flight": false,
-    "what": "Cholon: Binh Tay Market and a late lunch",
+    "what": "Cholon: lunch at Oki Quan",
     "dur": "50 min",
-    "details": "The big Chinatown wholesale market under a clock tower. Eat at the food stalls inside (noodles, banh cuon, che), then wander the aisles.",
+    "details": "Lunch at Oki Quan, 47 Hoc Lac in Cholon (picked on the day). Binh Tay Market is a few minutes' walk away if there's time for a wander.",
     "img": null,
-    "place": "Binh Tay Market",
-    "lat": 10.7497,
-    "lon": 106.651,
-    "map": "https://www.google.com/maps/search/?api=1&query=Binh%20Tay%20Market%2C%20Ho%20Chi%20Minh%20City",
+    "place": "Oki Quan",
+    "lat": 10.7537,
+    "lon": 106.6583,
+    "map": "https://www.google.com/maps/search/?api=1&query=Oki%20Quan%2C%2047%20Hoc%20Lac%2C%20Cho%20Lon%2C%20Ho%20Chi%20Minh%20City",
     "commute": {
      "time": "1:10–1:35 pm",
      "mode": "d",
@@ -212,7 +212,7 @@
      "label": "Grab to Cholon (District 5)",
      "dur": "25 min",
      "from": "Independence Palace",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Independence%20Palace%2C%20Ho%20Chi%20Minh%20City&destination=Binh%20Tay%20Market%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Independence%20Palace%2C%20Ho%20Chi%20Minh%20City&destination=Oki%20Quan%2C%2047%20Hoc%20Lac%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "About 6 am – 6 pm",
     "cost": "Lunch about 50,000–100,000 VND",
@@ -240,8 +240,8 @@
      "icon": "🚶",
      "label": "Walk",
      "dur": "5 min",
-     "from": "Binh Tay Market",
-     "dir": "https://www.google.com/maps/dir/?api=1&origin=Binh%20Tay%20Market%2C%20Ho%20Chi%20Minh%20City&destination=Hai%20Thuong%20Lan%20Ong%20Street%2C%20District%205%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
+     "from": "Oki Quan",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Oki%20Quan%2C%2047%20Hoc%20Lac%2C%20Ho%20Chi%20Minh%20City&destination=Hai%20Thuong%20Lan%20Ong%20Street%2C%20District%205%2C%20Ho%20Chi%20Minh%20City&travelmode=walking"
     },
     "hours": "Shops roughly 7 am – 6 pm",
     "cost": "Free",
