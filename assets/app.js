@@ -166,7 +166,7 @@
         if (s0.flight && r.start == null && r.end == null && !r.now) { st = sp[0]; en = sp[1]; }
         else {
           st = r.start != null ? clock(r.start, sp[0]) : Math.max(sp[0], free != null ? free + cdur : sp[0]);
-          if (r.end != null) { en = clock(r.end, st); state = 'done'; }
+          if (r.end != null) { en = clock(r.end, st); if (!r.est) state = 'done'; }
           else if (r.now) { en = Math.max(st + dur, asOf ?? 0); state = 'now'; }
           // A flexible stop (like a rest at the hotel) gets shorter to win back time, down to its minimum.
           else if (r.flex != null) en = Math.max(sp[1] + (r.extra || 0) / 60, st + r.flex / 60);
@@ -180,6 +180,7 @@
         s.act.state = state;
         s.act.delta = Math.round((st - sp[0]) * 60);
         s.act.extra = r.extra || 0;
+        s.act.est = !!r.est;
         return s;
       });
       const late = stops.find((s) => s.act && (s.act.state === 'next' || s.act.state === 'now') && s.act.delta);
@@ -192,7 +193,8 @@
     const st = s.act.state, d = s.act.delta;
     const shift = d ? ` · ${d > 0 ? mins(d / 60) + ' later' : mins(d / 60) + ' earlier'} than planned` : '';
     const cut = s.act.cut > 0 ? `, ${mins(s.act.cut / 60)} shorter` : '';
-    const txt = st === 'done' ? '✓ Real times' : st === 'now' ? '● Still going' : st === 'past' ? 'Done (as planned)' : `Expected${shift}${cut}`;
+    const txt = st === 'done' ? '✓ Real times' : st === 'now' ? '● Still going' : st === 'past' ? 'Done (as planned)'
+      : s.act.est ? `Updated times${shift}` : `Expected${shift}${cut}`;
     return `<em class="achip ${st}${d > 0 ? ' late' : ''}">${txt}${st === 'now' && trip[day].act.asOf ? ` at ${esc(trip[day].act.asOf)}` : ''}</em>`;
   }
 

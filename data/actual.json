@@ -1,5 +1,5 @@
 {
-  "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late.",
+  "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
       "asOf": "7:40 am",
@@ -11,6 +11,10 @@
         {
           "t": "7:40 am",
           "text": "Matthew's checked bag came out on the carousel."
+        },
+        {
+          "t": "7:47 am",
+          "text": "Amy's flight VJ877 is delayed 1h 20m: now leaves Hong Kong 8:35 pm (7:35 pm Vietnam time) and lands at Tan Son Nhat T2 at 10:15 pm. Airline update from 18 Dec, so it may move again."
         }
       ],
       "stops": {
@@ -23,8 +27,16 @@
           "note": "The afternoon rest gets shorter (down to 1h 30m) to win back time, so the evening can stay on the plan."
         },
         "14": {
+          "start": "10:15 pm",
           "extra": 30,
-          "note": "30 minutes added in case Amy's bags are slow too. An estimate until she lands."
+          "est": true,
+          "note": "Moved to Amy's new landing time, 10:15 pm. 30 minutes added in case her bags are slow too."
+        },
+        "12": {
+          "start": "7:35 pm",
+          "end": "10:15 pm",
+          "est": true,
+          "note": "Delayed 1h 20m by the airline: leaves Hong Kong 8:35 pm local (7:35 pm here), lands 10:15 pm instead of 8:55 pm."
         }
       }
     }
