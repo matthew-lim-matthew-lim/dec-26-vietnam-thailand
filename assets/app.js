@@ -169,7 +169,7 @@
         const csp = s0.commute && span(s0.commute.time);
         const cdur = csp ? csp[1] - csp[0] : 0;
         let st, en, state;
-        if (s0.flight && r.start == null && r.end == null && !r.now) { st = sp[0]; en = sp[1]; }
+        if ((s0.flight || s0.side) && r.start == null && r.end == null && !r.now) { st = sp[0]; en = sp[1]; }
         else {
           const free = freeFor(s0.who);
           st = r.start != null ? clock(r.start, sp[0]) : Math.max(sp[0], free != null ? free + cdur : sp[0]);
@@ -178,7 +178,7 @@
           // A flexible stop (like a rest at the hotel) gets shorter to win back time, down to its minimum.
           else if (r.flex != null) en = Math.max(sp[1] + (r.extra || 0) / 60, st + r.flex / 60);
           else en = st + dur;
-          if (!s0.flight) { if (s0.who) fr[s0.who] = en; else { Object.keys(fr).forEach((k) => delete fr[k]); fr._ = en; } }
+          if (!s0.flight && !s0.side) { if (s0.who) fr[s0.who] = en; else { Object.keys(fr).forEach((k) => delete fr[k]); fr._ = en; } }
         }
         if (!state) state = asOf != null && en <= asOf ? 'past' : 'next';
         if (st !== sp[0] || en !== sp[1]) s.time = rng(st, en);
@@ -453,8 +453,8 @@
 
   // Step-by-step breakdown for tours and big sights (data/steps.json, keyed by stop name).
   // Guided tours and boat trips get a "Tour:" label and their own look everywhere they appear.
-  const plain = (s) => (s.tour ? `Tour: ${s.what}` : s.what);
-  const label = (s) => (s.tour ? `<span class="tourtag">Tour:</span> ${esc(s.what)}` : esc(s.what));
+  const plain = (s) => (s.opt ? 'Optional: ' : '') + (s.tour ? `Tour: ${s.what}` : s.what);
+  const label = (s) => (s.opt ? '<span class="opttag">Optional</span> ' : '') + (s.tour ? `<span class="tourtag">Tour:</span> ${esc(s.what)}` : esc(s.what));
 
   function stepList(s) {
     const st = steps[s.what];

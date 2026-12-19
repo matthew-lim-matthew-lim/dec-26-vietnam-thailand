@@ -350,3 +350,4 @@ html,body,button,a,.panel,.days,.top{touch-action:manipulation}
 .timeline li[data-w="Matthew"]{border-left:3px solid #60a5fa;padding-left:6px}
 .timeline li[data-w="Amy"]{border-left:3px solid #f472b6;padding-left:6px}
 .timeline[data-who="Matthew"] li[data-w="Amy"],.timeline[data-who="Amy"] li[data-w="Matthew"]{display:none}
+.opttag{display:inline-block;font-size:.7rem;font-weight:700;border:1px dashed var(--muted);color:var(--muted);border-radius:6px;padding:0 5px;margin-right:2px;vertical-align:1px}

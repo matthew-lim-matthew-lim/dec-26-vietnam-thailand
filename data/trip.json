@@ -169,7 +169,7 @@
     "flight": false,
     "what": "Independence Palace",
     "dur": "1h",
-    "details": "1960s palace frozen in time, with war-room bunkers underneath.",
+    "details": "1960s palace frozen in time, with war-room bunkers underneath. Low priority today: skip it if the morning runs long or energy is low. It's also an option on 22 Dec with Amy.",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Independence_Palace_Ho_Chi_Minh_city_(38647623045).jpg/500px-Independence_Palace_Ho_Chi_Minh_city_(38647623045).jpg",
     "place": "Independence Palace",
     "lat": 10.777,
@@ -189,7 +189,8 @@
     "book": "https://dinhdoclap.gov.vn/en/",
     "bookLabel": "Buy at the gate",
     "tiktok": "https://www.tiktok.com/tag/independencepalace",
-    "tag": "independencepalace"
+    "tag": "independencepalace",
+    "opt": true
    },
    {
     "n": 8,
@@ -1238,6 +1239,29 @@
    },
    {
     "n": 7,
+    "time": "2–3 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Independence Palace",
+    "dur": "45 min – 1h 30m",
+    "details": "Optional, for Matthew and Amy together: if the city tour pass is a hop-on hop-off bus, hop off at Independence Palace (135 Nam Ky Khoi Nghia, District 1) for about an hour and get back on. Otherwise skip it. It's closed by the free time after the tour (last entry about 4 pm, and it has had a midday break before, so check the hours on the day). Ticket about 65,000 VND each.",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Independence_Palace_Ho_Chi_Minh_city_(38647623045).jpg/500px-Independence_Palace_Ho_Chi_Minh_city_(38647623045).jpg",
+    "place": "Independence Palace",
+    "lat": 10.777,
+    "lon": 106.6953,
+    "map": "https://www.google.com/maps/search/?api=1&query=Independence%20Palace%2C%20Ho%20Chi%20Minh%20City",
+    "commute": null,
+    "hours": "About 8 am – 4:30 pm, last entry about 4 pm (check on the day)",
+    "cost": "About 65,000 VND (A$4)",
+    "book": "https://dinhdoclap.gov.vn/en/",
+    "bookLabel": "Buy at the gate",
+    "tiktok": "https://www.tiktok.com/tag/independencepalace",
+    "tag": "independencepalace",
+    "opt": true,
+    "side": true
+   },
+   {
+    "n": 8,
     "time": "5–5:50 pm",
     "hotel": false,
     "flight": false,
@@ -1258,7 +1282,7 @@
     "tag": null
    },
    {
-    "n": 8,
+    "n": 9,
     "time": "6–7:30 pm",
     "hotel": false,
     "flight": false,
@@ -1287,7 +1311,7 @@
     "tag": "thecafeapartment"
    },
    {
-    "n": 9,
+    "n": 10,
     "time": "7:30–9 pm",
     "hotel": false,
     "flight": false,
@@ -1316,7 +1340,7 @@
     "tag": null
    },
    {
-    "n": 10,
+    "n": 11,
     "time": "9–10 pm",
     "hotel": true,
     "flight": false,
@@ -1345,7 +1369,7 @@
     "tag": null
    },
    {
-    "n": 11,
+    "n": 12,
     "time": "10:45–11 pm",
     "hotel": false,
     "flight": false,
