@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "1:58 pm",
+      "asOf": "3:16 pm",
       "log": [
         {
           "t": "7:32 am",
@@ -31,6 +31,10 @@
         {
           "t": "1:58 pm",
           "text": "Matthew finished lunch at Oki Quan, 47 Hoc Lac, in Cholon."
+        },
+        {
+          "t": "3:16 pm",
+          "text": "Matthew is at Thien Hau Temple (Tue Thanh Assembly Hall), 710 Nguyen Trai, Cholon."
         }
       ],
       "stops": {
@@ -59,6 +63,11 @@
         "8": {
           "end": "1:58 pm",
           "note": "Lunch at Oki Quan, finished at 1:58 pm."
+        },
+        "10": {
+          "start": "3:16 pm",
+          "now": true,
+          "note": "Arrived at 3:16 pm."
         }
       }
     }
