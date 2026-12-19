@@ -47,6 +47,10 @@
         {
           "t": "7:56 pm",
           "text": "Matthew left Jojo after a perm (1,300,000 VND, not a good result; they can fix it in about 2 days). Heading to the hotel to check in, then flowers and a Grab to the airport for Amy."
+        },
+        {
+          "t": "7:50 pm",
+          "text": "Amy has boarded VJ877 in Hong Kong. Estimated landing about 10:30 pm (an estimate until she lands)."
         }
       ],
       "stops": {
@@ -87,13 +91,20 @@
           "flex": 20,
           "note": "Just checking in and dropping things off before heading out for Amy."
         },
-        "16": {
-          "extra": 30,
-          "note": "30 minutes added in case Amy's bags are slow too. An estimate until she lands."
-        },
         "14": {
           "flex": 30,
           "note": "Now just a quick stop to buy flowers for Amy on the way to the airport."
+        },
+        "15": {
+          "start": "7:50 pm",
+          "now": true,
+          "note": "Amy boarded at about 7:50 pm Saigon time (8:50 pm Hong Kong), about 15 minutes after the delayed departure time, so landing is estimated around 10:30 pm, not confirmed. Check the VietJet app."
+        },
+        "16": {
+          "start": "10:30 pm",
+          "extra": 30,
+          "est": true,
+          "note": "Estimated from Amy boarding at about 7:50 pm. 30 minutes added in case her bags are slow."
         }
       }
     }
