@@ -404,12 +404,12 @@
      "day": 4,
      "urgency": "later",
      "status": "todo",
-     "price": 0,
-     "notes": "Amy's pick: a 4-hour city tour pass plus entry to the Pho Museum. She noted hours of 9 am – 5:15 pm. Price not checked yet.",
+     "price": 48,
+     "notes": "Amy's pick: City Sightseeing double-decker hop-on hop-off bus, the 'City tour 4-hour pass + Pho Museum admission' option on Klook (from about US$15.35 each; the pass runs 9 am – 5:15 pm and includes Pho Museum entry or a pho and kumquat tea combo). The loop takes about an hour and stops at Independence Palace, War Remnants Museum, Ben Thanh, Nguyen Hue, the Post Office, the Opera House and more. Amy books.",
      "links": [
       {
-       "label": "🎟️ GetYourGuide",
-       "url": "https://www.getyourguide.com/s/?q=Ho%20Chi%20Minh%20City%204%20hour%20city%20tour"
+       "label": "🎟️ Klook: 4-hour pass + Pho Museum",
+       "url": "https://www.klook.com/en-US/activity/87162-ho-chi-minh-city-sightseeing-bus-ticket/"
       }
      ],
      "stops": [
