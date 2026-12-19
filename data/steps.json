@@ -414,5 +414,26 @@
     "d": "Loungers at the beach clubs, free if you order food or drinks."
    }
   ]
+ },
+ "Matthew: menswear shopping at Saigon Square": {
+  "label": "Shopping spots (from Reddit)",
+  "steps": [
+   {
+    "t": "Saigon Square, District 1",
+    "d": "Fake clothes, shoes and bags, including Ralph Lauren-style polos and rip-off outdoor jackets (Patagonia or North Face style, not the real brands). Right across from Saigon Centre / Takashimaya. Many stalls sell the same things, so negotiate and be ready to walk away. Calmer earlier in the day; vendors are less pushy than at Ben Thanh."
+   },
+   {
+    "t": "Taka Plaza",
+    "d": "Named as another spot for replica clothes."
+   },
+   {
+    "t": "Ben Thanh Market, District 1",
+    "d": "Called the main hub for this stuff, but also a tourist trap: vendors overcharge tourists, so go in with a price in mind."
+   },
+   {
+    "t": "Everywhere",
+    "d": "Haggle: the first price isn't the price. One commenter says good-quality replicas are much harder to find now after a crackdown."
+   }
+  ]
  }
 }
