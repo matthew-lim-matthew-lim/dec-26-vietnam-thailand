@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "9:10 pm",
+      "asOf": "10:52 pm",
       "log": [
         {
           "t": "7:32 am",
@@ -59,6 +59,10 @@
         {
           "t": "9:10 pm",
           "text": "Correction: Amy's plane actually took off at 9:10 pm. Estimated landing about 11:20 pm; Grab to the airport at about 11 pm."
+        },
+        {
+          "t": "10:52 pm",
+          "text": "Matthew left the hotel for Ho Thi Ky flower market (about 11:10 pm), then on to the airport (about 11:45 pm)."
         }
       ],
       "stops": {
@@ -96,12 +100,15 @@
           "note": "A perm instead of a trim, 1,300,000 VND, and not a good result. The salon offered to fix it in about 2 days."
         },
         "13": {
-          "flex": 20,
-          "note": "Just checking in and dropping things off before heading out for Amy."
+          "start": "8:11 pm",
+          "end": "10:52 pm",
+          "note": "Checked in, then left the hotel at about 10:52 pm."
         },
         "14": {
-          "flex": 30,
-          "note": "Now just a quick stop to buy flowers for Amy on the way to the airport."
+          "start": "11:10 pm",
+          "end": "11:25 pm",
+          "est": true,
+          "note": "A quick stop to buy flowers for Amy on the way to the airport (about 11:10 pm)."
         },
         "15": {
           "start": "9:10 pm",
@@ -110,10 +117,10 @@
           "note": "Took off from Hong Kong at 9:10 pm Saigon time (10:10 pm Hong Kong). About 2h 10m in the air, so landing is estimated around 11:20 pm (could be up to about 11:45 pm). Estimate until she lands; check the VietJet app."
         },
         "16": {
-          "start": "11:30 pm",
+          "start": "11:45 pm",
           "extra": 30,
           "est": true,
-          "note": "Be at Terminal 2 arrivals by about 11:30 pm (Grab from the hotel about 11 pm). Amy should be out about 30–45 minutes after landing, so roughly midnight to 12:30 am."
+          "note": "Arriving at Terminal 2 at about 11:45 pm. Amy should be out about 30–45 minutes after landing (estimated about 11:20 pm)."
         }
       }
     }
