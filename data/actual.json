@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "8:55 pm",
+      "asOf": "9:10 pm",
       "log": [
         {
           "t": "7:32 am",
@@ -55,6 +55,10 @@
         {
           "t": "8:55 pm",
           "text": "Amy's plane took off from Hong Kong. Estimated landing about 11:05 pm; Matthew to take a Grab to the airport at about 10:40 pm."
+        },
+        {
+          "t": "9:10 pm",
+          "text": "Correction: Amy's plane actually took off at 9:10 pm. Estimated landing about 11:20 pm; Grab to the airport at about 11 pm."
         }
       ],
       "stops": {
@@ -100,16 +104,16 @@
           "note": "Now just a quick stop to buy flowers for Amy on the way to the airport."
         },
         "15": {
-          "start": "8:55 pm",
-          "end": "11:05 pm",
+          "start": "9:10 pm",
+          "end": "11:20 pm",
           "est": true,
-          "note": "Took off from Hong Kong at about 8:55 pm Saigon time (9:55 pm Hong Kong). About 2h 10m in the air, so landing is estimated around 11:05 pm (could be up to about 11:35 pm). Estimate until she lands; check the VietJet app."
+          "note": "Took off from Hong Kong at 9:10 pm Saigon time (10:10 pm Hong Kong). About 2h 10m in the air, so landing is estimated around 11:20 pm (could be up to about 11:45 pm). Estimate until she lands; check the VietJet app."
         },
         "16": {
-          "start": "11:15 pm",
+          "start": "11:30 pm",
           "extra": 30,
           "est": true,
-          "note": "Be at Terminal 2 arrivals by about 11:15 pm. Amy should be out about 30–45 minutes after landing (immigration and bags), so roughly 11:40 pm to 12:15 am."
+          "note": "Be at Terminal 2 arrivals by about 11:30 pm (Grab from the hotel about 11 pm). Amy should be out about 30–45 minutes after landing, so roughly midnight to 12:30 am."
         }
       }
     }
