@@ -335,3 +335,18 @@ html,body,button,a,.panel,.days,.top{touch-action:manipulation}
 .bags .bsec>.bcard .links a.chip{font-size:.82rem;border:1px solid var(--line);border-radius:999px;padding:5px 10px;text-decoration:none}
 @media (prefers-color-scheme:dark){.bincl.yes{background:#45310b;color:#fcd34d}.bincl.no{background:#0f3d24;color:#86efac}}
 @media (max-width:600px){.bagtable th:nth-child(2),.bagtable td:nth-child(2){display:none}.bagtable th,.bagtable td{padding:7px 8px}}
+
+/* Wear and bring, per day */
+.wearbox{margin:8px 0 4px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:.84rem;line-height:1.4}
+.wearbox summary{cursor:pointer;font-weight:600}
+.wearbox h4{margin:8px 0 2px;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.wearbox ul{margin:0;padding-left:18px}
+.wearbox li{margin:2px 0}
+
+/* Split days: who does what */
+.whobar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin:0 0 8px}
+.whobar button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 10px;font-size:.8rem;cursor:pointer}
+.whobar button.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.timeline li[data-w="Matthew"]{border-left:3px solid #60a5fa;padding-left:6px}
+.timeline li[data-w="Amy"]{border-left:3px solid #f472b6;padding-left:6px}
+.timeline[data-who="Matthew"] li[data-w="Amy"],.timeline[data-who="Amy"] li[data-w="Matthew"]{display:none}

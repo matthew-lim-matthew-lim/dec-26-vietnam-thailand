@@ -1,10 +1,10 @@
 // Offline support for the trip site. The site's own files and trip data are fetched fresh when online
 // (so new real times in Actual mode show up), and the last copy is used when offline or the network
 // is very slow. Leaflet and map tiles already seen are kept for offline use.
-const VERSION = 'trip-v1';
+const VERSION = 'trip-v2';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'assets/app.js', 'assets/style.css',
   'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
-  ...['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book', 'bags', 'actual'].map((f) => `data/${f}.json`),
+  ...['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book', 'bags', 'actual', 'wear'].map((f) => `data/${f}.json`),
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'];
 const TILE_MAX = 1500;

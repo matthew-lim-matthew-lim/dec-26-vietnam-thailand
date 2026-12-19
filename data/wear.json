@@ -1,0 +1,66 @@
+{
+  "1": {
+    "wear": ["Light shirt that covers the shoulders and shorts or trousers to the knee: Jade Emperor Pagoda and Thien Hau Temple are active places of worship", "Comfortable walking shoes or sandals (lots of walking in Cholon and the market)", "Hat and sunglasses; it's 24 to 32°C and dry"],
+    "bring": ["Passport (keep the Vietnam e-visa printout or PDF with it)", "VND cash for Grab, the markets, museum tickets (about 40,000 and 65,000 VND) and Amy's flowers (about 500,000–1,200,000 VND)", "Phone with the eSIM working, the Grab app, and a power bank", "Sunscreen and a water bottle", "Hotel address saved: Nicecy Hotel, 175/4 Pham Ngu Lao", "Evening: the flowers, and a spare charged phone for finding Amy at arrivals (Terminal 2)"]
+  },
+  "2": {
+    "wear": ["Clothes that can get dusty and muddy for the tunnels: quick-dry shirt and shorts or light trousers", "Closed shoes with grip for Cu Chi (sandals are fine on the boat but not in the tunnels)", "Hat; lots of sun on the boats"],
+    "bring": ["Passport or a photo of it, and the tour booking confirmation (pickup 7:30 am)", "Insect repellent: the Mekong and Cu Chi are mosquito country", "Sunscreen, water, and a light rain jacket or poncho just in case", "VND cash for tips, drinks and fruit on the delta", "Power bank (long day out, 7:30 am to 7 pm)", "Wet wipes or hand sanitiser"]
+  },
+  "3": {
+    "wear": ["Smart-casual for dinner at BAIETA (no gym clothes): a nice shirt or polo", "Easy-to-take-off shoes for Lang Spa", "Light, cool clothes for shopping in the heat"],
+    "bring": ["Laptop and charger for the 5 am meetings (at the hotel)", "VND cash for Saigon Square: bargain hard, cash only at most stalls", "A tote or foldable bag for shopping", "Phone, power bank, sunscreen"]
+  },
+  "4": {
+    "wear": ["Shoulders and knees covered for Tan Dinh church", "Comfortable shoes for the city tour and street walking", "For the night bus: comfy trousers and a light jumper or hoodie (the air-con is cold) and socks"],
+    "bring": ["All luggage is stored at the hotel after check-out: keep a small day bag with passport and valuables on you", "Night bus bag: laptop and charger, power bank and cable, offline copies of work files, headphones, eye mask and earplugs, water, snacks, tissues", "Bus booking (VeXeRe) and the meeting point address: 20 Hoa Bang, Tan Phu, by 10:45 pm", "eSIM data topped up (signal drops between towns)", "VND cash for the Grab to the bus office"]
+  },
+  "5": {
+    "wear": ["Comfy travel clothes off the bus; swimwear ready in the day bag for the first swim", "Sandals or slip-ons for the ferry and beach", "Hat and sunglasses, it's about 30°C"],
+    "bring": ["Passport (the ferry and hotel check-in need it)", "Ferry ticket or booking from Ha Tien to Bai Vong", "Seasickness tablets if needed (about 1.5 hours on the water)", "Sunscreen, VND cash, power bank", "Bags: everything comes along today, so pack so the day bag has swimwear and a charger"]
+  },
+  "6": {
+    "wear": ["Swimwear under clothes for Sao Beach", "Closed shoes or sturdy sandals for riding the scooter, plus a long-sleeve shirt against sun and road rash", "Something a bit nicer for Christmas Eve dinner and the Kiss of the Sea show"],
+    "bring": ["Driving licence. Caution: the Travel Insuranz policy doesn't cover scooter riding (or riding pillion) unless the rider has a licence valid in Vietnam, and an Australian IDP may not be accepted there. Consider taxis if unsure", "Helmets (get them from the rental, check the straps)", "Passport for the WorldHotels check-in; the rental may want a copy", "VND cash for the scooter (about 300,000 VND a day), fuel and the beach shack", "Reef-safe sunscreen, towel, water, phone in a dry bag"]
+  },
+  "7": {
+    "wear": ["Swimwear and resort clothes for the morning", "Light clothes and sandals for Ham Ninh fishing village", "Smart-casual for Christmas dinner"],
+    "bring": ["Sunscreen, hat, sunglasses", "VND cash for Ham Ninh (seafood is priced by weight; agree the price first)", "Licence and helmets if riding the scooter (see the 24 Dec caution)", "Phone and power bank"]
+  },
+  "8": {
+    "wear": ["Closed shoes and a light long-sleeve shirt for the scooter day", "Swimwear under clothes for Starfish Beach", "Hat and sunglasses"],
+    "bring": ["Licence and helmets (insurance caution: no cover without a licence valid in Vietnam)", "Vinpearl Safari tickets or cash", "VND cash for fuel, the pepper farm and Dinh Cau night market", "Sunscreen, insect repellent for the evening market, water", "Power bank and a phone mount or offline maps for navigating"]
+  },
+  "9": {
+    "wear": ["Travel clothes with layers; flights are cold", "Easy shoes for airport security"],
+    "bring": ["Passports and the VZ981 booking (12 pm, check in by about 11 am)", "Bag limits on VietJet: carry-on 7 kg including the personal item; Matthew's checked bag 20 kg (paid)", "Power banks in carry-on only, not in the checked bag", "Some Thai baht for the taxi from the airport (Amy has some), and the hotel address in Thai if possible", "Thai eSIM or roaming sorted before landing", "Return the scooter and pay any remaining VND before leaving"]
+  },
+  "10": {
+    "wear": ["Grand Palace dress code (strict): sleeves covering the shoulders, long trousers (no shorts, no ripped jeans), no see-through or tight clothes", "Slip-on shoes: shoes come off at Wat Pho and Wat Arun", "Light, breathable fabrics; it gets hot by midday"],
+    "bring": ["Passport or a copy (sometimes asked at the palace)", "THB cash for entry (Grand Palace 500 THB, Wat Pho 300, Wat Arun 200) and the river ferry", "A small towel or fan, water and sunscreen", "Coins for the 108 bowls at Wat Pho (about 20 THB)", "Power bank"]
+  },
+  "11": {
+    "wear": ["Temple clothes for Ayutthaya: shoulders and knees covered", "Sun protection: Ayutthaya's ruins have very little shade (hat, light long sleeves)", "Comfortable walking shoes"],
+    "bring": ["THB cash for temple entry (about 50 THB each) and boat noodles", "Plenty of water, sunscreen, sunglasses", "Power bank", "Something to wear in the evening for Jodd Fairs"]
+  },
+  "12": {
+    "wear": ["Light clothes for Lumphini Park and Jim Thompson House", "Smart-casual for Three Sixty (no flip-flops or singlets) and dinner at Asiatique"],
+    "bring": ["THB cash and a card for ICONSIAM and Siam Paragon", "Jim Thompson House ticket (about 200 THB, guided tours only)", "A light layer: the malls are very cold inside", "Power bank"]
+  },
+  "13": {
+    "wear": ["Shoulders and knees covered for Wat Paknam", "NYE: smart-casual for the riverside dinner, with comfortable shoes for the crowds after midnight"],
+    "bring": ["NYE dinner booking confirmation", "Only what's needed for the night: one card, some THB cash, phone and a charged power bank; leave the passport in the hotel safe", "Plan the way home: Grab and taxis surge after midnight, so check the river boat or walking route back", "Earplugs if fireworks noise bothers"]
+  },
+  "14": {
+    "wear": ["Light clothes and comfortable shoes for the markets", "Long sleeves or trousers for the firefly boat in the evening (mosquitoes)"],
+    "bring": ["Insect repellent for the firefly boat", "THB cash for Mae Klong, Amphawa and the boat", "Private car booking and the driver's contact", "Power bank, water, sunscreen"]
+  },
+  "15": {
+    "wear": ["Light clothes and comfortable shoes for Chatuchak (it's hot and crowded)", "Something nice for the farewell dinner by the river"],
+    "bring": ["THB cash in small notes for Chatuchak; bargaining is normal", "A tote bag for buys", "Packing: weigh the bags in the afternoon. Matthew's carry-on limit on AirAsia/Batik is 7 kg, and check whether a checked bag is included on the 3 Jan booking", "Power banks go in carry-on, not checked bags"]
+  },
+  "16": {
+    "wear": ["Comfortable layers for a long travel day (Bangkok to Kuala Lumpur to Sydney, landing 7:10 am Monday)", "Easy shoes for security; something work-ready packed on top if going straight to work"],
+    "bring": ["Passports and both bookings: Matthew AK891 8:35 am DMK-KUL then Batik OD121; Amy SL360 9:15 am DMK-HKG", "At Don Mueang (not Suvarnabhumi) by about 6:15 am: book the taxi or Grab the night before", "Bag limits: carry-on 7 kg; check the checked-bag allowance on the booking", "Power banks in carry-on only", "Spend or change leftover baht", "Australian arrival: declare any food, and have the Sydney commute to work sorted"]
+  }
+}

@@ -672,7 +672,7 @@
  {
   "tab": "D3 Mon 21 Dec",
   "title": "Monday 21 December: museum, shops, cafés and a spa",
-  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao (booked). Matthew has meetings until 9 am. From 1 to 5:30 pm Amy shops with her friend while Matthew shops for menswear nearby; they meet up after. Dry, 24 to 32°C.",
+  "sub": "Sleep in: Nicecy Hotel Pham Ngu Lao (booked). Matthew has meetings until 9 am. From 1 to 5:30 pm the day splits: Amy shops with her friend while Matthew shops for menswear and gets a haircut nearby; they meet up for dinner. Dry, 24 to 32°C.",
   "stops": [
    {
     "n": 1,
@@ -755,11 +755,11 @@
    },
    {
     "n": 4,
-    "time": "1–3 pm",
+    "time": "1–2:55 pm",
     "hotel": false,
     "flight": false,
     "what": "Amy and her friend: shopping on Dang Thi Nhu",
-    "dur": "2h",
+    "dur": "1h 55m",
     "details": "Amy meets her friend here and they shop together until about 5:30 pm (Dang Thi Nhu, egg coffee, Le Soul, Cocosin). A short street of small local fashion and accessory shops next to the museum.",
     "img": null,
     "place": "Dang Thi Nhu",
@@ -780,16 +780,17 @@
     "book": null,
     "bookLabel": "No booking",
     "tiktok": null,
-    "tag": null
+    "tag": null,
+    "who": "Amy"
    },
    {
     "n": 5,
-    "time": "1–5:30 pm",
+    "time": "1–2:45 pm",
     "hotel": false,
     "flight": false,
     "what": "Matthew: menswear shopping at Saigon Square",
-    "dur": "4h 30m",
-    "details": "While Amy shops with her friend. Saigon Square is about a 5-minute walk from Dang Thi Nhu, with clothes, bags and shoes; good for the carry-on bag. Join Amy again if done early.",
+    "dur": "1h 45m",
+    "details": "Saigon Square is about a 5-minute walk from Dang Thi Nhu: floors of clothes, bags and shoes. Good for Ralph Lauren-style polos and shirts (bargain hard, roughly 150,000–250,000 VND a polo) and the carry-on bag. Cash only at most stalls.",
     "img": null,
     "place": "Saigon Square",
     "lat": 10.7727,
@@ -809,10 +810,41 @@
     "book": null,
     "bookLabel": "No booking",
     "tiktok": null,
-    "tag": null
+    "tag": null,
+    "who": "Matthew"
    },
    {
     "n": 6,
+    "time": "2:55–3:40 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Matthew: haircut at 30Shine",
+    "dur": "45 min",
+    "details": "30Shine is a Vietnamese men's barber chain with several branches around District 1: book a slot in the 30Shine app or at 30shine.com, pick the branch closest to Saigon Square. Cut, wash and a short head massage for about 100,000–200,000 VND, 30 to 45 minutes.",
+    "img": null,
+    "place": "30Shine, District 1",
+    "lat": null,
+    "lon": null,
+    "map": "https://www.google.com/maps/search/?api=1&query=30Shine%20District%201%2C%20Ho%20Chi%20Minh%20City",
+    "commute": {
+     "time": "2:45–2:55 pm",
+     "mode": "d",
+     "icon": "🚕",
+     "label": "Grab",
+     "dur": "10 min",
+     "from": "Saigon Square",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Saigon%20Square%2C%20Ho%20Chi%20Minh%20City&destination=30Shine%20District%201%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+    },
+    "hours": "Usually about 8:30 am – 9 pm",
+    "cost": "About 100,000–200,000 VND",
+    "book": "https://30shine.com/",
+    "bookLabel": "Book at 30shine.com",
+    "tiktok": null,
+    "tag": null,
+    "who": "Matthew"
+   },
+   {
+    "n": 7,
     "time": "3–4 pm",
     "hotel": false,
     "flight": false,
@@ -838,10 +870,41 @@
     "book": null,
     "bookLabel": "No booking",
     "tiktok": null,
-    "tag": null
+    "tag": null,
+    "who": "Amy"
    },
    {
-    "n": 7,
+    "n": 8,
+    "time": "3:50–5:20 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Matthew: more shopping or a café",
+    "dur": "1h 30m",
+    "details": "Free time: go back to Saigon Square for anything missed, or sit in a café nearby. Meet Amy at about 5:30 pm.",
+    "img": null,
+    "place": "Saigon Square",
+    "lat": 10.7727,
+    "lon": 106.6997,
+    "map": "https://www.google.com/maps/search/?api=1&query=Saigon%20Square%2C%20Ho%20Chi%20Minh%20City",
+    "commute": {
+     "time": "3:40–3:50 pm",
+     "mode": "d",
+     "icon": "🚕",
+     "label": "Grab",
+     "dur": "10 min",
+     "from": "30Shine",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=30Shine%20District%201%2C%20Ho%20Chi%20Minh%20City&destination=Saigon%20Square%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+    },
+    "hours": "",
+    "cost": "",
+    "book": null,
+    "bookLabel": "",
+    "tiktok": null,
+    "tag": null,
+    "who": "Matthew"
+   },
+   {
+    "n": 9,
     "time": "4:05–4:30 pm",
     "hotel": false,
     "flight": false,
@@ -867,10 +930,11 @@
     "book": null,
     "bookLabel": "No booking",
     "tiktok": null,
-    "tag": null
+    "tag": null,
+    "who": "Amy"
    },
    {
-    "n": 8,
+    "n": 10,
     "time": "4:35–5:30 pm",
     "hotel": false,
     "flight": false,
@@ -896,16 +960,17 @@
     "book": null,
     "bookLabel": "No booking",
     "tiktok": null,
-    "tag": null
+    "tag": null,
+    "who": "Amy"
    },
    {
-    "n": 9,
-    "time": "5:30–6:30 pm",
+    "n": 11,
+    "time": "5:40–6:30 pm",
     "hotel": true,
     "flight": false,
     "what": "Meet up and back at the hotel",
-    "dur": "1h",
-    "details": "Matthew and Amy meet up again, drop the shopping and change for dinner.",
+    "dur": "50 min",
+    "details": "Matthew and Amy meet up again (Amy from Cocosin, Matthew from Saigon Square), drop the shopping and change for dinner.",
     "img": null,
     "place": "Nicecy Hotel Pham Ngu Lao",
     "lat": 10.76876,
@@ -928,7 +993,7 @@
     "tag": null
    },
    {
-    "n": 10,
+    "n": 12,
     "time": "6:30–7:45 pm",
     "hotel": false,
     "flight": false,
@@ -957,7 +1022,7 @@
     "tag": null
    },
    {
-    "n": 11,
+    "n": 13,
     "time": "8–9:45 pm",
     "hotel": false,
     "flight": false,
@@ -986,7 +1051,7 @@
     "tag": null
    },
    {
-    "n": 12,
+    "n": 14,
     "time": "10 pm",
     "hotel": true,
     "flight": false,

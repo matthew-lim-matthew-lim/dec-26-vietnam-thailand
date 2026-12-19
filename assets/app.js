@@ -24,7 +24,8 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mobile = () => window.matchMedia('(max-width: 860px)').matches;
 
-  let trip = [], plan = [], actual = { days: {} }, book = null, bags = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
+  let whoView = null;
+  let trip = [], plan = [], wear = {}, actual = { days: {} }, book = null, bags = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
   // Google Maps Platform key. It only works on matthew-lim-matthew-lim.github.io (referrer restricted).
   const GKEY = 'AIzaSyC22mrrewNOFmwmXCY0waUHCl3sQ32IcR4';
   let map, layer, ghosts, arrows, legs = [], markers = new Map(), legMarkers = new Map(), selLeg = null;
@@ -155,7 +156,9 @@
       const a = (actual.days || {})[di + 1];
       if (!a) return d;
       const asOf = a.asOf ? clock(a.asOf) : null;
-      let free = null;
+      // Each person's day runs on its own when it splits (stops with who); shared stops wait for everyone.
+      const fr = {};
+      const freeFor = (who) => { const v = who ? [fr[who], fr._] : Object.values(fr); const f = v.filter((x) => x != null); return f.length ? Math.max(...f) : null; };
       const stops = d.stops.map((s0) => {
         const s = { ...s0, commute: s0.commute && { ...s0.commute } };
         const r = (a.stops || {})[s0.n] || {};
@@ -168,13 +171,14 @@
         let st, en, state;
         if (s0.flight && r.start == null && r.end == null && !r.now) { st = sp[0]; en = sp[1]; }
         else {
+          const free = freeFor(s0.who);
           st = r.start != null ? clock(r.start, sp[0]) : Math.max(sp[0], free != null ? free + cdur : sp[0]);
           if (r.end != null) { en = clock(r.end, st); if (!r.est) state = 'done'; }
           else if (r.now) { en = Math.max(st + dur, asOf ?? 0); state = 'now'; }
           // A flexible stop (like a rest at the hotel) gets shorter to win back time, down to its minimum.
           else if (r.flex != null) en = Math.max(sp[1] + (r.extra || 0) / 60, st + r.flex / 60);
           else en = st + dur;
-          if (!s0.flight) free = en;
+          if (!s0.flight) { if (s0.who) fr[s0.who] = en; else { Object.keys(fr).forEach((k) => delete fr[k]); fr._ = en; } }
         }
         if (!state) state = asOf != null && en <= asOf ? 'past' : 'next';
         if (st !== sp[0] || en !== sp[1]) s.time = rng(st, en);
@@ -317,9 +321,12 @@
 
     // Route legs in visiting order, drawn as a trail of arrows with a travel-mode icon on each leg.
     legs = [];
-    let prev = null;
+    // On a split day each person's route is drawn from their own previous stop.
+    const prevBy = {};
     d.stops.forEach((s, i) => {
       if (s.lat == null) return;
+      const prev = s.who ? (prevBy[s.who] || prevBy._) : (prevBy.Matthew || prevBy._);
+      if (s.who) prevBy[s.who] = s; else { Object.keys(prevBy).forEach((k) => delete prevBy[k]); prevBy._ = s; }
       if (prev && (prev.lat !== s.lat || prev.lon !== s.lon)) {
         const m = legMode(s) || 'd';
         const a = [prev.lat, prev.lon], b = [s.lat, s.lon];
@@ -329,7 +336,6 @@
           .on('click', () => (s.commute ? goLeg(i) : go(day, i))).addTo(layer);
         legMarkers.set(i, lm);
       }
-      prev = s;
     });
     drawArrows();
 
@@ -371,18 +377,31 @@
           ${d.act.log.length ? `<ul>${d.act.log.map((l) => `<li><b>${esc(l.t)}</b> ${esc(l.text)}</li>`).join('')}</ul>` : ''}</div>`
         : '<div class="abanner none">⏱ No real times for this day yet, so this is the plan.</div>';
     }
-    $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2><p>${esc(d.sub)}</p>${banner}`;
+    const w = wear[day + 1];
+    const wearBox = w ? `<details class="wearbox" open><summary>👕 Wear and bring</summary>
+      <h4>Wear</h4><ul>${w.wear.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      <h4>Bring</h4><ul>${w.bring.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>` : '';
+    $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2><p>${esc(d.sub)}</p>${banner}${wearBox}`;
     renderBar(d);
     const hotelRow = hi ? `<li><button class="hotelrow" id="hotelRow">🏨 <span><b>${esc(hi.title)}</b><small>${isBooked(hi) ? esc(hi.options.map((o) => o.name).join(', ')) : getPick(hi.city) ? '★ ' + esc(getPick(hi.city)) : `${hi.options.length} options to compare`} · ${isBooked(hi) ? 'booked' : 'to book'}</small></span><span class="go">${isBooked(hi) ? 'See →' : 'Choose →'}</span></button></li>` : '';
-    $('#timeline').innerHTML = hotelRow + d.stops.map((s, i) => {
+    const people = [...new Set(d.stops.map((s) => s.who).filter(Boolean))];
+    const whoBar = people.length ? `<li class="whobar">Split day: ${['Everyone', ...people].map((w) => `<button data-who="${w}" class="${(whoView || 'Everyone') === w ? 'on' : ''}">${w}</button>`).join('')}</li>` : '';
+    $('#timeline').dataset.who = people.length && whoView && whoView !== 'Everyone' ? whoView : '';
+    $('#timeline').innerHTML = whoBar + hotelRow + d.stops.map((s, i) => {
       const lm = legMode(s);
       const move = s.commute ? `<li><button class="move" data-leg="${i}">${s.commute.icon} ${esc(s.commute.label)} · ${esc(s.commute.dur)}</button></li>`
         : (lm === 'f' ? `<li><button class="move" data-fl="${i}">✈️ Flight</button></li>` : '');
       const bi = bookMode && itemFor(day, s.what);
       const badge = (bi ? `<em class="bbadge ${isBooked(bi) ? 'ok' : ''}">${isBooked(bi) ? '✓ booked' : '○ to book'}</em>` : '');
-      return `${move}<li><button class="stop${s.tour ? ' tour' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}${s.act && s.act.plan !== s.time ? `<s>${esc(s.act.plan)}</s>` : ''}</span><span>${label(s)}${badge}${actChip(s)}</span></button></li>`;
+      const wc = s.who ? ` data-w="${esc(s.who)}"` : '';
+      return `${move.replace('<li>', `<li${wc}>`)}<li${wc}><button class="stop${s.tour ? ' tour' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}${s.act && s.act.plan !== s.time ? `<s>${esc(s.act.plan)}</s>` : ''}</span><span>${label(s)}${badge}${actChip(s)}</span></button></li>`;
     }).join('');
     $('#timeline').querySelectorAll('.stop').forEach((b) => b.addEventListener('click', () => go(day, +b.dataset.i)));
+    $('#timeline').querySelectorAll('.whobar button').forEach((b) => b.addEventListener('click', () => {
+      whoView = b.dataset.who;
+      $('#timeline').dataset.who = whoView === 'Everyone' ? '' : whoView;
+      $('#timeline').querySelectorAll('.whobar button').forEach((x) => x.classList.toggle('on', x === b));
+    }));
     $('#timeline').querySelectorAll('.move[data-leg]').forEach((b) => b.addEventListener('click', () => goLeg(+b.dataset.leg)));
     $('#timeline').querySelectorAll('.move[data-fl]').forEach((b) => b.addEventListener('click', () => go(day, +b.dataset.fl)));
     if ($('#hotelRow')) $('#hotelRow').addEventListener('click', () => showHotels(null));
@@ -946,6 +965,7 @@
   Promise.all(['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book', 'bags'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
     .then(async ([t, b, m, p, st, tk, bk, bg]) => {
       // Real times are optional: the site still works without the file.
+      wear = await fetch('data/wear.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
       actual = await fetch('data/actual.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : { days: {} })).catch(() => ({ days: {} }));
       plan = t; trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk; bags = bg;
       trip.forEach((d) => d.stops.forEach((x) => { x.tour = /tour|boat/i.test((steps[x.what] || {}).label || ''); }));
