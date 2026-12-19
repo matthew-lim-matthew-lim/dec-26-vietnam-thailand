@@ -313,9 +313,9 @@
     "time": "4:40–5:25 pm",
     "hotel": false,
     "flight": false,
-    "what": "Haircut at Jojo Korean Hair Salon",
+    "what": "Hair at Jojo Korean Hair Salon (perm)",
     "dur": "45 min",
-    "details": "Added on the day: a trim with a Vietnamese stylist at Jojo Korean Hair Salon on Ngo Thoi Nhiem, District 3. 350,000 VND.",
+    "details": "Added on the day: Jojo Korean Hair Salon on Ngo Thoi Nhiem, District 3. Went in for a cut and ended up with a perm for 1,300,000 VND, which didn't turn out well. The salon offered to fix it in about 2 days once the perm has set (option on 21 Dec).",
     "img": null,
     "place": "Jojo Korean Hair Salon",
     "lat": 10.7812,
@@ -331,7 +331,7 @@
      "dir": "https://www.google.com/maps/dir/?api=1&origin=Quan%20Am%20Pagoda%2C%2012%20Lao%20Tu%2C%20District%205%2C%20Ho%20Chi%20Minh%20City&destination=Jojo%20Korean%20Hair%20Salon%2C%20Ngo%20Thoi%20Nhiem%2C%20District%203%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
     },
     "hours": "",
-    "cost": "350,000 VND",
+    "cost": "1,300,000 VND",
     "book": null,
     "bookLabel": "",
     "tiktok": null,
@@ -904,6 +904,38 @@
    },
    {
     "n": 7,
+    "time": "3:10–4:10 pm",
+    "hotel": false,
+    "flight": false,
+    "what": "Matthew: go back to Jojo to fix the perm",
+    "dur": "about 1h",
+    "details": "Optional: Jojo Korean Hair Salon (Ngo Thoi Nhiem, District 3) offered on 19 Dec to fix the perm after about 2 days, once it has set. Message or call ahead to book a time. About 10 minutes by Grab from Saigon Square.",
+    "img": null,
+    "place": "Jojo Korean Hair Salon",
+    "lat": 10.7812,
+    "lon": 106.6893,
+    "map": "https://www.google.com/maps/search/?api=1&query=Jojo%20Korean%20Hair%20Salon%2C%20Ngo%20Thoi%20Nhiem%2C%20District%203%2C%20Ho%20Chi%20Minh%20City",
+    "commute": {
+     "time": "3–3:10 pm",
+     "mode": "d",
+     "icon": "🚕",
+     "label": "Grab",
+     "dur": "10 min",
+     "from": "Saigon Square",
+     "dir": "https://www.google.com/maps/dir/?api=1&origin=Saigon%20Square%2C%20Ho%20Chi%20Minh%20City&destination=Jojo%20Korean%20Hair%20Salon%2C%20Ngo%20Thoi%20Nhiem%2C%20District%203%2C%20Ho%20Chi%20Minh%20City&travelmode=driving"
+    },
+    "hours": "",
+    "cost": "Should be free (they offered to fix it)",
+    "book": null,
+    "bookLabel": "",
+    "tiktok": null,
+    "tag": null,
+    "who": "Matthew",
+    "opt": true,
+    "side": true
+   },
+   {
+    "n": 8,
     "time": "3:10–5:20 pm",
     "hotel": false,
     "flight": false,
@@ -933,7 +965,7 @@
     "who": "Matthew"
    },
    {
-    "n": 8,
+    "n": 9,
     "time": "4:05–4:30 pm",
     "hotel": false,
     "flight": false,
@@ -963,7 +995,7 @@
     "who": "Amy"
    },
    {
-    "n": 9,
+    "n": 10,
     "time": "4:35–5:30 pm",
     "hotel": false,
     "flight": false,
@@ -993,7 +1025,7 @@
     "who": "Amy"
    },
    {
-    "n": 10,
+    "n": 11,
     "time": "5:40–6:30 pm",
     "hotel": true,
     "flight": false,
@@ -1022,7 +1054,7 @@
     "tag": null
    },
    {
-    "n": 11,
+    "n": 12,
     "time": "6:30–7:45 pm",
     "hotel": false,
     "flight": false,
@@ -1051,7 +1083,7 @@
     "tag": null
    },
    {
-    "n": 12,
+    "n": 13,
     "time": "8–9:45 pm",
     "hotel": false,
     "flight": false,
@@ -1080,7 +1112,7 @@
     "tag": null
    },
    {
-    "n": 13,
+    "n": 14,
     "time": "10 pm",
     "hotel": true,
     "flight": false,
