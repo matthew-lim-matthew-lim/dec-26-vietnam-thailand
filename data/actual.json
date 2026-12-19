@@ -2,7 +2,7 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late. est: true marks start/end as an updated estimate (e.g. a delayed flight), not yet real.",
   "days": {
     "1": {
-      "asOf": "8:48 am",
+      "asOf": "9:08 am",
       "log": [
         {
           "t": "7:32 am",
@@ -19,6 +19,10 @@
         {
           "t": "8:48 am",
           "text": "The rest of the day was reworked so things Amy has planned for 21–22 Dec are saved for her. Next: pho at Pho Hoa Pasteur, then the War Remnants Museum."
+        },
+        {
+          "t": "9:08 am",
+          "text": "Matthew is eating pho at Pho Quynh, 323 Pham Ngu Lao, near the hotel (instead of Pho Hoa Pasteur)."
         }
       ],
       "stops": {
@@ -33,6 +37,11 @@
         "14": {
           "extra": 30,
           "note": "30 minutes added in case Amy's bags are slow too. An estimate until she lands."
+        },
+        "4": {
+          "start": "9:08 am",
+          "now": true,
+          "note": "Eating at Pho Quynh, near the hotel, from about 9:08 am."
         }
       }
     }
