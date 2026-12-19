@@ -24,13 +24,16 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mobile = () => window.matchMedia('(max-width: 860px)').matches;
 
-  let trip = [], book = null, bags = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
+  let trip = [], plan = [], actual = { days: {} }, book = null, bags = null, budget = null, media = {}, places = {}, steps = {}, spots = {}, day = null, stop = 0;
   // Google Maps Platform key. It only works on matthew-lim-matthew-lim.github.io (referrer restricted).
   const GKEY = 'AIzaSyC22mrrewNOFmwmXCY0waUHCl3sQ32IcR4';
   let map, layer, ghosts, arrows, legs = [], markers = new Map(), legMarkers = new Map(), selLeg = null;
   // Booking mode: shows what to book on the trip map, and the hotel shortlist for each stay.
   let bookMode = false, optMarkers = [], selOpt = null;
   try { bookMode = localStorage.getItem('bookMode') === '1'; } catch (e) { /* ignore */ }
+  // Actual mode: real times Matthew sends as the day happens (data/actual.json); the rest of the day shifts to match.
+  let actualMode = /[?&]actual=1/.test(location.search);
+  try { actualMode = actualMode || localStorage.getItem('actualMode') === '1'; } catch (e) { /* ignore */ }
   const getPick = (city) => { try { return localStorage.getItem('pick:' + city); } catch (e) { return null; } };
   const setPick = (city, name) => { try { name ? localStorage.setItem('pick:' + city, name) : localStorage.removeItem('pick:' + city); } catch (e) { /* ignore */ } };
   const aud = (n) => 'A$' + n.toLocaleString('en-AU');
@@ -131,8 +134,67 @@
     if (b <= a) b += 24; // runs past midnight
     return [a, b];
   }
-  const hm = (h) => { h = ((h % 24) + 24) % 24; const H = Math.floor(h), M = Math.round((h - H) * 60);
+  const hm = (h) => { const t = ((Math.round(h * 60) % 1440) + 1440) % 1440, H = Math.floor(t / 60), M = t % 60;
     return `${H % 12 || 12}${M ? ':' + String(M).padStart(2, '0') : ''} ${H < 12 ? 'am' : 'pm'}`; };
+  // [a, b] in hours -> "7:32–8:02 am" or "11:45 am – 12:15 pm", the same style as the plan.
+  const rng = (a, b) => { const x = hm(a), y = hm(b);
+    return x.slice(-2) === y.slice(-2) && b - a < 12 ? `${x.slice(0, -3)}–${y}` : `${x} – ${y}`; };
+  // "7:32 am" -> hours; a time far before ref (planned start) is taken as after midnight.
+  const clock = (t, ref = 12) => { const sp = span(t); if (!sp) return null; let h = sp[0]; if (h < ref - 12) h += 24; return h; };
+  const mins = (h) => { const m = Math.round(Math.abs(h) * 60), H = Math.floor(m / 60), M = m % 60;
+    return H ? `${H}h${M ? ` ${M}m` : ''}` : `${M} min`; };
+
+  // Plan + real times -> the day as it is really going. Stops with a real time use it; the rest keep their
+  // planned length and start once the stop before (plus its travel time) is done, but never before their
+  // planned start. Flights keep their times unless a real time is given.
+  function actualize(days) {
+    return days.map((d, di) => {
+      const a = (actual.days || {})[di + 1];
+      if (!a) return d;
+      const asOf = a.asOf ? clock(a.asOf) : null;
+      let free = null;
+      const stops = d.stops.map((s0) => {
+        const s = { ...s0, commute: s0.commute && { ...s0.commute } };
+        const r = (a.stops || {})[s0.n] || {};
+        const sp = span(s0.time);
+        s.act = { plan: s0.time, note: r.note || '', state: 'plan', delta: 0 };
+        if (!sp) return s;
+        const dur = sp[1] - sp[0] + (r.extra || 0) / 60;
+        const csp = s0.commute && span(s0.commute.time);
+        const cdur = csp ? csp[1] - csp[0] : 0;
+        let st, en, state;
+        if (s0.flight && r.start == null && r.end == null && !r.now) { st = sp[0]; en = sp[1]; }
+        else {
+          st = r.start != null ? clock(r.start, sp[0]) : Math.max(sp[0], free != null ? free + cdur : sp[0]);
+          if (r.end != null) { en = clock(r.end, st); state = 'done'; }
+          else if (r.now) { en = Math.max(st + dur, asOf ?? 0); state = 'now'; }
+          // A flexible stop (like a rest at the hotel) gets shorter to win back time, down to its minimum.
+          else if (r.flex != null) en = Math.max(sp[1] + (r.extra || 0) / 60, st + r.flex / 60);
+          else en = st + dur;
+          if (!s0.flight) free = en;
+        }
+        if (!state) state = asOf != null && en <= asOf ? 'past' : 'next';
+        if (st !== sp[0] || en !== sp[1]) s.time = rng(st, en);
+        s.act.cut = r.flex != null && st > sp[0] ? Math.round((st + dur - en) * 60) : 0;
+        if (s.commute && csp) s.commute.time = rng(st - cdur, st);
+        s.act.state = state;
+        s.act.delta = Math.round((st - sp[0]) * 60);
+        s.act.extra = r.extra || 0;
+        return s;
+      });
+      const late = stops.find((s) => s.act && (s.act.state === 'next' || s.act.state === 'now') && s.act.delta);
+      return { ...d, stops, act: { asOf: a.asOf, log: a.log || [], behind: late ? late.act.delta : 0 } };
+    });
+  }
+  // Note under a stop in actual mode: what is real and what is a projection.
+  function actChip(s) {
+    if (!s.act) return '';
+    const st = s.act.state, d = s.act.delta;
+    const shift = d ? ` · ${d > 0 ? mins(d / 60) + ' later' : mins(d / 60) + ' earlier'} than planned` : '';
+    const cut = s.act.cut > 0 ? `, ${mins(s.act.cut / 60)} shorter` : '';
+    const txt = st === 'done' ? '✓ Real times' : st === 'now' ? '● Still going' : st === 'past' ? 'Done (as planned)' : `Expected${shift}${cut}`;
+    return `<em class="achip ${st}${d > 0 ? ' late' : ''}">${txt}${st === 'now' && trip[day].act.asOf ? ` at ${esc(trip[day].act.asOf)}` : ''}</em>`;
+  }
 
   // The whole day as one bar: night, sunrise, daylight, sunset, night, with each stop as a block on top.
   function renderBar(d) {
@@ -157,7 +219,9 @@
         aria-label="${esc(st.time)}: ${esc(plain(st))}"><span>${st.flight ? '✈️' : st.hotel ? '🏨' : st.n}</span></button>`;
     }).join('');
     const two = lanes.length > 1;
-    bar.innerHTML = `<div class="now"><span></span></div><div class="sky${two ? ' two' : ''}" style="background:${sky}">${blocks}</div>
+    const asOf = actualMode && d.act && d.act.asOf ? clock(d.act.asOf) : null;
+    const asLine = asOf != null ? `<i class="asof" style="left:${pc(asOf)}" title="Last update ${esc(d.act.asOf)}"></i>` : '';
+    bar.innerHTML = `<div class="now"><span></span></div><div class="sky${two ? ' two' : ''}" style="background:${sky}">${blocks}${asLine}</div>
       <div class="ticks">${[0, 6, 12, 18, 24].map((h) => `<i style="left:${pc(h)}">${h === 12 ? 'noon' : h % 24 === 0 ? '12 am' : hm(h)}</i>`).join('')}
         <i class="sun" style="left:${pc(rise)}">🌅 ${hm(rise)}</i><i class="sun" style="left:${pc(set)}">🌇 ${hm(set)}</i></div>`;
     bar.hidden = false;
@@ -295,7 +359,14 @@
     if (pts.length > 1) map.fitBounds(pts, { ...fitPad(), maxZoom: 15 });
     else if (pts.length === 1) map.setView(pts[0], 14);
 
-    $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2><p>${esc(d.sub)}</p>`;
+    let banner = '';
+    if (actualMode) {
+      banner = d.act
+        ? `<div class="abanner"><b>⏱ Actual times${d.act.asOf ? `, last update ${esc(d.act.asOf)}` : ''}.</b> ${d.act.behind > 0 ? `Running about ${mins(d.act.behind / 60)} behind the plan, so the stops still to come are shifted to match.` : 'On the plan so far.'} Planned times are shown under each stop.
+          ${d.act.log.length ? `<ul>${d.act.log.map((l) => `<li><b>${esc(l.t)}</b> ${esc(l.text)}</li>`).join('')}</ul>` : ''}</div>`
+        : '<div class="abanner none">⏱ No real times for this day yet, so this is the plan.</div>';
+    }
+    $('#dayhead').innerHTML = `<h2>${esc(d.title)}</h2><p>${esc(d.sub)}</p>${banner}`;
     renderBar(d);
     const hotelRow = hi ? `<li><button class="hotelrow" id="hotelRow">🏨 <span><b>${esc(hi.title)}</b><small>${isBooked(hi) ? esc(hi.options.map((o) => o.name).join(', ')) : getPick(hi.city) ? '★ ' + esc(getPick(hi.city)) : `${hi.options.length} options to compare`} · ${isBooked(hi) ? 'booked' : 'to book'}</small></span><span class="go">${isBooked(hi) ? 'See →' : 'Choose →'}</span></button></li>` : '';
     $('#timeline').innerHTML = hotelRow + d.stops.map((s, i) => {
@@ -304,7 +375,7 @@
         : (lm === 'f' ? `<li><button class="move" data-fl="${i}">✈️ Flight</button></li>` : '');
       const bi = bookMode && itemFor(day, s.what);
       const badge = (bi ? `<em class="bbadge ${isBooked(bi) ? 'ok' : ''}">${isBooked(bi) ? '✓ booked' : '○ to book'}</em>` : '');
-      return `${move}<li><button class="stop${s.tour ? ' tour' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}</span><span>${label(s)}${badge}</span></button></li>`;
+      return `${move}<li><button class="stop${s.tour ? ' tour' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}${s.act && s.act.plan !== s.time ? `<s>${esc(s.act.plan)}</s>` : ''}</span><span>${label(s)}${badge}${actChip(s)}</span></button></li>`;
     }).join('');
     $('#timeline').querySelectorAll('.stop').forEach((b) => b.addEventListener('click', () => go(day, +b.dataset.i)));
     $('#timeline').querySelectorAll('.move[data-leg]').forEach((b) => b.addEventListener('click', () => goLeg(+b.dataset.leg)));
@@ -396,6 +467,8 @@
     const nextDay = trip[day + 1];
 
     const facts = [
+      s.act ? ['Planned', s.act.plan + (s.act.plan === s.time ? '' : ` (now ${s.time})`)] : null,
+      s.act && s.act.note ? ['What happened', s.act.note] : null,
       ['How long', s.dur], ['Where', s.place], ['Opening hours', s.hours], ['Cost each', s.cost],
       s.book ? null : ['Booking', s.bookLabel],
     ].filter((f) => f && f[1]);
@@ -421,7 +494,7 @@
     $('#card').innerHTML = `
       <div class="peek">
         <div class="when" style="color:${color}">${s.hotel ? '🏨 ' : ''}${s.n}. ${esc(s.time)}</div>
-        <h3>${label(s)}</h3>
+        <h3>${label(s)}</h3>${actChip(s)}
       </div>
       ${gallery(s)}
       <div class="body">
@@ -543,6 +616,15 @@
       const el = $('#card').querySelector('.hopt.on');
       if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     } else if (!mobile()) $('#panel').scrollTop = 0;
+  }
+
+  function setActualMode(on) {
+    actualMode = on;
+    try { localStorage.setItem('actualMode', on ? '1' : '0'); } catch (e) { /* ignore */ }
+    trip = on ? actualize(plan) : plan;
+    document.body.classList.toggle('actualmode', on);
+    $('#actualToggle').setAttribute('aria-pressed', on);
+    if (day >= 0) { renderDay(); renderStop(); }
   }
 
   function setBookMode(on) {
@@ -857,9 +939,15 @@
 
 
   Promise.all(['trip', 'budget', 'media', 'places', 'steps', 'tiktok', 'book', 'bags'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())))
-    .then(([t, b, m, p, st, tk, bk, bg]) => {
-      trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk; bags = bg;
+    .then(async ([t, b, m, p, st, tk, bk, bg]) => {
+      // Real times are optional: the site still works without the file.
+      actual = await fetch('data/actual.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : { days: {} })).catch(() => ({ days: {} }));
+      plan = t; trip = t; budget = b; media = m; places = p; steps = st; spots = tk; book = bk; bags = bg;
       trip.forEach((d) => d.stops.forEach((x) => { x.tour = /tour|boat/i.test((steps[x.what] || {}).label || ''); }));
+      if (actualMode) trip = actualize(plan);
+      document.body.classList.toggle('actualmode', actualMode);
+      $('#actualToggle').setAttribute('aria-pressed', actualMode);
+      $('#actualToggle').addEventListener('click', () => setActualMode(!actualMode));
       initMap(); initSheet(); initDayWheel(); renderBudget(); renderSpots(); renderBook(); renderBags();
       document.body.classList.toggle('bookmode', bookMode);
       $('#bookToggle').setAttribute('aria-pressed', bookMode);

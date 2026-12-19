@@ -302,6 +302,21 @@ td.num,th.num,.num{text-align:right;font-variant-numeric:tabular-nums}
 @media (prefers-color-scheme:dark){.hotelrow,.bookbox,.hopt.picked,.bopt.picked{background:#0d2b28}.bbadge{background:#45310b;color:#fcd34d}.bbadge.ok{background:#0f3d24;color:#86efac}}
 @media (max-width:860px){.booktoggle{top:8px;right:8px;padding:6px 11px;font-size:.8rem}}
 
+/* Actual mode: real times, with the rest of the day shifted */
+.acttoggle{top:54px}
+.acttoggle[aria-pressed=true]{background:#b45309;border-color:#b45309;color:#fff}
+@media (max-width:860px){.acttoggle{top:44px}}
+.abanner{margin:8px 0 4px;padding:8px 10px;border-radius:10px;background:#fffbeb;border:1px solid #f59e0b;font-size:.84rem;line-height:1.4}
+.abanner.none{background:var(--surface);border-style:dashed;color:var(--muted)}
+.abanner ul{margin:6px 0 0;padding-left:18px}
+.timeline .t s{display:block;color:var(--muted);font-size:.72rem;font-weight:400}
+.achip{display:block;font-style:normal;font-size:.74rem;font-weight:600;color:var(--muted);margin-top:2px}
+.achip.done{color:#15803d}
+.achip.now{color:#b45309}
+.achip.late{color:#b45309}
+.peek .achip{font-size:.8rem;margin-top:4px}
+.sky .asof{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:#b45309;z-index:3;pointer-events:none}
+
 /* No double-tap zoom on phones (pinch zoom still works) */
 html,body,button,a,.panel,.days,.top{touch-action:manipulation}
 
