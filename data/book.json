@@ -337,9 +337,9 @@
      "date": "Sun 20 Dec",
      "day": 2,
      "urgency": "soon",
-     "status": "todo",
+     "status": "booked",
      "price": 100,
-     "notes": "Amy's pick on GetYourGuide: one full-day tour covering both, about HK$249 each (about A$50), with pickup and lunch. Drop-off at 123 Ly Tu Trong at about 7 pm.",
+     "notes": "Booked 19 Dec by Amy on GetYourGuide (Vietnam Adventure Tours) for both Matthew and Amy; Amy paid for both. Full-day tour covering both, about HK$249 each (about A$50), with pickup and lunch. Drop-off at 123 Ly Tu Trong at about 7 pm.",
      "links": [
       {
        "label": "🎟️ GetYourGuide",
