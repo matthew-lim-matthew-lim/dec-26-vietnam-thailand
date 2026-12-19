@@ -2,17 +2,21 @@
   "about": "Real times as the trip happens, keyed by day number then stop number (n in trip.json). start/end: real times. now: true means still going at asOf. extra: expected extra minutes. flex: a stop that gets shorter to absorb delays, down to this many minutes. Stops without a real time keep their planned length and move later if the stop before runs late.",
   "days": {
     "1": {
-      "asOf": "7:32 am",
+      "asOf": "7:40 am",
       "log": [
         {
           "t": "7:32 am",
           "text": "Matthew is still at the carousel at Tan Son Nhat: his checked bag hasn't come out yet."
+        },
+        {
+          "t": "7:40 am",
+          "text": "Matthew's checked bag came out on the carousel."
         }
       ],
       "stops": {
         "2": {
-          "now": true,
-          "note": "At 7:32 am the checked bag still hadn't come out on the carousel."
+          "end": "7:40 am",
+          "note": "The checked bag was slow: still not out at 7:32 am, came out at 7:40 am."
         },
         "9": {
           "flex": 90,
