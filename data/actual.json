@@ -136,6 +136,10 @@
         {
           "t": "12:50 pm",
           "text": "Lunch at a beef brisket place with Amy's friend at about 1:15 pm, then the afternoon split as planned."
+        },
+        {
+          "t": "12:57 pm",
+          "text": "BAIETA moved to 6 pm (confirmed by the restaurant), so leave the hotel at about 5:40 pm."
         }
       ],
       "stops": {
@@ -157,9 +161,21 @@
           "flex": 60,
           "note": "Shorter after the late lunch (at least an hour)."
         },
+        "6": {
+          "flex": 30,
+          "note": "Shorter so dinner stays at 6 pm."
+        },
+        "8": {
+          "flex": 60,
+          "note": "Shorter so dinner stays at 6 pm."
+        },
+        "10": {
+          "flex": 20,
+          "note": "Shorter so dinner stays at 6 pm."
+        },
         "11": {
           "flex": 20,
-          "note": "A quicker stop at the hotel so dinner at BAIETA stays at 6:30 pm."
+          "note": "Quick stop at the hotel; leave for BAIETA at about 5:40 pm."
         }
       }
     }

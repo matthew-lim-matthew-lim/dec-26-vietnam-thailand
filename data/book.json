@@ -357,12 +357,12 @@
     {
      "title": "Dinner at BAIETA",
      "who": "Amy",
-     "date": "Mon 21 Dec, 6:30 pm",
+     "date": "Mon 21 Dec, 6 pm",
      "day": 3,
      "urgency": "soon",
-     "status": "todo",
+     "status": "booked",
      "price": 0,
-     "notes": "Amy's pick, before Lang Spa. Book a table for Matthew and Amy.",
+     "notes": "Booked on WhatsApp under Matthew: 2 people, side by side, riverside view, 6 pm (changed from 6:30 pm for the sunset; confirmed).",
      "links": [
       {
        "label": "🔎 Search",
