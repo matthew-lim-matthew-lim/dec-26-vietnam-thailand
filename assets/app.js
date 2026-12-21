@@ -169,6 +169,8 @@
         const csp = s0.commute && span(s0.commute.time);
         const cdur = csp ? csp[1] - csp[0] : 0;
         let st, en, state;
+        if (r.what) s.what = r.what;
+        if (r.skip) { s.act.state = 'skip'; return s; }
         if ((s0.flight || s0.side) && r.start == null && r.end == null && !r.now) { st = sp[0]; en = sp[1]; }
         else {
           const free = freeFor(s0.who);
@@ -202,7 +204,7 @@
     const st = s.act.state, d = s.act.delta;
     const shift = d ? ` · ${d > 0 ? mins(d / 60) + ' later' : mins(d / 60) + ' earlier'} than planned` : '';
     const cut = s.act.cut > 0 ? `, ${mins(s.act.cut / 60)} shorter` : '';
-    const txt = st === 'done' ? (s.act.real ? '✓ Real times' : '✓ Done') : st === 'now' ? '● Still going' : st === 'past' ? 'Past (not logged)'
+    const txt = st === 'skip' ? '✕ Skipped' : st === 'done' ? (s.act.real ? '✓ Real times' : '✓ Done') : st === 'now' ? '● Still going' : st === 'past' ? 'Past (not logged)'
       : s.act.est ? `Updated times${shift}` : `Expected${shift}${cut}`;
     return `<em class="achip ${st}${d > 0 ? ' late' : ''}">${txt}${st === 'now' && trip[day].act.asOf ? ` at ${esc(trip[day].act.asOf)}` : ''}</em>`;
   }
@@ -396,7 +398,7 @@
       const bi = bookMode && itemFor(day, s.what);
       const badge = (bi ? `<em class="bbadge ${isBooked(bi) ? 'ok' : ''}">${isBooked(bi) ? '✓ booked' : '○ to book'}</em>` : '');
       const wc = s.who ? ` data-w="${esc(s.who)}"` : '';
-      return `${move.replace('<li>', `<li${wc}>`)}<li${wc}><button class="stop${s.tour ? ' tour' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}${s.act && s.act.plan !== s.time ? `<s>${esc(s.act.plan)}</s>` : ''}</span><span>${label(s)}${badge}${actChip(s)}</span></button></li>`;
+      return `${move.replace('<li>', `<li${wc}>`)}<li${wc}><button class="stop${s.tour ? ' tour' : ''}${s.act && s.act.state === 'skip' ? ' skipped' : ''}" data-i="${i}"><span class="num" style="background:${color}">${s.hotel ? '🏨' : s.n}</span><span class="t">${esc(s.time)}${s.act && s.act.plan !== s.time ? `<s>${esc(s.act.plan)}</s>` : ''}</span><span>${label(s)}${badge}${actChip(s)}</span></button></li>`;
     }).join('');
     $('#timeline').querySelectorAll('.stop').forEach((b) => b.addEventListener('click', () => go(day, +b.dataset.i)));
     $('#timeline').querySelectorAll('.whobar button').forEach((b) => b.addEventListener('click', () => {

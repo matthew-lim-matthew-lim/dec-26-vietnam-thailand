@@ -369,3 +369,6 @@ html,body,button,a,.panel,.days,.top{touch-action:manipulation}
 .item.local{border-style:dashed}
 .item .num small{display:block;color:var(--muted);font-size:.74rem;text-align:right}
 @media (max-width:860px){.sadd{grid-template-columns:1fr 1fr 1fr}.sadd input[name=item]{grid-column:1/-1}}
+.achip.skip{color:var(--muted)}
+.timeline .stop.skipped{opacity:.55}
+.timeline .stop.skipped .t{text-decoration:line-through}

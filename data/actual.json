@@ -125,6 +125,43 @@
           "note": "At Terminal 2 arrivals from about 11:45 pm, with the flowers. Amy is at immigration."
         }
       }
+    },
+    "3": {
+      "asOf": "12:50 pm",
+      "log": [
+        {
+          "t": "12:50 pm",
+          "text": "Slow morning: Matthew and Amy stayed in, so brunch at Bo Ne Ba Nui and the Fine Arts Museum didn't happen."
+        },
+        {
+          "t": "12:50 pm",
+          "text": "Lunch at a beef brisket place with Amy's friend at about 1:15 pm, then the afternoon split as planned."
+        }
+      ],
+      "stops": {
+        "2": {
+          "start": "1:15 pm",
+          "est": true,
+          "what": "Lunch: beef brisket place, with Amy's friend",
+          "note": "Instead of brunch at Bo Ne Ba Nui. Starting about 1:15 pm."
+        },
+        "3": {
+          "skip": true,
+          "note": "Skipped: a slow morning instead."
+        },
+        "4": {
+          "flex": 60,
+          "note": "Shorter after the late lunch (at least an hour)."
+        },
+        "5": {
+          "flex": 60,
+          "note": "Shorter after the late lunch (at least an hour)."
+        },
+        "11": {
+          "flex": 20,
+          "note": "A quicker stop at the hotel so dinner at BAIETA stays at 6:30 pm."
+        }
+      }
     }
   }
 }
