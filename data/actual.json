@@ -178,6 +178,47 @@
           "note": "Quick stop at the hotel; leave for BAIETA at about 5:40 pm."
         }
       }
+    },
+    "4": {
+      "asOf": "2:10 pm",
+      "log": [
+        {
+          "t": "1 pm",
+          "text": "Matthew and Amy left the hotel room at about 1 pm."
+        },
+        {
+          "t": "2:10 pm",
+          "text": "Still at Little Hanoi Egg Coffee instead of brunch at Ngam Cafe."
+        }
+      ],
+      "stops": {
+        "2": {
+          "end": "1 pm",
+          "note": "Left the hotel room at about 1 pm."
+        },
+        "3": {
+          "start": "1:15 pm",
+          "now": true,
+          "what": "Little Hanoi Egg Coffee (instead of Ngam Cafe)",
+          "note": "Still here at 2:10 pm."
+        },
+        "5": {
+          "flex": 30,
+          "note": "Shorter so there's time on the city tour bus."
+        },
+        "6": {
+          "flex": 60,
+          "note": "The bus pass runs until 5:15 pm, so less time on the tour today."
+        },
+        "7": {
+          "skip": true,
+          "note": "Not today: the egg coffee ran long."
+        },
+        "11": {
+          "flex": 30,
+          "note": "Shorter if needed so boarding stays at 10:45 pm."
+        }
+      }
     }
   }
 }
