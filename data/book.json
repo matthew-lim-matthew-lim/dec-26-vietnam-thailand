@@ -406,23 +406,23 @@
      ]
     },
     {
-     "title": "Ayutthaya private driver",
-     "date": "Tue 29 Dec",
-     "day": 11,
+     "title": "Floating market private driver",
+     "date": "Wed 30 Dec",
+     "day": 12,
      "urgency": "soon",
      "status": "todo",
      "price": 170,
-     "notes": "Private car for the day; temple tickets paid at each gate.",
+     "notes": "Private car from about 7 am to 3:45 pm: Damnoen Saduak floating market, Mae Klong railway market and Wat Bang Kung. Rowing and long-tail boats are paid at the market. A small-group tour covering the same stops also works.",
      "links": [
       {
        "label": "🎟️ GetYourGuide",
-       "url": "https://www.getyourguide.com/s/?q=Ayutthaya%20private%20day%20trip"
+       "url": "https://www.getyourguide.com/s/?q=Damnoen%20Saduak%20Maeklong%20private%20tour"
       }
      ],
      "stops": [
       [
-       11,
-       "Wat Mahathat"
+       12,
+       "Damnoen Saduak floating market"
       ]
      ]
     },
@@ -448,23 +448,23 @@
      ]
     },
     {
-     "title": "Mae Klong and Amphawa private car",
-     "date": "Fri 1 Jan",
-     "day": 14,
-     "urgency": "soon",
+     "title": "Chao Phraya Tourist Boat day pass",
+     "date": "Tue 29 Dec",
+     "day": 11,
+     "urgency": "later",
      "status": "todo",
-     "price": 140,
-     "notes": "Car for the afternoon and evening, about 2,500–3,000 THB, plus the firefly boat at the pier.",
+     "price": 20,
+     "notes": "Blue-flag hop-on hop-off boat for the sunset river cruise from Tha Tien to Sathorn. Buy at the pier or online; check the last boat time.",
      "links": [
       {
-       "label": "🎟️ GetYourGuide",
-       "url": "https://www.getyourguide.com/s/?q=Maeklong%20railway%20market%20Amphawa%20private"
+       "label": "🔎 Search",
+       "url": "https://www.google.com/search?q=Chao%20Phraya%20Tourist%20Boat%20day%20pass"
       }
      ],
      "stops": [
       [
-       14,
-       "Mae Klong Railway Market"
+       11,
+       "Chao Phraya river cruise at sunset"
       ]
      ]
     },

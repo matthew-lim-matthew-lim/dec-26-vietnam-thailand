@@ -435,5 +435,46 @@
     "d": "Haggle: the first price isn't the price. One commenter says good-quality replicas are much harder to find now after a crackdown."
    }
   ]
+ },
+ "Damnoen Saduak floating market": {
+  "label": "On the boat",
+  "steps": [
+   {
+    "t": "Rowing boat through the market",
+    "d": "A paddle boat (sampan) along the main canal, about 30 to 60 minutes; agree the price per boat before getting in.",
+    "pid": "ChIJUR_9ybjX4jAR2-EHiTbQTlg"
+   },
+   {
+    "t": "Buy from the boats",
+    "d": "Vendors paddle up with mango, coconut ice cream, boat noodles and pad thai cooked on board."
+   },
+   {
+    "t": "Walk the banks",
+    "d": "The walkways and bridges over the canal give the classic photo of boats packed together."
+   }
+  ]
+ },
+ "Chao Phraya river cruise at sunset": {
+  "label": "On the boat",
+  "steps": [
+   {
+    "t": "Board at Tha Tien",
+    "d": "Blue-flag Chao Phraya Tourist Boat, downriver.",
+    "pid": "ChIJ-eyyhHyZ4jARotCdwRuntM4"
+   },
+   {
+    "t": "Wat Arun and the old city",
+    "d": "Wat Arun lit by the sunset, then the old palaces and Memorial Bridge."
+   },
+   {
+    "t": "ICONSIAM and the hotel towers",
+    "d": "The modern riverfront lights up as it gets dark."
+   },
+   {
+    "t": "Get off at Sathorn",
+    "d": "Change to the free Asiatique shuttle boat from the same pier.",
+    "pid": "ChIJuSd3-MOY4jARxc78ZIH5KK8"
+   }
+  ]
  }
 }

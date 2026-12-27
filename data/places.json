@@ -202,5 +202,29 @@
  "Bai Vong port": {
   "id": "ChIJSYBN_l6PpzERtL2gcuYeiUI",
   "name": "Bai Vong Port (Phu Quoc)"
+ },
+ "Ari": {
+  "id": "ChIJ32L9iR2c4jARHiq_Nd6a0ng",
+  "name": "Ari"
+ },
+ "Damnoen Saduak": {
+  "id": "ChIJUR_9ybjX4jAR2-EHiTbQTlg",
+  "name": "Damnoen Saduak Floating Market"
+ },
+ "Wat Bang Kung": {
+  "id": "ChIJkfZkC3zW4jARohcUWbdk9oo",
+  "name": "Wat Bang Kung"
+ },
+ "MBK Center": {
+  "id": "ChIJ7TZ3I5Of4jAR3lZ2lx-zXkA",
+  "name": "MBK Center"
+ },
+ "Charoen Krung riverside": {
+  "id": "ChIJhbRNuNuY4jARnvfgK79ciCM",
+  "name": "Warehouse 30"
+ },
+ "Rajadamnern Stadium": {
+  "id": "ChIJEyraT0CZ4jAREz5xKJKTLDM",
+  "name": "Rajadamnern Muay Thai Stadium"
  }
 }

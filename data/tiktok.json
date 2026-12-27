@@ -202,7 +202,7 @@
    "tag": "watpaknam",
    "maps": "https://maps.google.com/?cid=1209476392033675019&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA",
    "pid": "ChIJvwXXwEWY4jARC2dj117syBA",
-   "what": "Wat Paknam"
+   "note": "Not in the plan since the 27 Dec Bangkok rework."
   },
   {
    "name": "ICONSIAM",
@@ -250,7 +250,7 @@
    "tag": "amphawa",
    "maps": "https://maps.google.com/?cid=12951620623911742983&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA",
    "pid": "ChIJW3z8Z7vV4jARB-7hOVZmvbM",
-   "what": "Firefly boat ride"
+   "note": "Not in the plan: Amphawa only runs Friday to Sunday, and the floating market day is a Wednesday."
   },
   {
    "name": "Mahanakhon SkyWalk",
@@ -258,7 +258,7 @@
    "tag": "mahanakhonskywalk",
    "maps": "https://maps.google.com/?cid=5665740806921291380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA",
    "pid": "ChIJGzV2mdKY4jARdIb62T7BoE4",
-   "note": "Not in the plan: about A$45 each, and Three Sixty on 30 Dec covers the sunset view."
+   "note": "Not in the plan: about A$45 each; the rooftop café on 31 Dec and the NYE fireworks cover the city views."
   },
   {
    "name": "Jay Fai",
