@@ -469,6 +469,28 @@
      ]
     },
     {
+     "title": "Muay Thai at Rajadamnern Stadium",
+     "who": "Amy",
+     "date": "Sat 2 Jan, 7:15 pm",
+     "day": 15,
+     "urgency": "soon",
+     "status": "booked",
+     "price": 0,
+     "notes": "Booked on Headout by Amy: 2 general seats. Strict entry at 7:15 pm; swap the voucher at the stadium with photo ID, so arrive about 7 pm. Runs until about 10:30 pm.",
+     "links": [
+      {
+       "label": "📍 Map",
+       "url": "https://www.google.com/maps/search/?api=1&query=Rajadamnern%20Muay%20Thai%20Stadium%2C%20Bangkok&query_place_id=ChIJEyraT0CZ4jAREz5xKJKTLDM"
+      }
+     ],
+     "stops": [
+      [
+       15,
+       "Muay Thai at Rajadamnern Stadium"
+      ]
+     ]
+    },
+    {
      "title": "Aquarium",
      "date": "Pick a day and a city",
      "urgency": "later",
