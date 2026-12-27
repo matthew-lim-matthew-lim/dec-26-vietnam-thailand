@@ -10,7 +10,7 @@
     { city: 'saigon', lat: 10.76876, lon: 106.69409, dates: '19–22 Dec', nights: 3, hotel: 'Nicecy Hotel Pham Ngu Lao, District 1 (booked)', day: 0 },
     { city: 'bus', lat: 10.3842, lon: 104.486, dates: '22–23 Dec', nights: 1, hotel: 'Overnight sleeper bus to Ha Tien', day: 3, by: 'u', stay: 'night' },
     { city: 'phuquoc', lat: 10.175, lon: 103.965, dates: '23–27 Dec', nights: 4, hotel: 'Crowne Plaza Phu Quoc Starbay (23 Dec), then WorldHotels Long Beach Resort (24–27 Dec), both booked', day: 4, by: 'b' },
-    { city: 'bangkok', lat: 13.725, lon: 100.515, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'Hotel in Bang Rak, by the river', day: 8 },
+    { city: 'bangkok', lat: 13.752256, lon: 100.526673, dates: '27 Dec – 3 Jan', nights: 7, hotel: 'VELA be Bangkok Ratchathewi (booked)', day: 8 },
   ];
   const MODES = {
     w: { icon: '🚶', name: 'Walk' }, d: { icon: '🚕', name: 'Grab or taxi' }, t: { icon: '🚇', name: 'Train' },

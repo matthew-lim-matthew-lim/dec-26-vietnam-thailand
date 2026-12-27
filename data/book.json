@@ -158,105 +158,29 @@
      "nights": 4
     },
     {
-     "title": "Bangkok, by the river · 7 nights",
+     "title": "Bangkok · 7 nights",
      "date": "27 Dec – 3 Jan",
      "day": 9,
      "urgency": "now",
-     "status": "todo",
+     "status": "booked",
      "price": 770,
-     "notes": "Use the Trip.com 15% hotel code here (2-night minimum, up to A$50 off).",
+     "notes": "Booked on Trip.com, paid by Amy (not part of Matthew's spend). VELA be Bangkok Ratchathewi, Sun 27 Dec to Sun 3 Jan. Price not added yet; the A$770 estimate stays until it is.",
      "options": [
       {
-       "name": "Mercure Bangkok Surawong",
-       "note": "Bang Rak. Trip.com 9.1 (2,708 reviews).",
-       "trip": "https://au.trip.com/hotels/bangkok-hotel-detail-114397688/mercure-bangkok-surawong/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJBdK6WWCZ4jAR3yM8Ir2qNLI",
-       "lat": 13.72775,
-       "lon": 100.52366,
+       "name": "VELA be Bangkok Ratchathewi",
+       "note": "BOOKED, Sun 27 Dec to Sun 3 Jan (7 nights). VELA Balcony King Room, 2 adults, breakfast for 2 included, free Wi-Fi. Check-in after 2 pm, check-out before 12 pm. 598 Soi Phaya Nak, Ratchathewi, near BTS Ratchathewi. Amy paid.",
+       "trip": "https://au.trip.com/hotels/list?city=359&keyword=VELA%20be%20Bangkok%20Ratchathewi&checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU",
+       "pid": "ChIJM2d8hzSZ4jARfPaZKZD0fEw",
+       "lat": 13.752256,
+       "lon": 100.526673,
        "links": [
         {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/bangkok-hotel-detail-114397688/mercure-bangkok-surawong/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU"
+         "label": "🏨 Trip.com",
+         "url": "https://au.trip.com/hotels/list?city=359&keyword=VELA%20be%20Bangkok%20Ratchathewi&checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU"
         },
         {
          "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Mercure%20Bangkok%20Surawong%2C%20Bangkok&query_place_id=ChIJBdK6WWCZ4jAR3yM8Ir2qNLI"
-        }
-       ],
-       "night": 92
-      },
-      {
-       "name": "Centre Point Plus Hotel Silom",
-       "note": "Bang Rak, riverside area. Trip.com 9.1 (901 reviews).",
-       "trip": "https://au.trip.com/hotels/bangkok-hotel-detail-996271/centre-point-plus-hotel-silom/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJmU3dTsSY4jARebbGetKNR-k",
-       "lat": 13.72007,
-       "lon": 100.51505,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/bangkok-hotel-detail-996271/centre-point-plus-hotel-silom/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Centre%20Point%20Plus%20Hotel%20Silom%2C%20Bangkok&query_place_id=ChIJmU3dTsSY4jARebbGetKNR-k"
-        }
-       ],
-       "night": 113
-      },
-      {
-       "name": "Holiday Inn Bangkok Silom by IHG",
-       "note": "Bang Rak, near the river and BTS. Trip.com 9.1 (1,282 reviews).",
-       "trip": "https://au.trip.com/hotels/bangkok-hotel-detail-1497020/holiday-inn-bangkok-silom-by-ihg/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJwb3uUy2f4jARzZ5MaShGHUA",
-       "lat": 13.72269,
-       "lon": 100.51966,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/bangkok-hotel-detail-1497020/holiday-inn-bangkok-silom-by-ihg/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Bangkok%20Silom%20by%20IHG%2C%20Bangkok&query_place_id=ChIJwb3uUy2f4jARzZ5MaShGHUA"
-        }
-       ],
-       "night": 115
-      },
-      {
-       "name": "ISanook Bangkok",
-       "note": "Bang Rak, with a pool and gym. Trip.com 8.9 (379 reviews). Cheapest of these.",
-       "trip": "https://au.trip.com/hotels/bangkok-hotel-detail-1340746/isanook-bangkok/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJ2_j9WdaY4jARTAV7sTEdRrg",
-       "lat": 13.73261,
-       "lon": 100.52168,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/bangkok-hotel-detail-1340746/isanook-bangkok/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=ISanook%20Bangkok%2C%20Bangkok&query_place_id=ChIJ2_j9WdaY4jARTAV7sTEdRrg"
-        }
-       ],
-       "night": 47
-      },
-      {
-       "name": "Royal Orchid Sheraton Riverside Hotel",
-       "note": "Right on the river in Bang Rak, with pools and its own boat pier. Check the price for your dates.",
-       "trip": "https://au.trip.com/hotels/bangkok-hotel-detail-2171593/royal-orchid-sheraton-riverside-hotel-bangkok/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU",
-       "pid": "ChIJ5S2A5duY4jARy8aLC8dvrqM",
-       "lat": 13.72909,
-       "lon": 100.5139,
-       "links": [
-        {
-         "label": "🏨 Trip.com, your dates",
-         "url": "https://au.trip.com/hotels/bangkok-hotel-detail-2171593/royal-orchid-sheraton-riverside-hotel-bangkok/?checkIn=2026-12-27&checkOut=2027-01-03&adult=2&crn=1&curr=AUD&locale=en-AU"
-        },
-        {
-         "label": "📍 Map",
-         "url": "https://www.google.com/maps/search/?api=1&query=Royal%20Orchid%20Sheraton%20Riverside%20Hotel%2C%20Bangkok&query_place_id=ChIJ5S2A5duY4jARy8aLC8dvrqM"
+         "url": "https://www.google.com/maps/search/?api=1&query=VELA%20be%20Bangkok%20Ratchathewi%2C%20Bangkok&query_place_id=ChIJM2d8hzSZ4jARfPaZKZD0fEw"
         }
        ]
       }
