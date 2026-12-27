@@ -232,6 +232,29 @@
           "note": "Shorter if needed so boarding stays at 10:45 pm."
         }
       }
+    },
+    "9": {
+      "asOf": "10:37 pm",
+      "log": [
+        {
+          "t": "10:37 pm",
+          "text": "At the hospital (Phyathai 1 or Bumrungrad). The rest of the night moves later."
+        }
+      ],
+      "stops": {
+        "6": {
+          "done": true
+        },
+        "7": {
+          "done": true,
+          "note": "Dinner done before heading to the hospital."
+        },
+        "8": {
+          "start": "10:37 pm",
+          "now": true,
+          "note": "There at 10:37 pm. How long is a guess."
+        }
+      }
     }
   }
 }
