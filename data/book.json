@@ -427,6 +427,28 @@
      ]
     },
     {
+     "title": "Ayutthaya day tour",
+     "who": "Matthew",
+     "date": "Fri 1 Jan, pickup 8:15 am",
+     "day": 14,
+     "urgency": "soon",
+     "status": "booked",
+     "price": 129.48,
+     "notes": "Booked by Matthew on Trip.com (30 Dec): join-in English tour, 2 adults, AU$129.48, includes dragon beard candy. Still \"Confirming\" on Trip.com; the result comes by 6 pm Thu 31 Dec. Pickup in the VELA lobby at 8:15 am, but the time can change: check the confirmation email. Free cancellation until 3 pm the day before.",
+     "links": [
+      {
+       "label": "🎟️ Trip.com",
+       "url": "https://au.trip.com/things-to-do/detail/46082057"
+      }
+     ],
+     "stops": [
+      [
+       14,
+       "Ayutthaya day tour"
+      ]
+     ]
+    },
+    {
      "title": "New Year's Eve riverside dinner",
      "date": "Thu 31 Dec",
      "day": 13,

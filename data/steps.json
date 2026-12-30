@@ -476,5 +476,41 @@
     "pid": "ChIJuSd3-MOY4jARxc78ZIH5KK8"
    }
   ]
+ },
+ "Ayutthaya day tour": {
+  "label": "On the tour",
+  "steps": [
+   {
+    "t": "Hotel pickup at 8:15 am",
+    "d": "Shared minivan from the VELA lobby; about 1.5 to 2 hours north to Ayutthaya."
+   },
+   {
+    "t": "Wat Mahathat",
+    "d": "The famous Buddha head grown into the banyan tree roots, rows of headless Buddhas and leaning brick prangs. Crouch so heads stay lower than the Buddha's in photos.",
+    "pid": "ChIJ-UkaTEl04jAR2QgEGFAM1dU"
+   },
+   {
+    "t": "Wat Phra Si Sanphet",
+    "d": "Three restored bell-shaped chedis of the old royal temple, the symbol of Ayutthaya.",
+    "pid": "ChIJ4dTQxkZ04jARljZU5XA_yr0"
+   },
+   {
+    "t": "Lunch",
+    "d": "Usually a local restaurant; Ayutthaya is known for boat noodles and river prawns."
+   },
+   {
+    "t": "Wat Chaiwatthanaram",
+    "d": "The riverside temple with a tall Khmer-style central prang, ringed by smaller towers.",
+    "pid": "ChIJuRKQJBB04jARRP9leJCqh4E"
+   },
+   {
+    "t": "Dragon beard candy (roti sai mai)",
+    "d": "Ayutthaya's sweet: thin roti wrapped around strands of spun sugar. Included in this booking."
+   },
+   {
+    "t": "Drive back to the hotel",
+    "d": "Drop-off at the hotel, usually around 5:30 to 6:30 pm depending on traffic."
+   }
+  ]
  }
 }
